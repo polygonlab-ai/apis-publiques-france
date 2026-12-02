@@ -8,7 +8,7 @@ data.bretagne-environnement.fr;36;Observatoire de l'environnement en Bretagne;re
 opendata.sqy.fr;35;SAINT-QUENTIN-EN-YVELINES;repond;35
 entreprise.api.gouv.fr;34;Direction interministérielle du numérique;repond;34
 datacarto.opendata-ligair.fr;31;Lig'Air;acces_refuse;0
-particulier.api.gouv.fr;22;Direction interministérielle du numérique | France Travail | Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace;repond;22
+particulier.api.gouv.fr;24;Direction interministérielle du numérique | France Travail | Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace;repond;24
 portail-api.meteofrance.fr;20;Météo-France;repond;20
 opendata.agenceore.fr;19;Agence ORE;repond;19
 hubeau.eaufrance.fr;13;Hub’eau;introuvable;0
@@ -16,7 +16,7 @@ data.geopf.fr;12;Institut national de l'information géographique et forestière
 data.laposte.fr;12;La Poste;repond;12
 opendata.agglo-saintes.fr;12;Saintes Grandes Rives, l'Agglo;repond;12
 francetravail.io;11;France Travail;repond;11
-api.insee.fr;9;Institut national de la statistique et des études économiques (Insee);repond;1
+api.insee.fr;9;Institut national de la statistique et des études économiques (Insee);acces_refuse;0
 apicarto.ign.fr;7;Institut national de l'information géographique et forestière;introuvable;0
 georisques.gouv.fr;7;Bureau de Recherches Géologiques et Minières;repond;6
 mapsref.brgm.fr;5;Bureau de Recherches Géologiques et Minières;repond;5
@@ -37,11 +37,11 @@ data.centrevaldeloire.fr;2;CHARTRES METROPOLE | Région Centre-Val de Loire;repo
 data.corsica;2;Collectivité de Corse;repond;1
 data.economie.gouv.fr;2;Ministères économiques et financiers;repond;2
 data.loire-atlantique.fr;2;Département de Loire-Atlantique;repond;2
-dialog.beta.gouv.fr;2;DiaLog;injoignable;0
+dialog.beta.gouv.fr;2;DiaLog;repond;2
 h34.hanoverdisplays.com;2;Réseau beeMob - Transports en commun de l'Agglomération Béziers Méditerranée;repond;2
 journal-officiel-datadila.opendatasoft.com;2;Premier ministre;repond;2
 open.urssaf.fr;2;Unions de Recouvrement des cotisations de Sécurité Sociale et d'Allocations Familiales;repond;2
-openbase.fr;2;OpenBase;repond;1
+openbase.fr;2;OpenBase;repond;2
 partenaires.api.ameli.fr;2;Caisse nationale de l'Assurance Maladie;acces_refuse;0
 plateforme-bal.adresse.data.gouv.fr;2;adresse.data.gouv.fr;introuvable;0
 services.data.shom.fr;2;Shom;acces_refuse;0
@@ -75,7 +75,7 @@ api.idelis.fr;1;Pau Béarn Pyrénées Mobilités;repond;1
 api.indicateurs.ecologie.gouv.fr;1;Ecolab;repond;1
 api.insourcia.io;1;Insourcia;acces_refuse;0
 api.mobilic.beta.gouv.fr;1;Ministère de la Transition écologique;erreur_client;0
-api.mobilit.app;1;;repond;1
+api.mobilit.app;1;;injoignable;0
 api.nocrates.com;1;Nocratès;injoignable;0
 api.opendata.onisep.fr;1;Office national d'information sur les enseignements et les professions;repond;1
 api.orphacode.org;1;Institut national de la santé et de la recherche médicale (Inserm);repond;1
@@ -104,7 +104,7 @@ cadastre.data.gouv.fr;1;data.gouv.fr;introuvable;0
 calendrier.api.gouv.fr;1;Direction interministérielle du numérique;repond;1
 candhis.cerema.fr;1;Cerema;acces_refuse;0
 catalogue-apprentissage.intercariforef.org;1;Réseau des Carif-Oref;erreur_serveur;0
-catalogue.data.anrdi.fr;1;ASSOCIATION NATIONALE DE REGULATION DES DOMAINES ET DE L'INTERNET;injoignable;0
+catalogue.data.anrdi.fr;1;Institut Français de Défense des Droits Numériques;injoignable;0
 catalogue.opendata-ligair.fr;1;Lig'Air;introuvable;0
 catalogue.sigloire.fr;1;DREAL Pays de la Loire;repond;1
 catnat.amacunia.fr;1;Amacunia;introuvable;0
@@ -190,6 +190,7 @@ gels-avoirs.dgtresor.gouv.fr;1;Ministères économiques et financiers;introuvabl
 geo.api.gouv.fr;1;Direction interministérielle du numérique;repond;1
 geolittoral-data.cerema.fr;1;Cerema;repond;1
 giveradar.com;1;;repond;1
+goodismerch.com;1;Good is Merch;repond;1
 gpseo.opendatasoft.com;1;Epône;repond;1
 impactco2.fr;1;ADEME;introuvable;0
 jourtempo.fr;1;Jour Tempo;repond;1
@@ -232,10 +233,12 @@ poligraph.fr;1;Association Sankofa;erreur_client;0
 portail-api.montpellier.fr;1;Montpellier Méditerranée Métropole;repond;1
 portailapi.urssaf.fr;1;Unions de Recouvrement des cotisations de Sécurité Sociale et d'Allocations Familiales;injoignable;0
 porto-vecchio.opendatasoft.com;1;Cità di Portivechju;introuvable;0
+pousse.eu;1;Pousse;introuvable;0
 presaje.sga.defense.gouv.fr;1;Ministère des Armées;introuvable;0
 prices.openfoodfacts.org;1;Open Food Facts;repond;1
 proconnect.gouv.fr;1;Direction interministérielle du numérique;repond;1
 public-api.meteofrance.fr;1;Météo-France;introuvable;0
+publikconnect.fr;1;PublikConnect;repond;1
 recherche-entreprises.api.gouv.fr;1;Direction interministérielle du numérique;repond;1
 reseau-mirabel.info;1;Sciences Po;repond;1
 resistance-haute-savoie.fr;1;Résistance Haute-Savoie;repond;1

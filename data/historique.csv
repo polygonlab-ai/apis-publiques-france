@@ -1311,3 +1311,13 @@
 2026-11-25;changement_test;6a8847c487f90b83dc8966fa;Populations et territoires exposés au dépassement de la valeur limite de PM10 et du NO2 sur les ZAS de la région Centre - Val de Loire pour l’année 2021 (service WFS);repond -> acces_refuse
 2026-11-25;changement_test;6a8847c687f90b83dc896702;Populations et territoires exposés au dépassement de la valeur limite de PM10 et du NO2 sur les ZAS de la région Centre - Val de Loire pour l’année 2023 (service WFS);repond -> acces_refuse
 2026-11-25;sortie;6a686ce59d8d520c2e119b75;Référentiel géographique - Cadastre - Données Hydrographie - Grand Poitiers Données de référence;absente du catalogue
+2026-12-02;entree;6b08008915993291beee2a3b;API Composition du foyer RSA - CNAF & MSA | Bouquet API Particulier;Direction interministérielle du numérique, accès restreint, test repond
+2026-12-02;entree;6b08008a811bdf27f0d03d59;API Composition du foyer RSA - CNAF & MSA | Bouquet API Particulier;Direction interministérielle du numérique, accès restreint, test repond
+2026-12-02;changement_test;69bc0321d04783bbc30d14ee;API d'écriture de la base nationale de la règlementation de circulation;injoignable -> repond
+2026-12-02;entree;6b0af633fd2c90dca4f62a60;API des maisons des lycéens;Good is Merch, accès ouvert, test repond
+2026-12-02;changement_test;672cf9c3c3488a0c533f709f;API Diffusion Données Locales;repond -> introuvable
+2026-12-02;changement_test;6afc9a76be15732c6ca8b2f6;API OpenBase : dirigeants, bilans, procédures collectives, score et site web des entreprises françaises;erreur_client -> repond
+2026-12-02;entree;6b0699c857652d15d7488cba;API Pousse : indice de pousse des champignons;Pousse, accès ouvert, test introuvable
+2026-12-02;entree;6b07f87869e9278097c5c4ff;API publique PublikConnect;PublikConnect, accès restreint, test repond
+2026-12-02;changement_test;69bbe41698e96dfd63d2fa19;Flux DATEX II des restrictions de circulation;injoignable -> repond
+2026-12-02;changement_test;69e2b11f9d3f211457fec0de;Mobilit API;repond -> injoignable

@@ -3,7 +3,7 @@
 > Page générée par `tools/actualiser.php` à chaque version du catalogue : ne pas la modifier à la main.
 > Ce que mesure le test, et ses limites : voir le [README](README.md).
 
-Catalogue du 25/11/2026 : 1270 API, 206 organisations. Les portails de plus de 30 API sont repliés en une ligne ; leur détail est dans [`data/apis.csv`](data/apis.csv).
+Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 30 API sont repliés en une ligne ; leur détail est dans [`data/apis.csv`](data/apis.csv).
 
 ## ADEME (113)
 
@@ -136,12 +136,6 @@ Catalogue du 25/11/2026 : 1270 API, 206 organisations. Les portails de plus de 3
 |---|---|---|
 | [Base Sirene des entreprises de SPM](https://www.data.gouv.fr/dataservices/base-sirene-des-entreprises-de-spm) | Ouvert | `repond` |
 | [Conventions de contrat adoptées en séance officielle](https://www.data.gouv.fr/dataservices/conventions-de-contrat-adoptees-en-seance-officielle) | Ouvert | `repond` |
-
-## ASSOCIATION NATIONALE DE REGULATION DES DOMAINES ET DE L'INTERNET (1)
-
-| API | Accès | Test |
-|---|---|---|
-| [Signalements sur la Plateforme SignalWeb](https://www.data.gouv.fr/dataservices/signalements-sur-la-plateforme-signalweb) | Ouvert | `injoignable` |
 
 ## Association Sankofa (1)
 
@@ -467,8 +461,8 @@ Catalogue du 25/11/2026 : 1270 API, 206 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [API d'écriture de la base nationale de la règlementation de circulation](https://www.data.gouv.fr/dataservices/api-decriture-de-la-base-nationale-de-la-reglementation-de-circulation) | Restreint | `injoignable` |
-| [Flux DATEX II des restrictions de circulation](https://www.data.gouv.fr/dataservices/flux-datex-ii-des-restrictions-de-circulation) | Ouvert | `injoignable` |
+| [API d'écriture de la base nationale de la règlementation de circulation](https://www.data.gouv.fr/dataservices/api-decriture-de-la-base-nationale-de-la-reglementation-de-circulation) | Restreint | `repond` |
+| [Flux DATEX II des restrictions de circulation](https://www.data.gouv.fr/dataservices/flux-datex-ii-des-restrictions-de-circulation) | Ouvert | `repond` |
 
 ## Dijon métropole (1)
 
@@ -491,13 +485,15 @@ Catalogue du 25/11/2026 : 1270 API, 206 organisations. Les portails de plus de 3
 | [API Services Publics Plus - Structures](https://www.data.gouv.fr/dataservices/api-services-publics-plus-structures) | Ouvert | `injoignable` |
 | [Explore API v2 https://opendata.plus.transformation.gouv.fr](https://www.data.gouv.fr/dataservices/explore-api-v2-14) | Ouvert | `injoignable` |
 
-## Direction interministérielle du numérique (66)
+## Direction interministérielle du numérique (68)
 
 | API | Accès | Test |
 |---|---|---|
 | [API API Service national - DSNJ \| Bouquet API Particulier](https://www.data.gouv.fr/dataservices/api-api-service-national-dsnj-bouquet-api-particulier) | Restreint | `repond` |
 | [API API Statut sportif de haut niveau et sur liste ministérielle - Sport Data Hub \| Bouquet API Particulier](https://www.data.gouv.fr/dataservices/api-api-statut-sportif-de-haut-niveau-et-sur-liste-ministerielle-sport-data-hub-bouquet-api-particulier) | Restreint | `repond` |
 | [API catalogue des données ouvertes - data.gouv.fr](https://www.data.gouv.fr/dataservices/api-catalogue-des-donnees-ouvertes-data-gouv-fr) | Ouvert | `repond` |
+| [API Composition du foyer RSA - CNAF &amp; MSA \| Bouquet API Particulier](https://www.data.gouv.fr/dataservices/api-composition-du-foyer-rsa-cnaf-msa-bouquet-api-particulier) | Restreint | `repond` |
+| [API Composition du foyer RSA - CNAF &amp; MSA \| Bouquet API Particulier](https://www.data.gouv.fr/dataservices/api-composition-du-foyer-rsa-cnaf-msa-bouquet-api-particulier-1) | Restreint | `repond` |
 | [API Data.Subvention](https://www.data.gouv.fr/dataservices/api-data-subvention) | Restreint | `repond` |
 | [API DataPass](https://www.data.gouv.fr/dataservices/api-datapass) | Restreint | `injoignable` |
 | [API de préremplissage d'un dossier de Démarche Numérique](https://www.data.gouv.fr/dataservices/api-de-preremplissage-dun-dossier-de-demarche-numerique) | Ouvert | `repond` |
@@ -619,6 +615,12 @@ Catalogue du 25/11/2026 : 1270 API, 206 organisations. Les portails de plus de 3
 | [API Statut demandeur d'emploi](https://www.data.gouv.fr/dataservices/api-statut-demandeur-demploi) | Restreint | `repond` |
 | [Dispositif API 'France Travail Connect'](https://www.data.gouv.fr/dataservices/dispositif-api-france-travail-connect) | Restreint | `repond` |
 
+## Good is Merch (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [API des maisons des lycéens](https://www.data.gouv.fr/dataservices/api-des-maisons-des-lyceens) | Ouvert | `repond` |
+
 ## Grand Paris Sud (1)
 
 | API | Accès | Test |
@@ -692,6 +694,12 @@ Catalogue du 25/11/2026 : 1270 API, 206 organisations. Les portails de plus de 3
 |---|---|---|
 | [API Insourcia : données sur les entreprises françaises](https://www.data.gouv.fr/dataservices/api-insourcia-donnees-sur-les-entreprises-francaises) | Ouvert avec compte | `acces_refuse` |
 
+## Institut Français de Défense des Droits Numériques (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [Signalements sur la Plateforme SignalWeb](https://www.data.gouv.fr/dataservices/signalements-sur-la-plateforme-signalweb) | Ouvert | `injoignable` |
+
 ## Institut français de recherche pour l'exploitation de la mer (IFREMER) (1)
 
 | API | Accès | Test |
@@ -742,7 +750,7 @@ Catalogue du 25/11/2026 : 1270 API, 206 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [API Diffusion Données Locales](https://www.data.gouv.fr/dataservices/api-diffusion-donnees-locales) | Ouvert | `repond` |
+| [API Diffusion Données Locales](https://www.data.gouv.fr/dataservices/api-diffusion-donnees-locales) | Ouvert | `introuvable` |
 | [API Melodi](https://www.data.gouv.fr/dataservices/api-melodi) | Ouvert | `introuvable` |
 | [API Métadonnées](https://www.data.gouv.fr/dataservices/api-metadonnees) | Ouvert avec compte | `erreur_client` |
 | [API Métadonnées](https://www.data.gouv.fr/dataservices/api-metadonnees-1) | Restreint | `erreur_client` |
@@ -1033,7 +1041,7 @@ Catalogue du 25/11/2026 : 1270 API, 206 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [API OpenBase : dirigeants, bilans, procédures collectives, score et site web des entreprises françaises](https://www.data.gouv.fr/dataservices/api-openbase-dirigeants-bilans-procedures-collectives-score-et-site-web-des-entreprises-francaises) | Ouvert | `erreur_client` |
+| [API OpenBase : dirigeants, bilans, procédures collectives, score et site web des entreprises françaises](https://www.data.gouv.fr/dataservices/api-openbase-dirigeants-bilans-procedures-collectives-score-et-site-web-des-entreprises-francaises) | Ouvert | `repond` |
 | [Serveur MCP OpenBase : entreprises françaises pour les assistants IA](https://www.data.gouv.fr/dataservices/serveur-mcp-openbase-entreprises-francaises-pour-les-assistants-ia) | Ouvert | `repond` |
 
 ## Orléans Métropole (1)
@@ -1083,6 +1091,12 @@ Catalogue du 25/11/2026 : 1270 API, 206 organisations. Les portails de plus de 3
 |---|---|---|
 | [Explore API v2 https://zabal-agriculture.opendata-paysbasque.fr](https://www.data.gouv.fr/dataservices/explore-api-v2-36) | Ouvert | `repond` |
 
+## Pousse (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [API Pousse : indice de pousse des champignons](https://www.data.gouv.fr/dataservices/api-pousse-indice-de-pousse-des-champignons) | Ouvert | `introuvable` |
+
 ## Premier ministre (8)
 
 | API | Accès | Test |
@@ -1095,6 +1109,12 @@ Catalogue du 25/11/2026 : 1270 API, 206 organisations. Les portails de plus de 3
 | [API Bulletin officiel des annonces des marchés publics (BOAMP)](https://www.data.gouv.fr/dataservices/api-bulletin-officiel-des-annonces-des-marches-publics-boamp) | Ouvert | `repond` |
 | [API info-financière](https://www.data.gouv.fr/dataservices/api-info-financiere) | Ouvert | `repond` |
 | [Légifrance](https://www.data.gouv.fr/dataservices/legifrance) | Restreint | `introuvable` |
+
+## PublikConnect (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [API publique PublikConnect](https://www.data.gouv.fr/dataservices/api-publique-publikconnect) | Restreint | `repond` |
 
 ## QuiVad (1)
 
@@ -1522,7 +1542,7 @@ Catalogue du 25/11/2026 : 1270 API, 206 organisations. Les portails de plus de 3
 | [API Tempo EDF : couleur du jour et de demain, jours Tempo restants et prévisions Tempo à 15 jours (sans clé)](https://www.data.gouv.fr/dataservices/api-tempo-edf-couleur-du-jour-et-de-demain-jours-tempo-restants-et-previsions-tempo-a-15-jours-sans-cle) | Ouvert | `introuvable` |
 | [API Tourisme France Évasion Régions](https://www.data.gouv.fr/dataservices/api-tourisme-france-evasion-regions) | Ouvert | `repond` |
 | [Clairfact](https://www.data.gouv.fr/dataservices/clairfact) | Ouvert | `non_teste` |
-| [Mobilit API](https://www.data.gouv.fr/dataservices/mobilit-api) | Ouvert | `repond` |
+| [Mobilit API](https://www.data.gouv.fr/dataservices/mobilit-api) | Ouvert | `injoignable` |
 | [Plateforme de Recherche Scientifique Globale](https://www.data.gouv.fr/dataservices/plateforme-de-recherche-scientifique-globale) | Ouvert | `repond` |
 | [Prévisions de sessions kitesurf &amp; wing (MySpots.io)](https://www.data.gouv.fr/dataservices/previsions-de-sessions-kitesurf-wing-myspots-io) | Ouvert avec compte | `introuvable` |
 | [Qualité des Eaux de Baignade - Golfe de Saint-Tropez](https://www.data.gouv.fr/dataservices/qualite-des-eaux-de-baignade-golfe-de-saint-tropez) | Ouvert | `repond` |

@@ -1,8 +1,8 @@
 {
     "source": "data.gouv.fr, catalogue des API",
     "page": "https://www.data.gouv.fr/dataservices/",
-    "date_source": "2026-11-25",
-    "nombre": 274,
+    "date_source": "2026-12-02",
+    "nombre": 277,
     "hotes": [
         {
             "hote": "datarmor.cotesdarmor.fr",
@@ -90,14 +90,14 @@
         },
         {
             "hote": "particulier.api.gouv.fr",
-            "nombre_apis": 22,
+            "nombre_apis": 24,
             "organisations": [
                 "Direction interministérielle du numérique",
                 "France Travail",
                 "Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace"
             ],
             "resultat": "repond",
-            "nombre_qui_repondent": 22
+            "nombre_qui_repondent": 24
         },
         {
             "hote": "portail-api.meteofrance.fr",
@@ -168,8 +168,8 @@
             "organisations": [
                 "Institut national de la statistique et des études économiques (Insee)"
             ],
-            "resultat": "repond",
-            "nombre_qui_repondent": 1
+            "resultat": "acces_refuse",
+            "nombre_qui_repondent": 0
         },
         {
             "hote": "apicarto.ign.fr",
@@ -361,8 +361,8 @@
             "organisations": [
                 "DiaLog"
             ],
-            "resultat": "injoignable",
-            "nombre_qui_repondent": 0
+            "resultat": "repond",
+            "nombre_qui_repondent": 2
         },
         {
             "hote": "h34.hanoverdisplays.com",
@@ -398,7 +398,7 @@
                 "OpenBase"
             ],
             "resultat": "repond",
-            "nombre_qui_repondent": 1
+            "nombre_qui_repondent": 2
         },
         {
             "hote": "partenaires.api.ameli.fr",
@@ -697,8 +697,8 @@
             "hote": "api.mobilit.app",
             "nombre_apis": 1,
             "organisations": [],
-            "resultat": "repond",
-            "nombre_qui_repondent": 1
+            "resultat": "injoignable",
+            "nombre_qui_repondent": 0
         },
         {
             "hote": "api.nocrates.com",
@@ -950,7 +950,7 @@
             "hote": "catalogue.data.anrdi.fr",
             "nombre_apis": 1,
             "organisations": [
-                "ASSOCIATION NATIONALE DE REGULATION DES DOMAINES ET DE L'INTERNET"
+                "Institut Français de Défense des Droits Numériques"
             ],
             "resultat": "injoignable",
             "nombre_qui_repondent": 0
@@ -1717,6 +1717,15 @@
             "nombre_qui_repondent": 1
         },
         {
+            "hote": "goodismerch.com",
+            "nombre_apis": 1,
+            "organisations": [
+                "Good is Merch"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
             "hote": "gpseo.opendatasoft.com",
             "nombre_apis": 1,
             "organisations": [
@@ -2087,6 +2096,15 @@
             "nombre_qui_repondent": 0
         },
         {
+            "hote": "pousse.eu",
+            "nombre_apis": 1,
+            "organisations": [
+                "Pousse"
+            ],
+            "resultat": "introuvable",
+            "nombre_qui_repondent": 0
+        },
+        {
             "hote": "presaje.sga.defense.gouv.fr",
             "nombre_apis": 1,
             "organisations": [
@@ -2121,6 +2139,15 @@
             ],
             "resultat": "introuvable",
             "nombre_qui_repondent": 0
+        },
+        {
+            "hote": "publikconnect.fr",
+            "nombre_apis": 1,
+            "organisations": [
+                "PublikConnect"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
         },
         {
             "hote": "recherche-entreprises.api.gouv.fr",

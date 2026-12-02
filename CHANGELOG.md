@@ -7,6 +7,50 @@ correctif, publiée automatiquement.
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le projet respecte
 le [versionnage sémantique](https://semver.org/lang/fr/).
 
+## [0.1.3] - 2026-12-02 - Catalogue du 02/12/2026 : 5 entrées, 5 tests changés, 8 autres modifications
+
+### Entrées
+
+- API Composition du foyer RSA - CNAF & MSA | Bouquet API Particulier : Direction interministérielle du numérique, accès restreint, test repond
+- API Composition du foyer RSA - CNAF & MSA | Bouquet API Particulier : Direction interministérielle du numérique, accès restreint, test repond
+- API des maisons des lycéens : Good is Merch, accès ouvert, test repond
+- API Pousse : indice de pousse des champignons : Pousse, accès ouvert, test introuvable
+- API publique PublikConnect : PublikConnect, accès restreint, test repond
+
+### Changements de résultat de test
+
+- API d'écriture de la base nationale de la règlementation de circulation : injoignable -> repond
+- API Diffusion Données Locales : repond -> introuvable
+- API OpenBase : dirigeants, bilans, procédures collectives, score et site web des entreprises françaises : erreur_client -> repond
+- Flux DATEX II des restrictions de circulation : injoignable -> repond
+- Mobilit API : repond -> injoignable
+
+### Autres modifications
+
+- API BDNB Expert : documentation_machine_test
+- API BDNB Open : documentation_machine_test
+- API BDNB Open Plus : documentation_machine_test
+- API Données fondations - Ministère de l’Intérieur | Bouquet API Entreprise : mots_cles
+- API Extrait RCS - Infogreffe | Bouquet API Entreprise : documentation, mots_cles
+- API NATINFo : documentation
+- Mobilit API : documentation_machine_test
+- Signalements sur la Plateforme SignalWeb : organisation
+
+### Listes
+
+- API publiques françaises : 1275
+- Hôtes : 277
+- Accès ouvert : 1109
+- Accès ouvert_avec_compte : 44
+- Accès restreint : 122
+- Test repond : 1083
+- Test acces_refuse : 52
+- Test introuvable : 69
+- Test erreur_client : 18
+- Test erreur_serveur : 3
+- Test injoignable : 15
+- Test non_teste : 35
+
 ## [0.1.2] - 2026-11-25 - Catalogue du 25/11/2026 : 2 entrées, 1 sortie, 36 tests changés, 10 autres modifications
 
 ### Entrées
@@ -148,6 +192,7 @@ le [versionnage sémantique](https://semver.org/lang/fr/).
 - Aucune adresse e-mail ni point de contact publié ; API écartées automatiquement si une valeur contient une adresse IPv4, un motif de clé d'API ou un mot interdit.
 - Garde-fous : rien n'est écrit devant une liste vide, une entrée sans champ obligatoire, plus de 20 % d'API disparues, plus de 30 % d'adresses injoignables ou plus de 25 % de résultats de test changés.
 
+[0.1.3]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.3
 [0.1.2]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.2
 [0.1.1]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.1
 [0.1.0]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.0
