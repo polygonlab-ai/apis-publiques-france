@@ -1,21 +1,21 @@
 {
     "source": "data.gouv.fr, catalogue des API",
     "page": "https://www.data.gouv.fr/dataservices/",
-    "lu_le": "2026-12-02T06:49:27+01:00",
-    "date_source": "2026-12-02",
+    "lu_le": "2026-12-09T06:52:30+01:00",
+    "date_source": "2026-12-09",
     "fichiers": [
         {
             "cle": "catalogue",
             "url": "https://www.data.gouv.fr/api/1/dataservices/",
-            "sha256": "cf4697d7a6773ce85cc36fa5903b80c455b626ab08f66d8821612240ff591cef",
-            "taille": 1861282,
-            "pages": 13,
-            "entrees_lues": 1275,
+            "sha256": "f8d4fdfce186125d65c20c16dd2d6966074a51ac8c35816581568404eadce32e",
+            "taille": 2382996,
+            "pages": 17,
+            "entrees_lues": 1623,
             "entrees_ecartees": 0,
-            "apis_lues": 1275,
-            "adresses_testees": 2259,
-            "requetes": 2296,
-            "duree_test_s": 547
+            "apis_lues": 1623,
+            "adresses_testees": 2949,
+            "requetes": 2989,
+            "duree_test_s": 726
         }
     ]
 }

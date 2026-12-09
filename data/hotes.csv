@@ -1,6 +1,7 @@
 ﻿hote;nombre_apis;organisations;resultat;nombre_qui_repondent
+datacarto.geoguyane.fr;331;GéoGuyane;repond;9
 datarmor.cotesdarmor.fr;251;Département des Côtes d'Armor | Lannion-Trégor Communauté | Musée d'art et d'histoire - Ville de Saint-Brieuc | Saint-Brieuc Armor Agglomération | Ville de Plaintel | Ville de PLERIN;repond;251
-data.grandpoitiers.fr;142;Grand Poitiers Open Data;repond;142
+data.grandpoitiers.fr;141;Grand Poitiers Open Data;repond;141
 data.ademe.fr;112;ADEME;repond;112
 opendata.enedis.fr;100;;repond;100
 opendata.edf.fr;54;Electricité de France;repond;53
@@ -9,16 +10,17 @@ opendata.sqy.fr;35;SAINT-QUENTIN-EN-YVELINES;repond;35
 entreprise.api.gouv.fr;34;Direction interministérielle du numérique;repond;34
 datacarto.opendata-ligair.fr;31;Lig'Air;acces_refuse;0
 particulier.api.gouv.fr;24;Direction interministérielle du numérique | France Travail | Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace;repond;24
+opendata.agenceore.fr;20;Agence ORE;repond;20
 portail-api.meteofrance.fr;20;Météo-France;repond;20
-opendata.agenceore.fr;19;Agence ORE;repond;19
 hubeau.eaufrance.fr;13;Hub’eau;introuvable;0
 data.geopf.fr;12;Institut national de l'information géographique et forestière;repond;3
 data.laposte.fr;12;La Poste;repond;12
 opendata.agglo-saintes.fr;12;Saintes Grandes Rives, l'Agglo;repond;12
 francetravail.io;11;France Travail;repond;11
-api.insee.fr;9;Institut national de la statistique et des études économiques (Insee);acces_refuse;0
+api.insee.fr;8;Institut national de la statistique et des études économiques (Insee);acces_refuse;0
 apicarto.ign.fr;7;Institut national de l'information géographique et forestière;introuvable;0
 georisques.gouv.fr;7;Bureau de Recherches Géologiques et Minières;repond;6
+catalogue.geoguyane.fr;5;GéoGuyane;repond;2
 mapsref.brgm.fr;5;Bureau de Recherches Géologiques et Minières;repond;5
 data.education.gouv.fr;4;Ministères de l'Éducation nationale;repond;4
 opendata.plus.transformation.gouv.fr;4;Direction Interministérielle de la Transformation Publique;injoignable;0
@@ -44,6 +46,7 @@ open.urssaf.fr;2;Unions de Recouvrement des cotisations de Sécurité Sociale et
 openbase.fr;2;OpenBase;repond;2
 partenaires.api.ameli.fr;2;Caisse nationale de l'Assurance Maladie;acces_refuse;0
 plateforme-bal.adresse.data.gouv.fr;2;adresse.data.gouv.fr;introuvable;0
+selectra.info;2;Selectra;repond;2
 services.data.shom.fr;2;Shom;acces_refuse;0
 services.sandre.eaufrance.fr;2;Système d'Information sur l'Eau;repond;2
 twisto-caen.opendatasoft.com;2;Twisto;repond;2
@@ -51,11 +54,12 @@ www.verisav.fr;2;Verisav;repond;1
 aide.rdv-service-public.fr;1;Direction interministérielle du numérique;repond;1
 aides-territoires.beta.gouv.fr;1;Ministère de la Transition écologique;repond;1
 alim.agriculture.gouv.fr;1;Ministère de l'Agriculture, de l'agro-alimentaire et de la souveraineté alimentaire;acces_refuse;0
-anglet-opendatapaysbasque.opendatasoft.com;1;Commune d'Anglet;repond;1
+anglet-opendatapaysbasque.opendatasoft.com;1;Commune d'Anglet;introuvable;0
 api-equides.org;1;COLLECTIF PIXEL;repond;1
 api-fonds-vert.datahub.din.developpement-durable.gouv.fr;1;Ministère de la Transition écologique;introuvable;0
 api-geodae.sante.gouv.fr;1;Ministère des Solidarités et de la Santé;repond;1
 api-maree.fr;1;;repond;1
+api-mobilit.zayven.fr;1;;repond;1
 api-portail.bdnb.io;1;Centre Scientifique et Technique du Batiment;repond;1
 api-rva.sig.rennesmetropole.fr;1;Rennes Métropole;repond;1
 api-sudocuh.datahub.din.developpement-durable.gouv.fr;1;Ministère de la Transition écologique;erreur_serveur;0
@@ -75,11 +79,10 @@ api.idelis.fr;1;Pau Béarn Pyrénées Mobilités;repond;1
 api.indicateurs.ecologie.gouv.fr;1;Ecolab;repond;1
 api.insourcia.io;1;Insourcia;acces_refuse;0
 api.mobilic.beta.gouv.fr;1;Ministère de la Transition écologique;erreur_client;0
-api.mobilit.app;1;;injoignable;0
 api.nocrates.com;1;Nocratès;injoignable;0
 api.opendata.onisep.fr;1;Office national d'information sur les enseignements et les professions;repond;1
 api.orphacode.org;1;Institut national de la santé et de la recherche médicale (Inserm);repond;1
-api.pasdevelib.app;1;PasDeVélib;erreur_client;0
+api.pasdevelib.app;1;PasDeVélib;injoignable;0
 api.renater.fr;1;Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace;injoignable;0
 api.sandre.eaufrance.fr;1;Système d'Information sur l'Eau;repond;1
 api.skiradar.fr;1;Hestia Data;repond;1
@@ -103,7 +106,7 @@ bpce.opendatasoft.com;1;Groupe BPCE;repond;1
 cadastre.data.gouv.fr;1;data.gouv.fr;introuvable;0
 calendrier.api.gouv.fr;1;Direction interministérielle du numérique;repond;1
 candhis.cerema.fr;1;Cerema;acces_refuse;0
-catalogue-apprentissage.intercariforef.org;1;Réseau des Carif-Oref;erreur_serveur;0
+catalogue-apprentissage.intercariforef.org;1;Réseau des Carif-Oref;repond;1
 catalogue.data.anrdi.fr;1;Institut Français de Défense des Droits Numériques;injoignable;0
 catalogue.opendata-ligair.fr;1;Lig'Air;introuvable;0
 catalogue.sigloire.fr;1;DREAL Pays de la Loire;repond;1
@@ -112,6 +115,7 @@ chaville-seineouest.opendatasoft.com;1;Commune de Chaville;repond;1
 climascore.fr;1;ClimaScore;introuvable;0
 comparateurinternet.fr;1;Comparateur Internet;repond;1
 connect.visamundi.io;1;Visamundi;acces_refuse;0
+cotavista.fr;1;;repond;1
 creances.amacunia.fr;1;Amacunia;introuvable;0
 cvec-ctrl.etudiant.gouv.fr;1;Centre National des Œuvres Universitaires et Scolaires;repond;1
 data-cines-indes.koumoul.com;1;Syndicat des Cinémas d'Art, de Répertoire et d'Essai;injoignable;0
@@ -186,6 +190,7 @@ enseignement-agricole.opendatasoft.com;1;Ministère de l'Agriculture, de l'agro-
 equipements.sports.gouv.fr;1;Ministère chargé des Sports;repond;1
 france-chaleur-urbaine.beta.gouv.fr;1;France Chaleur Urbaine;introuvable;0
 france-evasion-regions.com;1;;repond;1
+friedrich-clement.com;1;;introuvable;0
 gels-avoirs.dgtresor.gouv.fr;1;Ministères économiques et financiers;introuvable;0
 geo.api.gouv.fr;1;Direction interministérielle du numérique;repond;1
 geolittoral-data.cerema.fr;1;Cerema;repond;1
@@ -245,6 +250,7 @@ resistance-haute-savoie.fr;1;Résistance Haute-Savoie;repond;1
 ressources.data.sncf.com;1;SNCF;repond;1
 reussir-mon-examen-civique.fr;1;reussir-mon-examen-civique.fr;introuvable;0
 rnb-api.beta.gouv.fr;1;Référentiel National des Bâtiments;repond;1
+rpp.cirad.fr;1;Centre de coopération internationale en recherche agronomique pour le développement;acces_refuse;0
 saint-louis-agglo.opendatasoft.com;1;Saint-Louis Agglomération;repond;1
 sevres-seineouest.opendatasoft.com;1;Ville de Sèvres;repond;1
 si-amiante.sante.gouv.fr;1;Ministère des Solidarités et de la Santé;repond;1
@@ -252,6 +258,12 @@ smt.esante.gouv.fr;1;Agence du Numérique en Santé;repond;1
 syndic.amacunia.fr;1;Amacunia;introuvable;0
 tabular-api.data.gouv.fr;1;data.gouv.fr;introuvable;0
 temoinpublic.fr;1;Témoin public;repond;1
+tempogeo-bati-social-797498865556.europe-west9.run.app;1;TempoGéo;repond;1
+tempogeo-bureaux-vote-797498865556.europe-west9.run.app;1;TempoGéo;repond;1
+tempogeo-codes-postaux-797498865556.europe-west9.run.app;1;TempoGéo;repond;1
+tempogeo-madagascar-pop-797498865556.europe-west9.run.app;1;TempoGéo;repond;1
+tempogeo-societes-cotees-eu-us-uk-797498865556.europe-west9.run.app;1;TempoGéo;repond;1
+tempogeo-societes-cotees-paris-797498865556.europe-west9.run.app;1;TempoGéo;repond;1
 transport.data.gouv.fr;1;Ministère de la Transition écologique;repond;1
 vanves-seineouest.opendatasoft.com;1;Ville de Vanves;repond;1
 wallet.esw.esante.gouv.fr;1;Agence du Numérique en Santé;repond;1
@@ -268,7 +280,7 @@ www.herault-data.fr;1;Département de l'Hérault;repond;1
 www.horizonapp.link;1;Horizon;repond;1
 www.idref.fr;1;Agence bibliographique de l'enseignement supérieur;repond;1
 www.info-financiere.gouv.fr;1;Premier ministre;repond;1
-www.insee.fr;1;Sailly-Lez-Lannoy;repond;1
+www.insee.fr;1;Sailly-Lez-Lannoy;injoignable;0
 www.myfrenchtool.com;1;;repond;1
 www.opendata56.fr;1;Ville de Lorient;repond;1
 www.quivad.fr;1;QuiVad;repond;1

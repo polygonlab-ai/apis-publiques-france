@@ -55,30 +55,31 @@ Chiffres générés à chaque version, à partir de `data/apis.json`. La liste d
 [`LISTE.md`](LISTE.md).
 
 <!-- catalogue:debut -->
-Catalogue du 02/12/2026 : 1275 API, 277 hôtes, 209 organisations. Fichiers complets : [`data/apis.json`](data/apis.json) et [`data/apis.csv`](data/apis.csv). Liste par organisation : [`LISTE.md`](LISTE.md).
+Catalogue du 09/12/2026 : 1623 API, 289 hôtes, 213 organisations. Fichiers complets : [`data/apis.json`](data/apis.json) et [`data/apis.csv`](data/apis.csv). Liste par organisation : [`LISTE.md`](LISTE.md).
 
 | Type d'accès | Valeur | API |
 |---|---|---:|
-| Ouvert | `ouvert` | 1109 |
-| Ouvert avec compte | `ouvert_avec_compte` | 44 |
+| Ouvert | `ouvert` | 1456 |
+| Ouvert avec compte | `ouvert_avec_compte` | 45 |
 | Restreint | `restreint` | 122 |
 
 | Résultat du test | Valeur | API |
 |---|---|---:|
-| Répond | `repond` | 1083 |
-| Accès refusé | `acces_refuse` | 52 |
-| Introuvable | `introuvable` | 69 |
-| Erreur du client | `erreur_client` | 18 |
-| Erreur du serveur | `erreur_serveur` | 3 |
-| Injoignable | `injoignable` | 15 |
-| Non testé | `non_teste` | 35 |
+| Répond | `repond` | 1103 |
+| Accès refusé | `acces_refuse` | 214 |
+| Introuvable | `introuvable` | 232 |
+| Erreur du client | `erreur_client` | 17 |
+| Erreur du serveur | `erreur_serveur` | 4 |
+| Injoignable | `injoignable` | 16 |
+| Non testé | `non_teste` | 37 |
 
 Les 20 organisations qui publient le plus d'API :
 
 | Organisation | API |
 |---|---:|
+| GéoGuyane | 337 |
 | Département des Côtes d'Armor | 201 |
-| Grand Poitiers Open Data | 142 |
+| Grand Poitiers Open Data | 141 |
 | ADEME | 113 |
 | Direction interministérielle du numérique | 68 |
 | Electricité de France | 54 |
@@ -87,8 +88,8 @@ Les 20 organisations qui publient le plus d'API :
 | Lig'Air | 32 |
 | Institut national de l'information géographique et forestière | 23 |
 | Météo-France | 21 |
+| Agence ORE | 20 |
 | Lannion-Trégor Communauté | 20 |
-| Agence ORE | 19 |
 | France Travail | 13 |
 | Hub’eau | 13 |
 | Bureau de Recherches Géologiques et Minières | 12 |
@@ -96,7 +97,6 @@ Les 20 organisations qui publient le plus d'API :
 | Saintes Grandes Rives, l'Agglo | 12 |
 | Ministère de la Transition écologique | 11 |
 | Saint-Brieuc Armor Agglomération | 11 |
-| Musée d'art et d'histoire - Ville de Saint-Brieuc | 10 |
 
 <!-- catalogue:fin -->
 

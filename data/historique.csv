@@ -1321,3 +1321,360 @@
 2026-12-02;entree;6b07f87869e9278097c5c4ff;API publique PublikConnect;PublikConnect, accès restreint, test repond
 2026-12-02;changement_test;69bbe41698e96dfd63d2fa19;Flux DATEX II des restrictions de circulation;injoignable -> repond
 2026-12-02;changement_test;69e2b11f9d3f211457fec0de;Mobilit API;repond -> injoignable
+2026-12-09;entree;6b16d81778ea651ea6bcf809;API Cotavista;sans organisation, accès ouvert, test repond
+2026-12-09;entree;6b180677edae3f6ab087dd3c;API de recherche des marchés publics ouverts en Europe;sans organisation, accès ouvert, test introuvable
+2026-12-09;entree;6b129381d17cd3532394f142;API EJP Selectra;Selectra, accès ouvert, test repond
+2026-12-09;changement_test;6a84af8a333e729a11a0a372;API PasDeVélib;erreur_client -> injoignable
+2026-12-09;entree;6b12c664b7e34f8ab42a42a4;API Tempo Selectra;Selectra, accès ouvert, test repond
+2026-12-09;entree;6b1842c49c730cf3fa8b7859;Arrêtés préfectoraux de protection de Biotope (APB) de Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842d59c730cf3fa8b7866;Arrêtés préfectoraux de protection de Biotope (APB) de Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842e69c730cf3fa8b7872;Atlas des savanes de Guyane : localisation, patrimonialité et menaces -2022 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18411e9c730cf3fa8b7732;Attributions foncières agricoles (2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842e89c730cf3fa8b7873;Attributions foncières agricoles (2023) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18412b9c730cf3fa8b773f;Autorisation d'exploitation minière (AEX) de Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842129c730cf3fa8b77eb;Autorisation d'exploitation minière (AEX) de Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842399c730cf3fa8b780a;Autorisation d'exploitation minière (AEX) de Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842559c730cf3fa8b7821;Autorisation d'exploitation minière (AEX) de Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18428b9c730cf3fa8b784e;Autorisations d'exploitation de carrières de Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841469c730cf3fa8b7756;Bâti autorisé ayant fait l'objet d'un permis de construire déposé entre 1999 et 2015 (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842179c730cf3fa8b77f0;Bâti autorisé ayant fait l'objet d'un permis de construire déposé entre 1999 et 2015 (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1840df9c730cf3fa8b771e;Bâti autorisé ayant fait l'objet d'un permis de construire déposé entre 1999 et 2019 (2023) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841569c730cf3fa8b7763;Bati spontané quartier Baka Pasi, Saint-Laurent du Maroni 1987 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18415f9c730cf3fa8b776a;Bati spontané quartier Baka Pasi, Saint-Laurent du Maroni 1999 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842799c730cf3fa8b783f;Bati spontané quartier Baka Pasi, Saint-Laurent du Maroni 2006 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18418c9c730cf3fa8b7780;Bati spontané quartier Baka Pasi, Saint-Laurent du Maroni 2011 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842589c730cf3fa8b7824;Bati spontané quartier Baka Pasi, Saint-Laurent du Maroni 2015 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841879c730cf3fa8b777b;Bati spontané quartier Baka Pasi, Saint-Laurent du Maroni 2017 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841319c730cf3fa8b7743;Bati spontané quartier Bibi, Saint-Laurent du Maroni 1987 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841b39c730cf3fa8b779e;Bati spontané quartier Bibi, Saint-Laurent du Maroni 1999 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18413b9c730cf3fa8b774d;Bati spontané quartier Bibi, Saint-Laurent du Maroni 2006 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18419a9c730cf3fa8b778a;Bati spontané quartier Paul Isnard, Saint-Laurent du Maroni 1999 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841239c730cf3fa8b7736;Bati spontané quartier Paul Isnard, Saint-Laurent du Maroni 2006 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842859c730cf3fa8b7848;Bati spontané quartier Paul Isnard, Saint-Laurent du Maroni 2011 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842dc9c730cf3fa8b786b;Bati spontané quartier Paul Isnard, Saint-Laurent du Maroni 2015 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841b69c730cf3fa8b779f;Bati spontané quartier Paul Isnard, Saint-Laurent du Maroni 2017 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842359c730cf3fa8b7806;Bâtiments du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841219c730cf3fa8b7735;Bâtiments du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841b09c730cf3fa8b779b;Bâtiments du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842c59c730cf3fa8b785a;Bâtiments du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842249c730cf3fa8b77f9;Bornes du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18426d9c730cf3fa8b7834;Bornes du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841c59c730cf3fa8b77ad;Bornes du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842cf9c730cf3fa8b7861;Bornes du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1840f09c730cf3fa8b772d;Carte des emprises des images satellite Pléiades, SPOT 6/7, Lidar, Prises de vues aériennes et levé topo, Guyane (service WMS);GéoGuyane, accès ouvert, test repond
+2026-12-09;entree;6b1841d99c730cf3fa8b77bd;Cartes de bruits stratégiques, CBS, Guyane, 2016 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841869c730cf3fa8b777a;Cartes de bruits stratégiques, courbes isophones, Guyane, 2016 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18424e9c730cf3fa8b781c;Cartes de bruits stratégiques, zone de bruit, Guyane, 2016 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18426c9c730cf3fa8b7833;Cartographie bancs de sable et sauts du Maroni - Guyane 2023 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1840e59c730cf3fa8b7723;Cartographie SDOM (service WMS);GéoGuyane, accès ouvert, test repond
+2026-12-09;changement_test;688374f1903ca948b2c7cbb6;Catalogue Apprentissage;erreur_serveur -> repond
+2026-12-09;entree;6b1842619c730cf3fa8b782a;Centres de Protection Maternelle et Infantile (PMI) de Guyane en 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842c09c730cf3fa8b7856;Centres Délocalisés de Prévention et de Soins (CDPS) de Guyane en 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841a29c730cf3fa8b7790;Centres hospitaliers de Guyane en 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841ab9c730cf3fa8b7796;Communes du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842769c730cf3fa8b783c;Communes du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842039c730cf3fa8b77df;Communes du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18427d9c730cf3fa8b7841;Communes du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842bd9c730cf3fa8b7853;Communes du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841f59c730cf3fa8b77d4;Cours d'eau du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841499c730cf3fa8b7759;Cours d'eau du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841e39c730cf3fa8b77c4;Cours d'eau du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842569c730cf3fa8b7822;Cours d'eau du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842449c730cf3fa8b7813;couverture forêt de fin 2018 sur l'emprise de la Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841619c730cf3fa8b776c;Curiosités architecturales et paysagères de la ville de Cayenne (2015) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841f89c730cf3fa8b77d7;Curiosités architecturales et paysagères de la ville de Saint-Laurent du Maroni (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841459c730cf3fa8b7755;DCE, Objectifs d'état assignés aux masses d'eau côtières - Guyane - Version Etat des lieux 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841809c730cf3fa8b7775;DCE, Objectifs d'état assignés aux masses d'eau cours d'eau - Guyane - Version Etat des lieux 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841249c730cf3fa8b7737;"DCE, Objectifs d'état assignés aux masses d'eau de transition - Guyane - Version Etat des lieux 2019"" (service WFS)";GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841549c730cf3fa8b7761;DCE, Objectifs d'état assignés aux masses d'eau plan d'eau - Guyane - Version Etat des lieux 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842689c730cf3fa8b782f;Déforestation et orpaillage en Guyane entre 2000 et 2018 (service WMS);GéoGuyane, accès ouvert, test repond
+2026-12-09;entree;6b1841259c730cf3fa8b7738;Délimitation du Domaine Public Maritime (DPM), Île de Cayenne, avril 2018 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841d69c730cf3fa8b77ba;Dentistes libéraux de Guyane en 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841dd9c730cf3fa8b77c0;Dents creuses issues du recensement insalubrité sur le centre-bourg de Saint-Georges de l'Oyapock (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1840dc9c730cf3fa8b771b;Distribution du Coq-de-roche orange en Guyane (2014) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842069c730cf3fa8b77e2;Documents d'urbanisme en vigueur en Guyane (service WMS);GéoGuyane, accès ouvert, test repond
+2026-12-09;entree;6b1841609c730cf3fa8b776b;Domaine Forestier Permanent (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842389c730cf3fa8b7809;Domaine Forestier Permanent (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842229c730cf3fa8b77f7;Emprise des projets soumis à études d’impacts en Guyane de 2011 à 2017 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841b29c730cf3fa8b779d;Emprises des acquisitions d'images satellite - ONF Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18416a9c730cf3fa8b7772;Emprises des images satellite Pléiades, SPOT 6/7, Lidar, Prises de vues aériennes et levé topo, Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841ba9c730cf3fa8b77a3;Emprises des images satellites acquises (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842639c730cf3fa8b782c;Emprises des images satellites acquises (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841209c730cf3fa8b7734;Emprises des images satellites PLEIADE et SPOT commandées par la DEAL Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841ee9c730cf3fa8b77cf;Emprises des images satellites PLEIADE et SPOT commandées par la DEAL Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841d29c730cf3fa8b77b6;Emprises des images satellites PLEIADE et SPOT commandées par la DGTM Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1840ef9c730cf3fa8b772c;Emprises des levés topographique Acquis (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841cb9c730cf3fa8b77b1;Emprises des prises de vue aérienne acquises (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18427f9c730cf3fa8b7843;Emprises Lidar acquis (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842829c730cf3fa8b7846;Emprises Lidar acquis (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841af9c730cf3fa8b779a;Emprises Lidar en cours (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18420a9c730cf3fa8b77e4;Emprises Lidar projet (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841fa9c730cf3fa8b77d8;Ensemble du territoire de Guyane situé en dehors d'une zone agricole (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842379c730cf3fa8b7808;Etablissements médico sociaux de Guyane en 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;changement_test;6690725b91994f3bce1ff6b1;Explore API v2 https://anglet-opendatapaysbasque.opendatasoft.com;repond -> introuvable
+2026-12-09;entree;6b18416b9c730cf3fa8b7773;Forêts aménagées de l'ONF (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842309c730cf3fa8b7802;Frontière entre Guyane française – Suriname (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841419c730cf3fa8b7751;Hydro-ecoregions de la Guyane, (2005) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;changement_test;6936e774bce9fbf412b699d6;Insee;repond -> injoignable
+2026-12-09;entree;6b1842c99c730cf3fa8b785d;Inventaire de la macrofaune benthique (2011), benthos (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18422c9c730cf3fa8b7800;Inventaire de la macrofaune benthique (2011), cétacés (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842029c730cf3fa8b77de;Inventaire de la macrofaune benthique (2011), oiseaux (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841639c730cf3fa8b776d;Inventaire de la macrofaune benthique (2011), stations (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841ea9c730cf3fa8b77ca;Inventaire des levés topographiques de la DEAL Guyane, emprises (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841ef9c730cf3fa8b77d0;Itinéaires de randonnées terrestres et nautiques de Guyane (2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6917121d894390df6d844017;L'Entre-deux Cours;sans organisation, accès ouvert, test non_teste
+2026-12-09;entree;6b1842719c730cf3fa8b7838;Laboratoires de Guyane en 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842b99c730cf3fa8b7851;Les accidents corporels de la route en Guyane,2018 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842809c730cf3fa8b7844;Les Installation Classées pour la Protection de l'Environnement (ICPE),Guyane,2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841939c730cf3fa8b7785;Les Installation Classées pour la Protection de l'Environnement (ICPE),Guyane,2020 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841329c730cf3fa8b7744;Lieux-dits du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841e89c730cf3fa8b77c8;Lieux-dits du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1840e89c730cf3fa8b7726;Lieux-dits du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18415e9c730cf3fa8b7769;Lieux-dits du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18412f9c730cf3fa8b7741;Limites des communes de Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841d19c730cf3fa8b77b5;Limites des communes de Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841349c730cf3fa8b7746;Limte d'influence amont de la marée en Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841fe9c730cf3fa8b77db;Linéaires divers du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18420d9c730cf3fa8b77e7;Linéaires divers du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18424c9c730cf3fa8b781a;Linéaires divers du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842749c730cf3fa8b783a;Linéaires divers du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841ed9c730cf3fa8b77cd;Logement Locatif Social (LLS) existants de Guyane (2017) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18418d9c730cf3fa8b7781;Logement Locatif Social (LLS) existants et en projets de Guyane (2017) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841a59c730cf3fa8b7792;Logements Locatifs Sociaux (LLS) en projets de Guyane (2017) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842789c730cf3fa8b783e;Logements Locatifs Sociaux (LLS) en projets de Guyane (2017) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842cb9c730cf3fa8b785e;Logements Locatifs Sociaux (LLS) existants de Guyane (2017) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18421a9c730cf3fa8b77f3;Logements Locatifs Sociaux (LLS) existants et en projets de Guyane (2017) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18428a9c730cf3fa8b784d;Masque forêt été 2017 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841449c730cf3fa8b7754;Masque forêt été 2017 V2 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18419c9c730cf3fa8b778c;Masse d'eau Plan d'eau - Guyane 2022 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841be9c730cf3fa8b77a6;Masse d'eau Plan d'eau - Guyane 2022 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842e59c730cf3fa8b7871;Masse d'eau Plan d'eau - Guyane 2022 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842409c730cf3fa8b780f;Masse d'eau plan d'eau (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841ca9c730cf3fa8b77b0;Masses d'eau Côtières - Guyane 2022 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842659c730cf3fa8b782e;Masses d'eau Côtières - Guyane 2022 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1840db9c730cf3fa8b771a;Masses d'eau Côtières - Guyane - Version Etat des lieux 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842819c730cf3fa8b7845;Masses d'eau Cours d'eau - Guyane - Version Etat des lieux 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18413a9c730cf3fa8b774c;Masses d'eau de transition - Guyane 2022 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841e49c730cf3fa8b77c5;Masses d'eau de transition - Guyane 2022 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841369c730cf3fa8b7748;Masses d'eau de transition - Guyane - Version Etat des lieux 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841509c730cf3fa8b775f;Masses d'eau en Guyane (service WMS);GéoGuyane, accès ouvert, test repond
+2026-12-09;entree;6b1841b79c730cf3fa8b77a0;Masses d'eau rivière - Guyane 2022 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842369c730cf3fa8b7807;Masses d'eau rivière - Guyane 2022 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842469c730cf3fa8b7815;Matrice des emprises (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842e09c730cf3fa8b786d;Médecins libéraux de Guyane en 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;changement_test;69e2b11f9d3f211457fec0de;Mobilit API;injoignable -> repond
+2026-12-09;entree;6b1841ad9c730cf3fa8b7798;Modelés géomorphologiques Guyane, 2014 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841e09c730cf3fa8b77c1;Montants de loyers privés médians en 2022 en Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1840da9c730cf3fa8b7719;Montants de loyers privés médians en 2023 en Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841fd9c730cf3fa8b77da;NAVIGATEUR SDOM (service WMS);GéoGuyane, accès ouvert, test repond
+2026-12-09;entree;6b1841659c730cf3fa8b776f;Numéros de voiries du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841e19c730cf3fa8b77c2;Numéros de voiries du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841ae9c730cf3fa8b7799;Numéros de voiries du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841bf9c730cf3fa8b77a7;Numéros de voiries du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842489c730cf3fa8b7816;Observatoire de l'habitat AUDeG (service WMS);GéoGuyane, accès ouvert, test repond
+2026-12-09;entree;6b1842219c730cf3fa8b77f6;Observatoire de la Dynamique Côtière de Guyane, levés du trait de côte de novembre 2016 sur le secteur de Kourou (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1840ea9c730cf3fa8b7728;Occupation du sol 2005 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18428e9c730cf3fa8b784f;Occupation du sol 2005 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18413c9c730cf3fa8b774e;Occupation du sol 2015 sur la bande littorale de Guyane réalisée par l'ONF (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18424a9c730cf3fa8b7818;Occupation du sol Guyane 2001 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18423a9c730cf3fa8b780b;Occupation du sol Guyane 2015 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18423e9c730cf3fa8b780e;ODyC Guyane, levés du trait de côte d'octobre 2014 sur le secteur de Kourou (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842629c730cf3fa8b782b;ODyC Guyane, levés du trait de côte de décembre 2017 sur le secteur d’Awala-Yalimapo (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841d59c730cf3fa8b77b9;ODyC Guyane, levés du trait de côte de mars 2018 sur le secteur de Kourou (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842869c730cf3fa8b7849;ODyC Guyane, levés du trait de côte de novembre 2015 sur le secteur de Kourou (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842d69c730cf3fa8b7867;ODyC Guyane, levés du trait de côte de novembre 2017 sur le secteur de Kourou (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18418f9c730cf3fa8b7782;ODyC Guyane, levés du trait de côte de novembre 2017 sur le secteur de l'Île de Cayenne (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842be9c730cf3fa8b7854;ODyC Guyane, levés du trait de côte de novembre 2019 sur le secteur de Awala-Yalimapo (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18419f9c730cf3fa8b778e;ODyC Guyane, levés du trait de côte de novembre 2019 sur le secteur de Kourou (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18427b9c730cf3fa8b7840;ODyC Guyane, levés du trait de côte de novembre 2019 sur le secteur de l'Île de Cayenne (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18419b9c730cf3fa8b778b;ODyC Guyane, levés du trait de côte de novembre 2019 sur le secteur de Macouria (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842299c730cf3fa8b77fe;ODyC Guyane, levés du trait de côte de novembre 2020 sur le secteur de Awala-Yalimapo (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18426f9c730cf3fa8b7836;ODyC Guyane, levés du trait de côte de novembre 2020 sur le secteur de Kourou (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842339c730cf3fa8b7805;ODyC Guyane, levés du trait de côte de novembre 2020 sur le secteur de l'Île de Cayenne (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841e99c730cf3fa8b77c9;ODyC Guyane, levés du trait de côte de novembre 2020 sur le secteur de Macouria (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841649c730cf3fa8b776e;ODyC Guyane, levés du trait de côte de novembre 2021 sur le secteur de Awala-Yalimapo (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841f79c730cf3fa8b77d6;ODyC Guyane, levés du trait de côte de octobre 2018 sur le secteur de Awala-Yalimapo (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841439c730cf3fa8b7753;ODyC Guyane, levés du trait de côte de octobre 2018 sur le secteur de Kourou (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842e39c730cf3fa8b7870;ODyC Guyane, levés du trait de côte de octobre 2018 sur le secteur de l'île de Cayenne (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841839c730cf3fa8b7777;ODyC Guyane, levés du trait de côte de octobre 2018 sur le secteur de Macouria (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842159c730cf3fa8b77ee;ODyC Guyane, levés du trait de côte de octobre 2021 sur le secteur de Kourou (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1840ee9c730cf3fa8b772b;ODyC Guyane, levés du trait de côte de octobre 2021 sur le secteur de Macouria (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841cd9c730cf3fa8b77b2;ODyC Guyane, levés du trait de côte de octobre et juillet 2021 sur le secteur de l'Île de Cayenne (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841829c730cf3fa8b7776;ODyC Guyane, levés du trait de côte de septembre 2022 sur le secteur de Kourou (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842c19c730cf3fa8b7857;ODyC Guyane, levés du trait de côte de Septembre 2022 sur le secteur de Macouria (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18424f9c730cf3fa8b781d;ODyC Guyane, levés du trait de côte en 2022 sur le secteur d’Awala-Yalimapo (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1840e99c730cf3fa8b7727;ODyC Guyane, limite de la position des bancs de vase, 2018 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18425b9c730cf3fa8b7826;ODyC Guyane, limite de la position des bancs de vase, 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842529c730cf3fa8b7820;ODyC Guyane, limite de la position des bancs de vase, 2020 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842189c730cf3fa8b77f1;ODyC Guyane, limite de la position des bancs de vase, 2021 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841399c730cf3fa8b774b;ODyC Guyane, localisation des sites suivis (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18414e9c730cf3fa8b775d;ODyC Guyane, localisation des sites suivis (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842d39c730cf3fa8b7864;ODyC Guyane, localisation des sites suivis (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842519c730cf3fa8b781f;ODyC Guyane, position du trait de côte du littoral guyanais en 1950 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842d49c730cf3fa8b7865;ODyC Guyane, position du trait de côte du littoral guyanais en 1988 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18427e9c730cf3fa8b7842;ODyC Guyane, position du trait de côte du littoral guyanais en 1997 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842699c730cf3fa8b7830;ODyC Guyane, position du trait de côte du littoral guyanais en 2006 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842579c730cf3fa8b7823;ODyC Guyane, position du trait de côte du littoral guyanais en 2013 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1840e39c730cf3fa8b7720;Outil du Foncier Agricole de Guyane (service WMS);GéoGuyane, accès ouvert, test erreur_serveur
+2026-12-09;entree;6b1842ba9c730cf3fa8b7852;Outil du Foncier Agricole (service WMS);GéoGuyane, accès ouvert, test repond
+2026-12-09;entree;6b1842099c730cf3fa8b77e3;Parcellaire forestier de l'ONF (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18412a9c730cf3fa8b773d;Parcelle ONF Classement officiel (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18415a9c730cf3fa8b7766;Parcelles cadastrales appartenant au domaine privé de l'état situées en zone agricoles (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842cd9c730cf3fa8b785f;Parcelles du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841f09c730cf3fa8b77d1;Parcelles du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841559c730cf3fa8b7762;Parcelles du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841859c730cf3fa8b7779;Parcelles du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841cf9c730cf3fa8b77b4;Parcelles du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842779c730cf3fa8b783d;Parcelles du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18425c9c730cf3fa8b7827;Pédologie de la Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842209c730cf3fa8b77f5;Périmètre du projet d'aménagement de la RN1 en Guyane, 2019 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841289c730cf3fa8b773b;Périmètre du projet d'aménagement de la RN1 entre l'échangeur Balata et le giratoire des Maringouins, 2024 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842609c730cf3fa8b7829;Périmètres d'intervention du Conservatoire du littoral (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842729c730cf3fa8b7839;Périmètres des TRI du district fleuves et cours d'eau côtiers de la Guyane, 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842d09c730cf3fa8b7862;Périmètres des zone d’aménagement concerté (ZAC) de Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842879c730cf3fa8b784a;Périmètres des Zones d'Activités Économiques (ZAE) de 2018 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842c29c730cf3fa8b7858;Périmètres des Zones d'Activités Économiques (ZAE) de 2018 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841ce9c730cf3fa8b77b3;Périmètres des Zones d’Aménagement Différé (ZAD) en Guyane, 2018 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842009c730cf3fa8b77dd;Périmètres des Zones d’Aménagement Différé (ZAD) en Guyane,2024 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842ce9c730cf3fa8b7860;Périmètres des Zones d’Aménagement Différé (ZAD) en Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841da9c730cf3fa8b77be;Pharmacies de Guyane en 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b16b23c70263cbe76d732aa;Plage de PRM par GRD;Agence ORE, accès ouvert, test repond
+2026-12-09;entree;6b18420b9c730cf3fa8b77e5;Ponctuels divers du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842059c730cf3fa8b77e1;Ponctuels divers du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841dc9c730cf3fa8b77bf;Ponctuels divers du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841fc9c730cf3fa8b77d9;Ponctuels divers du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841269c730cf3fa8b7739;Potentiels fonciers (2019) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842889c730cf3fa8b784b;PPRN, Casiers du plan de prévention des risques naturels d'inondation de Kourou, 2004 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1840f39c730cf3fa8b772f;PPRN, Casiers du plan de prévention des risques naturels d'inondation de l'île de Cayenne, 2001 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18419e9c730cf3fa8b778d;PPRN, Périmètres du plan de prévention des risques naturels d'inondation de Kourou, 2004 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1840de9c730cf3fa8b771d;PPRN, Périmètres du plan de prévention des risques naturels d'inondation de l'île de Cayenne, 2001 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18414f9c730cf3fa8b775e;PPRN, Périmètres du plan de prévention des risques naturels d'inondation de Macouria, 2013 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841e29c730cf3fa8b77c3;PPRN, Périmètres du plan de prévention des risques naturels d'inondation de Roura, secteur Cacao, 2002 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842149c730cf3fa8b77ed;PPRN, Périmètres du plan de prévention des risques naturels d'inondation évisé de Roura, secteur Cacao, 2012 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841ac9c730cf3fa8b7797;PPRN, Périmètres du plan de prévention des risques naturels inondation de Sinnamary, 2002 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18426e9c730cf3fa8b7835;PPRN, Périmètres du plan de prévention des risques naturels littoraux de Kourou, 2002 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1840ec9c730cf3fa8b772a;PPRN, Périmètres du plan de prévention des risques naturels littoraux de l'île de Cayenne, 2001 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841a39c730cf3fa8b7791;PPRN, Zone d'aléa du plan de prévention des risques naturels d'inondation de Kourou, 2004 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18415b9c730cf3fa8b7767;PPRN, Zone d'aléa du plan de prévention des risques naturels d'inondation de l'île de Cayenne, 2001 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18423d9c730cf3fa8b780d;PPRN, Zone d'aléa du plan de prévention des risques naturels d'inondation de Roura, secteur Cacao, 2002 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1840eb9c730cf3fa8b7729;PPRN, Zone d'aléa du plan de prévention des risques naturels d'inondation de Sinnamary, 2002 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842319c730cf3fa8b7803;PPRN, Zone d'aléa du plan de prévention des risques naturels littoraux de Kourou (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841279c730cf3fa8b773a;PPRN, Zone d'aléa du plan de prévention des risques naturels littoraux de l'île de Cayenne, 2001 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18418b9c730cf3fa8b777f;PPRN, Zone d'aléa du plan de prévention des risques naturels littoraux de l'île de Cayenne, 2001 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841519c730cf3fa8b7760;PPRN, Zone d'aléa du plan de prévention des risques naturels mouvement de terrain de l'île de Cayenne, 2001 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841339c730cf3fa8b7745;PPRN, Zone réglementée du plan de prévention des risques naturels d'inondation de Kourou, 2004 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842269c730cf3fa8b77fb;PPRN, Zone réglementée du plan de prévention des risques naturels d'inondation de l'île de Cayenne, 2001 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841309c730cf3fa8b7742;PPRN, Zone réglementée du plan de prévention des risques naturels d'inondation de Sinnamary, 2002 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841a89c730cf3fa8b7795;PPRN, Zone réglementée du plan de prévention des risques naturels inondation de Roura, secteur Cacao, 2002 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841b89c730cf3fa8b77a1;PPRN,Zone réglementée du plan de prévention des risques naturels inondation de Saint-Laurent du Maroni,2022 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841889c730cf3fa8b777c;PPRN, Zone réglementée du plan de prévention des risques naturels inondation et littoraux modifié de Mana, 2015 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841d49c730cf3fa8b77b8;PPRN, Zone réglementée du plan de prévention des risques naturels inondation modifié de Macouria, 2013 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842899c730cf3fa8b784c;PPRN, Zone réglementée du plan de prévention des risques naturels inondation modifié de Macouria, 2013 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841669c730cf3fa8b7770;PPRN, Zone réglementée du plan de prévention des risques naturels littoraux de Kourou, zonage linéaire, 2002 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841699c730cf3fa8b7771;PPRN, Zone réglementée du plan de prévention des risques naturels littoraux de Kourou, zonage surfacique, 2002 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841489c730cf3fa8b7758;PPRN, Zone réglementée du plan de prévention des risques naturels littoraux de l'île de Cayenne, zonage surfacique, 2001 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18423b9c730cf3fa8b780c;PPRN, Zone réglementée du plan de prévention des risques naturels littoraux de l'île de Cayenne, zonage surfacique, 2001 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1840dd9c730cf3fa8b771c;PPRN, Zone réglementée du plan de prévention des risques naturels mouvement de terrain de l'île de Cayenne, 2001 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841849c730cf3fa8b7778;PPRN, Zones réglementées (fusion des surfaces) des plans de prévention des risques naturels inondations de Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841bd9c730cf3fa8b77a5;PPRN, Zones réglementées (fusion des surfaces) des plans de prévention des risques naturels inondations de Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841d79c730cf3fa8b77bb;PPRN, Zones réglementées (fusion des surfaces) des plans de prévention des risques naturels inondations de Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18424d9c730cf3fa8b781b;PPRN, Zones réglementées (fusion des surfaces) des plans de prévention des risques naturels inondations de Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842649c730cf3fa8b782d;PPRN, Zones réglementées (fusion des surfaces) des plans de prévention des risques naturels inondations de Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842839c730cf3fa8b7847;PPRN, Zones réglementées (fusion des surfaces) des plans de prévention des risques naturels inondations de Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18413f9c730cf3fa8b7750;PPRT, Périmètres du plan de prévention des risques technologiques de la SARA à Dégrad des Cannes sur la commune de Rémire Montjoly (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841379c730cf3fa8b7749;PPRT, Périmètres du plan de prévention des risques technologiques du CSG à Kourou et Sinnamary (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841e59c730cf3fa8b77c6;PPRT - Zonage réglementaire du plan de prévention des risques technologiques de la Montagne des Serpents, Roura 2024 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842279c730cf3fa8b77fc;Principales pistes forestières (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842459c730cf3fa8b7814;Principaux sites touristiques de Guyane (2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842239c730cf3fa8b77f8;Professionnels de santé paramédicaux libéraux de Guyane en 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842329c730cf3fa8b7804;Propriétés foncières de Guyane (2017) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18413d9c730cf3fa8b774f;Recensement du bâti spontané présent en 2011 (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841ff9c730cf3fa8b77dc;Recensement du bâti spontané présent en 2011 (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842429c730cf3fa8b7810;Recensement du bâti spontané présent en 2011 (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842e29c730cf3fa8b786f;Recensement du bâti spontané présent en 2011 (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841a69c730cf3fa8b7793;Recensement du bâti spontané présent en 2015 (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842db9c730cf3fa8b786a;Recensement du bâti spontané présent en 2015 (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841c09c730cf3fa8b77a8;Repères géodésiques du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841c79c730cf3fa8b77ae;Repères géodésiques du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841c89c730cf3fa8b77af;Repères géodésiques du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842509c730cf3fa8b781e;Repères géodésiques du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b16b1747535fa24881bc0e2;Repères sur les Pesticides et les Pratiques - API;Centre de coopération internationale en recherche agronomique pour le développement, accès ouvert_avec_compte, test acces_refuse
+2026-12-09;entree;6b1842259c730cf3fa8b77fa;Réseau d'Acteurs engagés dans la Transition Agroécologique en Guyane (TAE) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841f39c730cf3fa8b77d3;Réseaux d'Alimentation en Eau Potable (AEP issu de la BDD RAEPA) - Guyane (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841a79c730cf3fa8b7794;Réseaux d'Assainissement Eaux usées (EU issu de la BDD RAEPA ) - Guyane (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841479c730cf3fa8b7757;Réserve Naturelle Nationale de Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18414b9c730cf3fa8b775b;Réserve Naturelle Nationale de Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841eb9c730cf3fa8b77cb;Réserves Biologique Intégrale et Dirigée de Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841299c730cf3fa8b773c;Sages-femmes libérales de Guyane en 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841e69c730cf3fa8b77c7;Savanes du littoral de Guyane (2015) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841bb9c730cf3fa8b77a4;SDOM, éléments de cartographie (service WMS);GéoGuyane, accès ouvert, test erreur_serveur
+2026-12-09;entree;6b1840f29c730cf3fa8b772e;SDOM GUYANE,2021 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841c39c730cf3fa8b77aa;SDOM ZONE 0 GUYANE,2021 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18418a9c730cf3fa8b777d;SDOM ZONE 0 POTENTIELLE GUYANE,2021 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1840e49c730cf3fa8b7721;SDOM ZONE 1 GUYANE,2021 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18426b9c730cf3fa8b7831;SDOM ZONE 2 GUYANE, 2021 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18422b9c730cf3fa8b77ff;Secteurs d'urbanisation spontanée ayant fait l'objet de visites de terrain (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18420e9c730cf3fa8b77e8;Secteurs forestiers de l'ONF (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842d19c730cf3fa8b7863;Sections du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18415d9c730cf3fa8b7768;Sections du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18420f9c730cf3fa8b77e9;Sections du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18424b9c730cf3fa8b7819;Sections du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842199c730cf3fa8b77f2;Segments cyclables de Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841a09c730cf3fa8b778f;Service de découverte (CSW) du catalogue GéoGuyane;GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18416d9c730cf3fa8b7774;Service de téléchargement cartographique (WFS) de GéoGuyane;GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842919c730cf3fa8b7850;Service de téléchargement simple (ATOM) de GéoGuyane;GéoGuyane, accès ouvert, test repond
+2026-12-09;entree;6b1841d39c730cf3fa8b77b7;Service de transformation de coordonnées de GéoGuyane;GéoGuyane, accès ouvert, test repond
+2026-12-09;entree;6b1840fa9c730cf3fa8b7731;Service de visualisation cartographique (WMS) de GéoGuyane;GéoGuyane, accès ouvert, test repond
+2026-12-09;entree;6b1840e19c730cf3fa8b771f;servitudes d'utilite publique AC2 - assiettes relatives aux sites inscrits et classes en Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841359c730cf3fa8b7747;servitudes d'utilite publique AC2 - generateurs relatifs aux sites inscrits et classes en Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842289c730cf3fa8b77fd;servitudes d'utilite publique PM3 - assiettes relatives aux plans de prévention des risques technologiques en Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842c69c730cf3fa8b785b;servitudes d'utilite publique PM3 - generateurs relatifs aux plans de prévention des risques technologiques en Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842e19c730cf3fa8b786e;Sites classés de Guyane (2022) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18414a9c730cf3fa8b775a;Sites inscrits de Guyane (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842759c730cf3fa8b783b;Sites inscrits de Guyane (2018) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841919c730cf3fa8b7784;Sites inscrits de Guyane (2022) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841389c730cf3fa8b774a;Stations services de Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841599c730cf3fa8b7765;Subdivisions fiscales du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842109c730cf3fa8b77ea;Subdivisions fiscales du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18414d9c730cf3fa8b775c;Subdivisions fiscales du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18420c9c730cf3fa8b77e6;Subdivisions fiscales du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841d99c730cf3fa8b77bc;Suivi des déforestations par imagerie RADAR (données masquées) - Guyane - 2016 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18421e9c730cf3fa8b77f4;Suivi des déforestations par imagerie RADAR (données masquées) - Guyane - 2017 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841c29c730cf3fa8b77a9;Suivi des déforestations par imagerie RADAR (données masquées) - Guyane - 2018 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1840e79c730cf3fa8b7725;Suivi des déforestations par imagerie RADAR (données masquées) - Guyane - 2019 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18412c9c730cf3fa8b7740;Suivi des déforestations par imagerie RADAR (données masquées) - Guyane - 2020 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841979c730cf3fa8b7787;Suivi des déforestations par imagerie RADAR (données masquées) - Guyane - 2021 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842df9c730cf3fa8b786c;Suivi des déforestations par imagerie RADAR (données masquées) - Guyane - 2022 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841f69c730cf3fa8b77d5;Suivi des déforestations par imagerie RADAR (données masquées) - Guyane - 2023 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842da9c730cf3fa8b7869;Suivi des déforestations par imagerie RADAR (données masquées) - Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841909c730cf3fa8b7783;Suivi des déforestations par imagerie RADAR (données non masquées) - Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841959c730cf3fa8b7786;Suivi des déforestations sur la zone littorale 2017-2018 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842709c730cf3fa8b7837;Suivi des déforestations sur la zone littorale 2018 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842599c730cf3fa8b7825;Surfaciques divers du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842049c730cf3fa8b77e0;Surfaciques divers du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842169c730cf3fa8b77ef;Surfaciques divers du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1842bf9c730cf3fa8b7855;Synthèse des acquisitions LiDAR de l'ONF Guyane (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1173fa3ecda0b8bd9deb5e;TempoGéo — API Bâti Social France (RPLS);TempoGéo, accès ouvert, test repond
+2026-12-09;entree;6b11745cee20ee0f05c97e6a;TempoGéo — API Bureaux de Vote & Résultats par Bloc Politique;TempoGéo, accès ouvert, test repond
+2026-12-09;entree;6b116ea0c76a226db45e2e58;TempoGéo — API Codes Postaux France;TempoGéo, accès ouvert, test repond
+2026-12-09;entree;6b156f9168c567392a9430dc;TempoGéo — API Population@ Madagascar 2026;TempoGéo, accès ouvert, test repond
+2026-12-09;entree;6b1179ad2bfbfb71c8627700;TempoGéo — API Sociétés Cotées à Paris;TempoGéo, accès ouvert, test repond
+2026-12-09;entree;6b117a14b25438bb57e1e571;TempoGéo — API Sociétés Cotées EU / US / UK;TempoGéo, accès ouvert, test repond
+2026-12-09;entree;6b1841579c730cf3fa8b7764;Test_OFAG2019 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841f29c730cf3fa8b77d2;Tissus urbains de Guyane (2019) (service WFS);GéoGuyane, accès ouvert, test non_teste
+2026-12-09;entree;6b1841b99c730cf3fa8b77a2;Tronçons de route du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1840f49c730cf3fa8b7730;Tronçons de route du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841c49c730cf3fa8b77ac;Tronçons de route du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841ec9c730cf3fa8b77cc;Villes villages et lieux dits 500e (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18411f9c730cf3fa8b7733;Zones collectives de Guyane Française, 2017 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841989c730cf3fa8b7788;Zones d'Activités Economiques de Guyane en 1999 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b1841999c730cf3fa8b7789;Zones d'Activités Economiques de Guyane en 1999 (service WFS);GéoGuyane, accès ouvert, test introuvable
+2026-12-09;entree;6b18425e9c730cf3fa8b7828;Zones de bruits stratégiques, type A indice Lden, Guyane, 2023 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842d79c730cf3fa8b7868;Zones de bruits stratégiques, type A indice Ln, Guyane, 2023 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b18422e9c730cf3fa8b7801;Zones de bruits stratégiques, type C Lden, Guyane, 2023 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842c79c730cf3fa8b785c;Zones de bruits stratégiques, type C Ln, Guyane, 2023 (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842129c730cf3fa8b77ec;Zones de présomption archéologique de la commune de Cayenne (2019) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1841b19c730cf3fa8b779c;Zones de présomption archéologique de la commune de Rémire-Montjoly (2019) (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;entree;6b1842439c730cf3fa8b7811;Zones humides RAMSAR de Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
+2026-12-09;sortie;672cf9c3c3488a0c533f709f;API Diffusion Données Locales;absente du catalogue
+2026-12-09;sortie;6a686ddeebea469b008e1036;Réseaux - Point de couverture wifi - Grand Poitiers Données métiers;absente du catalogue

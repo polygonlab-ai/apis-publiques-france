@@ -1,9 +1,18 @@
 {
     "source": "data.gouv.fr, catalogue des API",
     "page": "https://www.data.gouv.fr/dataservices/",
-    "date_source": "2026-12-02",
-    "nombre": 277,
+    "date_source": "2026-12-09",
+    "nombre": 289,
     "hotes": [
+        {
+            "hote": "datacarto.geoguyane.fr",
+            "nombre_apis": 331,
+            "organisations": [
+                "GéoGuyane"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 9
+        },
         {
             "hote": "datarmor.cotesdarmor.fr",
             "nombre_apis": 251,
@@ -20,12 +29,12 @@
         },
         {
             "hote": "data.grandpoitiers.fr",
-            "nombre_apis": 142,
+            "nombre_apis": 141,
             "organisations": [
                 "Grand Poitiers Open Data"
             ],
             "resultat": "repond",
-            "nombre_qui_repondent": 142
+            "nombre_qui_repondent": 141
         },
         {
             "hote": "data.ademe.fr",
@@ -100,6 +109,15 @@
             "nombre_qui_repondent": 24
         },
         {
+            "hote": "opendata.agenceore.fr",
+            "nombre_apis": 20,
+            "organisations": [
+                "Agence ORE"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 20
+        },
+        {
             "hote": "portail-api.meteofrance.fr",
             "nombre_apis": 20,
             "organisations": [
@@ -107,15 +125,6 @@
             ],
             "resultat": "repond",
             "nombre_qui_repondent": 20
-        },
-        {
-            "hote": "opendata.agenceore.fr",
-            "nombre_apis": 19,
-            "organisations": [
-                "Agence ORE"
-            ],
-            "resultat": "repond",
-            "nombre_qui_repondent": 19
         },
         {
             "hote": "hubeau.eaufrance.fr",
@@ -164,7 +173,7 @@
         },
         {
             "hote": "api.insee.fr",
-            "nombre_apis": 9,
+            "nombre_apis": 8,
             "organisations": [
                 "Institut national de la statistique et des études économiques (Insee)"
             ],
@@ -188,6 +197,15 @@
             ],
             "resultat": "repond",
             "nombre_qui_repondent": 6
+        },
+        {
+            "hote": "catalogue.geoguyane.fr",
+            "nombre_apis": 5,
+            "organisations": [
+                "GéoGuyane"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 2
         },
         {
             "hote": "mapsref.brgm.fr",
@@ -419,6 +437,15 @@
             "nombre_qui_repondent": 0
         },
         {
+            "hote": "selectra.info",
+            "nombre_apis": 2,
+            "organisations": [
+                "Selectra"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 2
+        },
+        {
             "hote": "services.data.shom.fr",
             "nombre_apis": 2,
             "organisations": [
@@ -487,8 +514,8 @@
             "organisations": [
                 "Commune d'Anglet"
             ],
-            "resultat": "repond",
-            "nombre_qui_repondent": 1
+            "resultat": "introuvable",
+            "nombre_qui_repondent": 0
         },
         {
             "hote": "api-equides.org",
@@ -519,6 +546,13 @@
         },
         {
             "hote": "api-maree.fr",
+            "nombre_apis": 1,
+            "organisations": [],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "api-mobilit.zayven.fr",
             "nombre_apis": 1,
             "organisations": [],
             "resultat": "repond",
@@ -694,13 +728,6 @@
             "nombre_qui_repondent": 0
         },
         {
-            "hote": "api.mobilit.app",
-            "nombre_apis": 1,
-            "organisations": [],
-            "resultat": "injoignable",
-            "nombre_qui_repondent": 0
-        },
-        {
             "hote": "api.nocrates.com",
             "nombre_apis": 1,
             "organisations": [
@@ -733,7 +760,7 @@
             "organisations": [
                 "PasDeVélib"
             ],
-            "resultat": "erreur_client",
+            "resultat": "injoignable",
             "nombre_qui_repondent": 0
         },
         {
@@ -943,8 +970,8 @@
             "organisations": [
                 "Réseau des Carif-Oref"
             ],
-            "resultat": "erreur_serveur",
-            "nombre_qui_repondent": 0
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
         },
         {
             "hote": "catalogue.data.anrdi.fr",
@@ -1017,6 +1044,13 @@
             ],
             "resultat": "acces_refuse",
             "nombre_qui_repondent": 0
+        },
+        {
+            "hote": "cotavista.fr",
+            "nombre_apis": 1,
+            "organisations": [],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
         },
         {
             "hote": "creances.amacunia.fr",
@@ -1683,6 +1717,13 @@
             "nombre_qui_repondent": 1
         },
         {
+            "hote": "friedrich-clement.com",
+            "nombre_apis": 1,
+            "organisations": [],
+            "resultat": "introuvable",
+            "nombre_qui_repondent": 0
+        },
+        {
             "hote": "gels-avoirs.dgtresor.gouv.fr",
             "nombre_apis": 1,
             "organisations": [
@@ -2204,6 +2245,15 @@
             "nombre_qui_repondent": 1
         },
         {
+            "hote": "rpp.cirad.fr",
+            "nombre_apis": 1,
+            "organisations": [
+                "Centre de coopération internationale en recherche agronomique pour le développement"
+            ],
+            "resultat": "acces_refuse",
+            "nombre_qui_repondent": 0
+        },
+        {
             "hote": "saint-louis-agglo.opendatasoft.com",
             "nombre_apis": 1,
             "organisations": [
@@ -2262,6 +2312,60 @@
             "nombre_apis": 1,
             "organisations": [
                 "Témoin public"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "tempogeo-bati-social-797498865556.europe-west9.run.app",
+            "nombre_apis": 1,
+            "organisations": [
+                "TempoGéo"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "tempogeo-bureaux-vote-797498865556.europe-west9.run.app",
+            "nombre_apis": 1,
+            "organisations": [
+                "TempoGéo"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "tempogeo-codes-postaux-797498865556.europe-west9.run.app",
+            "nombre_apis": 1,
+            "organisations": [
+                "TempoGéo"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "tempogeo-madagascar-pop-797498865556.europe-west9.run.app",
+            "nombre_apis": 1,
+            "organisations": [
+                "TempoGéo"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "tempogeo-societes-cotees-eu-us-uk-797498865556.europe-west9.run.app",
+            "nombre_apis": 1,
+            "organisations": [
+                "TempoGéo"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "tempogeo-societes-cotees-paris-797498865556.europe-west9.run.app",
+            "nombre_apis": 1,
+            "organisations": [
+                "TempoGéo"
             ],
             "resultat": "repond",
             "nombre_qui_repondent": 1
@@ -2412,8 +2516,8 @@
             "organisations": [
                 "Sailly-Lez-Lannoy"
             ],
-            "resultat": "repond",
-            "nombre_qui_repondent": 1
+            "resultat": "injoignable",
+            "nombre_qui_repondent": 0
         },
         {
             "hote": "www.myfrenchtool.com",

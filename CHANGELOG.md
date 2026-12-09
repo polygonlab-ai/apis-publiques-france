@@ -7,6 +7,153 @@ correctif, publiée automatiquement.
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le projet respecte
 le [versionnage sémantique](https://semver.org/lang/fr/).
 
+## [0.1.4] - 2026-12-09 - Catalogue du 09/12/2026 : 350 entrées, 2 sorties, 5 tests changés, 10 autres modifications
+
+### Entrées (350)
+
+- API Cotavista : sans organisation, accès ouvert, test repond
+- API de recherche des marchés publics ouverts en Europe : sans organisation, accès ouvert, test introuvable
+- API EJP Selectra : Selectra, accès ouvert, test repond
+- API Tempo Selectra : Selectra, accès ouvert, test repond
+- Arrêtés préfectoraux de protection de Biotope (APB) de Guyane (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Arrêtés préfectoraux de protection de Biotope (APB) de Guyane (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Atlas des savanes de Guyane : localisation, patrimonialité et menaces -2022 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Attributions foncières agricoles (2019) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Attributions foncières agricoles (2023) (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Autorisation d'exploitation minière (AEX) de Guyane (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Autorisation d'exploitation minière (AEX) de Guyane (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Autorisation d'exploitation minière (AEX) de Guyane (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Autorisation d'exploitation minière (AEX) de Guyane (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Autorisations d'exploitation de carrières de Guyane (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Bâti autorisé ayant fait l'objet d'un permis de construire déposé entre 1999 et 2015 (2018) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Bâti autorisé ayant fait l'objet d'un permis de construire déposé entre 1999 et 2015 (2018) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Bâti autorisé ayant fait l'objet d'un permis de construire déposé entre 1999 et 2019 (2023) (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Baka Pasi, Saint-Laurent du Maroni 1987 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Baka Pasi, Saint-Laurent du Maroni 1999 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Baka Pasi, Saint-Laurent du Maroni 2006 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Baka Pasi, Saint-Laurent du Maroni 2011 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Baka Pasi, Saint-Laurent du Maroni 2015 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Baka Pasi, Saint-Laurent du Maroni 2017 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Bibi, Saint-Laurent du Maroni 1987 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Bibi, Saint-Laurent du Maroni 1999 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Bibi, Saint-Laurent du Maroni 2006 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Paul Isnard, Saint-Laurent du Maroni 1999 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Paul Isnard, Saint-Laurent du Maroni 2006 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Paul Isnard, Saint-Laurent du Maroni 2011 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Paul Isnard, Saint-Laurent du Maroni 2015 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bati spontané quartier Paul Isnard, Saint-Laurent du Maroni 2017 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bâtiments du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Bâtiments du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Bâtiments du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Bâtiments du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bornes du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Bornes du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Bornes du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Bornes du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Carte des emprises des images satellite Pléiades, SPOT 6/7, Lidar, Prises de vues aériennes et levé topo, Guyane (service WMS) : GéoGuyane, accès ouvert, test repond
+- Cartes de bruits stratégiques, CBS, Guyane, 2016 (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Cartes de bruits stratégiques, courbes isophones, Guyane, 2016 (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Cartes de bruits stratégiques, zone de bruit, Guyane, 2016 (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Cartographie bancs de sable et sauts du Maroni - Guyane 2023 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Cartographie SDOM (service WMS) : GéoGuyane, accès ouvert, test repond
+- Centres de Protection Maternelle et Infantile (PMI) de Guyane en 2019 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Centres Délocalisés de Prévention et de Soins (CDPS) de Guyane en 2019 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Centres hospitaliers de Guyane en 2019 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Communes du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Communes du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Communes du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Communes du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Communes du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Cours d'eau du référentiel public PCI Vecteur Guyane (archive du 01/2019) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Cours d'eau du référentiel public PCI Vecteur Guyane (archive du 07/2019) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Cours d'eau du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Cours d'eau du référentiel public PCI Vecteur Guyane (en vigueur) (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- couverture forêt de fin 2018 sur l'emprise de la Guyane (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Curiosités architecturales et paysagères de la ville de Cayenne (2015) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Curiosités architecturales et paysagères de la ville de Saint-Laurent du Maroni (2018) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- DCE, Objectifs d'état assignés aux masses d'eau côtières - Guyane - Version Etat des lieux 2019 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- DCE, Objectifs d'état assignés aux masses d'eau cours d'eau - Guyane - Version Etat des lieux 2019 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- DCE, Objectifs d'état assignés aux masses d'eau de transition - Guyane - Version Etat des lieux 2019" (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- DCE, Objectifs d'état assignés aux masses d'eau plan d'eau - Guyane - Version Etat des lieux 2019 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Déforestation et orpaillage en Guyane entre 2000 et 2018 (service WMS) : GéoGuyane, accès ouvert, test repond
+- Délimitation du Domaine Public Maritime (DPM), Île de Cayenne, avril 2018 (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Dentistes libéraux de Guyane en 2019 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Dents creuses issues du recensement insalubrité sur le centre-bourg de Saint-Georges de l'Oyapock (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Distribution du Coq-de-roche orange en Guyane (2014) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Documents d'urbanisme en vigueur en Guyane (service WMS) : GéoGuyane, accès ouvert, test repond
+- Domaine Forestier Permanent (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Domaine Forestier Permanent (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Emprise des projets soumis à études d’impacts en Guyane de 2011 à 2017 (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Emprises des acquisitions d'images satellite - ONF Guyane (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Emprises des images satellite Pléiades, SPOT 6/7, Lidar, Prises de vues aériennes et levé topo, Guyane (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Emprises des images satellites acquises (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Emprises des images satellites acquises (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Emprises des images satellites PLEIADE et SPOT commandées par la DEAL Guyane (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Emprises des images satellites PLEIADE et SPOT commandées par la DEAL Guyane (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Emprises des images satellites PLEIADE et SPOT commandées par la DGTM Guyane (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Emprises des levés topographique Acquis (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Emprises des prises de vue aérienne acquises (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Emprises Lidar acquis (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Emprises Lidar acquis (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Emprises Lidar en cours (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Emprises Lidar projet (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Ensemble du territoire de Guyane situé en dehors d'une zone agricole (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Etablissements médico sociaux de Guyane en 2019 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Forêts aménagées de l'ONF (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Frontière entre Guyane française – Suriname (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Hydro-ecoregions de la Guyane, (2005) (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Inventaire de la macrofaune benthique (2011), benthos (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Inventaire de la macrofaune benthique (2011), cétacés (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Inventaire de la macrofaune benthique (2011), oiseaux (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Inventaire de la macrofaune benthique (2011), stations (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Inventaire des levés topographiques de la DEAL Guyane, emprises (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- Itinéaires de randonnées terrestres et nautiques de Guyane (2019) (service WFS) : GéoGuyane, accès ouvert, test introuvable
+- L'Entre-deux Cours : sans organisation, accès ouvert, test non_teste
+- Laboratoires de Guyane en 2019 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- Les accidents corporels de la route en Guyane,2018 (service WFS) : GéoGuyane, accès ouvert, test acces_refuse
+- … et 250 autres : voir data/historique.csv
+
+### Sorties
+
+- API Diffusion Données Locales : absente du catalogue
+- Réseaux - Point de couverture wifi - Grand Poitiers Données métiers : absente du catalogue
+
+### Changements de résultat de test
+
+- API PasDeVélib : erreur_client -> injoignable
+- Catalogue Apprentissage : erreur_serveur -> repond
+- Explore API v2 https://anglet-opendatapaysbasque.opendatasoft.com : repond -> introuvable
+- Insee : repond -> injoignable
+- Mobilit API : injoignable -> repond
+
+### Autres modifications
+
+- Accidents de vélo : description
+- Acteurs de l'économie circulaire - Que faire de mes objets et déchets : titre
+- Catalogue Apprentissage : documentation_machine_test
+- Explore API v2 https://anglet-opendatapaysbasque.opendatasoft.com : documentation_machine_test
+- Insee : documentation_machine_test
+- Itinéraires cyclables secondaires : titre, description, page
+- Karoto Data : API des prix de la voiture d'occasion (France, Allemagne) : documentation_machine_test
+- Mobilit API : adresse, documentation_machine, documentation_machine_test
+- Mobilité - Parcs relais - Grand Poitiers Données métiers : description
+- Propreté - Secteurs de collecte - Grand Poitiers Données métiers : description
+
+### Listes
+
+- API publiques françaises : 1623
+- Hôtes : 289
+- Accès ouvert : 1456
+- Accès ouvert_avec_compte : 45
+- Accès restreint : 122
+- Test repond : 1103
+- Test acces_refuse : 214
+- Test introuvable : 232
+- Test erreur_client : 17
+- Test erreur_serveur : 4
+- Test injoignable : 16
+- Test non_teste : 37
+
 ## [0.1.3] - 2026-12-02 - Catalogue du 02/12/2026 : 5 entrées, 5 tests changés, 8 autres modifications
 
 ### Entrées
@@ -192,6 +339,7 @@ le [versionnage sémantique](https://semver.org/lang/fr/).
 - Aucune adresse e-mail ni point de contact publié ; API écartées automatiquement si une valeur contient une adresse IPv4, un motif de clé d'API ou un mot interdit.
 - Garde-fous : rien n'est écrit devant une liste vide, une entrée sans champ obligatoire, plus de 20 % d'API disparues, plus de 30 % d'adresses injoignables ou plus de 25 % de résultats de test changés.
 
+[0.1.4]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.4
 [0.1.3]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.3
 [0.1.2]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.2
 [0.1.1]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.1

@@ -3,7 +3,7 @@
 > Page générée par `tools/actualiser.php` à chaque version du catalogue : ne pas la modifier à la main.
 > Ce que mesure le test, et ses limites : voir le [README](README.md).
 
-Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 30 API sont repliés en une ligne ; leur détail est dans [`data/apis.csv`](data/apis.csv).
+Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 30 API sont repliés en une ligne ; leur détail est dans [`data/apis.csv`](data/apis.csv).
 
 ## ADEME (113)
 
@@ -64,7 +64,7 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 |---|---|---|
 | [OpenFisca](https://www.data.gouv.fr/dataservices/openfisca) | Ouvert | `repond` |
 
-## Agence ORE (19)
+## Agence ORE (20)
 
 | API | Accès | Test |
 |---|---|---|
@@ -82,6 +82,7 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 | [Lignes électriques aériennes moyenne tension (HTA)](https://www.data.gouv.fr/dataservices/lignes-electriques-aeriennes-moyenne-tension-hta) | Ouvert | `repond` |
 | [Lignes électriques souterraines Basse Tension (BT)](https://www.data.gouv.fr/dataservices/lignes-electriques-souterraines-basse-tension-bt) | Ouvert | `repond` |
 | [Lignes électriques souterraines moyenne tension (HTA)](https://www.data.gouv.fr/dataservices/lignes-electriques-souterraines-moyenne-tension-hta) | Ouvert | `repond` |
+| [Plage de PRM par GRD](https://www.data.gouv.fr/dataservices/plage-de-prm-par-grd) | Ouvert | `repond` |
 | [Postes de distribution publique (postes HTA/BT)](https://www.data.gouv.fr/dataservices/postes-de-distribution-publique-postes-hta-bt) | Ouvert | `repond` |
 | [Production demi-horaire agrégée par région](https://www.data.gouv.fr/dataservices/production-demi-horaire-agregee-par-region) | Ouvert | `repond` |
 | [Productions d'électricité d'origine renouvelable aux enchères des Garanties d'Origine](https://www.data.gouv.fr/dataservices/productions-delectricite-dorigine-renouvelable-aux-encheres-des-garanties-dorigine) | Ouvert | `repond` |
@@ -226,6 +227,12 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 |---|---|---|
 | [Explore API v2 https://data.cc-autourdechenonceaux.fr](https://www.data.gouv.fr/dataservices/explore-api-v2-https-data-cc-autourdechenonceaux-fr) | Ouvert | `repond` |
 
+## Centre de coopération internationale en recherche agronomique pour le développement (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [Repères sur les Pesticides et les Pratiques - API](https://www.data.gouv.fr/dataservices/reperes-sur-les-pesticides-et-les-pratiques-api) | Ouvert avec compte | `acces_refuse` |
+
 ## Centre Interministériel de Services Informatiques relatifs aux Ressources Humaines (CISIRH) (2)
 
 | API | Accès | Test |
@@ -339,7 +346,7 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [Explore API v2 https://anglet-opendatapaysbasque.opendatasoft.com](https://www.data.gouv.fr/dataservices/explore-api-v2-29) | Ouvert | `repond` |
+| [Explore API v2 https://anglet-opendatapaysbasque.opendatasoft.com](https://www.data.gouv.fr/dataservices/explore-api-v2-29) | Ouvert | `introuvable` |
 
 ## Commune de Chaville (1)
 
@@ -615,6 +622,18 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 | [API Statut demandeur d'emploi](https://www.data.gouv.fr/dataservices/api-statut-demandeur-demploi) | Restreint | `repond` |
 | [Dispositif API 'France Travail Connect'](https://www.data.gouv.fr/dataservices/dispositif-api-france-travail-connect) | Restreint | `repond` |
 
+## GéoGuyane (337)
+
+| API | Accès | Test |
+|---|---|---|
+| [Outil du Foncier Agricole de Guyane (service WMS)](https://www.data.gouv.fr/dataservices/outil-du-foncier-agricole-de-guyane-service-wms) | Ouvert | `erreur_serveur` |
+| [SDOM, éléments de cartographie (service WMS)](https://www.data.gouv.fr/dataservices/sdom-elements-de-cartographie-service-wms) | Ouvert | `erreur_serveur` |
+| [Service de découverte (CSW) du catalogue GéoGuyane](https://www.data.gouv.fr/dataservices/service-de-decouverte-csw-du-catalogue-geoguyane) | Ouvert | `introuvable` |
+| [Service de téléchargement simple (ATOM) de GéoGuyane](https://www.data.gouv.fr/dataservices/service-de-telechargement-simple-atom-de-geoguyane) | Ouvert | `repond` |
+| [Service de transformation de coordonnées de GéoGuyane](https://www.data.gouv.fr/dataservices/service-de-transformation-de-coordonnees-de-geoguyane) | Ouvert | `repond` |
+| [Tissus urbains de Guyane (2019) (service WFS)](https://www.data.gouv.fr/dataservices/tissus-urbains-de-guyane-2019-service-wfs) | Ouvert | `non_teste` |
+| 331 API sur `datacarto.geoguyane.fr` : voir [`data/apis.csv`](data/apis.csv) | | 9 sur 331 répondent |
+
 ## Good is Merch (1)
 
 | API | Accès | Test |
@@ -627,11 +646,11 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 |---|---|---|
 | [Explore API v2 https://data.grandparissud.fr](https://www.data.gouv.fr/dataservices/explore-api-v2-90) | Ouvert | `repond` |
 
-## Grand Poitiers Open Data (142)
+## Grand Poitiers Open Data (141)
 
 | API | Accès | Test |
 |---|---|---|
-| 142 API sur `data.grandpoitiers.fr` : voir [`data/apis.csv`](data/apis.csv) | | 142 sur 142 répondent |
+| 141 API sur `data.grandpoitiers.fr` : voir [`data/apis.csv`](data/apis.csv) | | 141 sur 141 répondent |
 
 ## GRDF (2)
 
@@ -746,11 +765,10 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 |---|---|---|
 | [API Maladies Rares (ORPHAcode)](https://www.data.gouv.fr/dataservices/api-maladies-rares-orphacode) | Ouvert | `repond` |
 
-## Institut national de la statistique et des études économiques (Insee) (9)
+## Institut national de la statistique et des études économiques (Insee) (8)
 
 | API | Accès | Test |
 |---|---|---|
-| [API Diffusion Données Locales](https://www.data.gouv.fr/dataservices/api-diffusion-donnees-locales) | Ouvert | `introuvable` |
 | [API Melodi](https://www.data.gouv.fr/dataservices/api-melodi) | Ouvert | `introuvable` |
 | [API Métadonnées](https://www.data.gouv.fr/dataservices/api-metadonnees) | Ouvert avec compte | `erreur_client` |
 | [API Métadonnées](https://www.data.gouv.fr/dataservices/api-metadonnees-1) | Restreint | `erreur_client` |
@@ -1060,7 +1078,7 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [API PasDeVélib](https://www.data.gouv.fr/dataservices/api-pasdevelib-1) | Ouvert | `erreur_client` |
+| [API PasDeVélib](https://www.data.gouv.fr/dataservices/api-pasdevelib-1) | Ouvert | `injoignable` |
 
 ## Pau Béarn Pyrénées Mobilités (2)
 
@@ -1214,7 +1232,7 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 | [API Certif Info](https://www.data.gouv.fr/dataservices/api-certif-info) | Restreint | `non_teste` |
 | [API Kit Apprentissage](https://www.data.gouv.fr/dataservices/api-kit-apprentissage) | Restreint | `non_teste` |
 | [API QuiForme](https://www.data.gouv.fr/dataservices/api-quiforme) | Restreint | `non_teste` |
-| [Catalogue Apprentissage](https://www.data.gouv.fr/dataservices/catalogue-apprentissage) | Ouvert | `erreur_serveur` |
+| [Catalogue Apprentissage](https://www.data.gouv.fr/dataservices/catalogue-apprentissage) | Ouvert | `repond` |
 
 ## Résistance Haute-Savoie (1)
 
@@ -1238,7 +1256,7 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [Insee](https://www.data.gouv.fr/dataservices/insee) | Ouvert | `repond` |
+| [Insee](https://www.data.gouv.fr/dataservices/insee) | Ouvert | `injoignable` |
 
 ## Saint-Brieuc Armor Agglomération (11)
 
@@ -1300,6 +1318,13 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 |---|---|---|
 | [Explore API v2 https://data.seinesaintdenis.fr](https://www.data.gouv.fr/dataservices/explore-api-v2-https-data-seinesaintdenis-fr) | Ouvert | `repond` |
 
+## Selectra (2)
+
+| API | Accès | Test |
+|---|---|---|
+| [API EJP Selectra](https://www.data.gouv.fr/dataservices/api-ejp-selectra) | Ouvert | `repond` |
+| [API Tempo Selectra](https://www.data.gouv.fr/dataservices/api-tempo-selectra) | Ouvert | `repond` |
+
 ## Shom (2)
 
 | API | Accès | Test |
@@ -1357,6 +1382,17 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 | API | Accès | Test |
 |---|---|---|
 | [API Temoin public](https://www.data.gouv.fr/dataservices/api-temoin-public) | Ouvert | `repond` |
+
+## TempoGéo (6)
+
+| API | Accès | Test |
+|---|---|---|
+| [TempoGéo — API Bâti Social France (RPLS)](https://www.data.gouv.fr/dataservices/tempogeo-api-bati-social-france-rpls) | Ouvert | `repond` |
+| [TempoGéo — API Bureaux de Vote &amp; Résultats par Bloc Politique](https://www.data.gouv.fr/dataservices/tempogeo-api-bureaux-de-vote-resultats-par-bloc-politique) | Ouvert | `repond` |
+| [TempoGéo — API Codes Postaux France](https://www.data.gouv.fr/dataservices/tempogeo-api-codes-postaux-france) | Ouvert | `repond` |
+| [TempoGéo — API Population@ Madagascar 2026](https://www.data.gouv.fr/dataservices/tempogeo-api-population-madagascar-2026) | Ouvert | `repond` |
+| [TempoGéo — API Sociétés Cotées à Paris](https://www.data.gouv.fr/dataservices/tempogeo-api-societes-cotees-a-paris) | Ouvert | `repond` |
+| [TempoGéo — API Sociétés Cotées EU / US / UK](https://www.data.gouv.fr/dataservices/tempogeo-api-societes-cotees-eu-us-uk) | Ouvert | `repond` |
 
 ## TEO, observatoire de la transition écologique des Pays de la Loire (1)
 
@@ -1525,12 +1561,14 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 |---|---|---|
 | [Zébullo – API temps réel des vélos en libre-service](https://www.data.gouv.fr/dataservices/zebullo-api-temps-reel-des-velos-en-libre-service) | Ouvert | `repond` |
 
-## Sans organisation (118)
+## Sans organisation (121)
 
 | API | Accès | Test |
 |---|---|---|
 | [API Baromètre du SaaS français (JSON)](https://www.data.gouv.fr/dataservices/api-barometre-du-saas-francais-json) | Ouvert | `repond` |
+| [API Cotavista](https://www.data.gouv.fr/dataservices/api-cotavista) | Ouvert | `repond` |
 | [API CROUStillant](https://www.data.gouv.fr/dataservices/api-croustillant) | Ouvert | `repond` |
+| [API de recherche des marchés publics ouverts en Europe](https://www.data.gouv.fr/dataservices/api-de-recherche-des-marches-publics-ouverts-en-europe) | Ouvert | `introuvable` |
 | [API GiveRadar : associations du RNA et organisations à but non lucratif de plus de 100 pays](https://www.data.gouv.fr/dataservices/api-giveradar-associations-du-rna-et-organisations-a-but-non-lucratif-de-plus-de-100-pays) | Ouvert avec compte | `repond` |
 | [api-maree.fr](https://www.data.gouv.fr/dataservices/api-maree-fr) | Ouvert avec compte | `repond` |
 | [API Médicaments FR](https://www.data.gouv.fr/dataservices/api-medicaments-fr) | Ouvert | `repond` |
@@ -1542,7 +1580,8 @@ Catalogue du 02/12/2026 : 1275 API, 209 organisations. Les portails de plus de 3
 | [API Tempo EDF : couleur du jour et de demain, jours Tempo restants et prévisions Tempo à 15 jours (sans clé)](https://www.data.gouv.fr/dataservices/api-tempo-edf-couleur-du-jour-et-de-demain-jours-tempo-restants-et-previsions-tempo-a-15-jours-sans-cle) | Ouvert | `introuvable` |
 | [API Tourisme France Évasion Régions](https://www.data.gouv.fr/dataservices/api-tourisme-france-evasion-regions) | Ouvert | `repond` |
 | [Clairfact](https://www.data.gouv.fr/dataservices/clairfact) | Ouvert | `non_teste` |
-| [Mobilit API](https://www.data.gouv.fr/dataservices/mobilit-api) | Ouvert | `injoignable` |
+| [L'Entre-deux Cours](https://www.data.gouv.fr/dataservices/lentre-deux-cours) | Ouvert | `non_teste` |
+| [Mobilit API](https://www.data.gouv.fr/dataservices/mobilit-api) | Ouvert | `repond` |
 | [Plateforme de Recherche Scientifique Globale](https://www.data.gouv.fr/dataservices/plateforme-de-recherche-scientifique-globale) | Ouvert | `repond` |
 | [Prévisions de sessions kitesurf &amp; wing (MySpots.io)](https://www.data.gouv.fr/dataservices/previsions-de-sessions-kitesurf-wing-myspots-io) | Ouvert avec compte | `introuvable` |
 | [Qualité des Eaux de Baignade - Golfe de Saint-Tropez](https://www.data.gouv.fr/dataservices/qualite-des-eaux-de-baignade-golfe-de-saint-tropez) | Ouvert | `repond` |
