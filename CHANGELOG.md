@@ -7,6 +7,73 @@ correctif, publiée automatiquement.
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le projet respecte
 le [versionnage sémantique](https://semver.org/lang/fr/).
 
+## [0.1.5] - 2026-12-16 - Catalogue du 16/12/2026 : 15 entrées, 1 sortie, 7 tests changés, 11 autres modifications
+
+### Entrées
+
+- API API Diplômes et certifications - DGEFP | Bouquet API Particulier : Direction interministérielle du numérique, accès restreint, test repond
+- API ChangedOn : les changements d'un registre public, jour par jour, en JSON : ChangedOn, accès ouvert, test introuvable
+- API checkers.fr : entreprises françaises (identité, dirigeants, comptes annuels, BODACC, actes en PDF) : sans organisation, accès ouvert_avec_compte, test repond
+- API du patrimoine naturel par commune : ZNIEFF, Natura 2000 et aires protégées : sans organisation, accès ouvert, test introuvable
+- API Journal des démarches d'une association - Ministère de l’Intérieur | Bouquet API Entreprise : Direction interministérielle du numérique, accès restreint, test repond
+- API Observatoire des ABC : sans organisation, accès ouvert, test introuvable
+- API Synthèse des revenus et prestations mensuels issus du Dispositif de Ressources Mensuelles (DRM) - CCMSA | Bouquet API Particulier : Direction interministérielle du numérique, accès restreint, test repond
+- API Synthèse des revenus et prestations mensuels issus du Dispositif de Ressources Mensuelles (DRM) - CCMSA | Bouquet API Particulier : Direction interministérielle du numérique, accès restreint, test repond
+- Délibérations votées par Saintes Grandes Rives, l'Agglo : Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+- Prix des carburants en temps réel, par station, sur le territoire de Saintes Grandes Rives, l'Agglo : Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+- Rejets radioactifs des centrales nucléaires d'EDF SA : Electricité de France, accès ouvert, test repond
+- Répertoire National des Associations sur le territoire de Saintes Grandes Rives, l'Agglo : Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+- Serveur MCP checkers.fr : entreprises françaises pour les assistants IA (Claude, ChatGPT, Cursor) : sans organisation, accès ouvert_avec_compte, test erreur_client
+- Serveur MCP Seal Open Data : données publiques françaises croisées par commune, EPCI et département : Ariacom, accès ouvert_avec_compte, test acces_refuse
+- TempoGéo — API Codes Postaux Italie (CAP) : TempoGéo, accès ouvert, test repond
+
+### Sorties
+
+- Signalements sur la Plateforme SignalWeb : absente du catalogue
+
+### Changements de résultat de test
+
+- API Cotavista : repond -> introuvable
+- API d'écriture de la base nationale de la règlementation de circulation : repond -> injoignable
+- API de recherche des marchés publics ouverts en Europe : introuvable -> repond
+- API Gels des avoirs : introuvable -> injoignable
+- API OpenBase : dirigeants, bilans, procédures collectives, score et site web des entreprises françaises : repond -> erreur_client
+- Données Temps réel : repond -> injoignable
+- Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement : repond -> injoignable
+
+### Autres modifications
+
+- API Actes et bilans - INPI | Bouquet API Entreprise : description
+- API Cotavista : adresse
+- API de recherche des marchés publics ouverts en Europe : description, documentation_machine, limites
+- API Engagement : documentation_machine_test
+- API Gels des avoirs : documentation_machine_test
+- Budget de Saintes Grande Rives, l'Agglo. : titre, page
+- Hub'Eau - Vente et achat de produits phytopharmaceutiques : documentation_machine_test
+- Karoto Data : API des prix de la voiture d'occasion (France, Allemagne) : documentation_machine_test
+- Repères sur les Pesticides et les Pratiques - API : documentation
+- Service web (WFS) d'accés aux données du thème des masses d'eau rapportage 2010 (MasseDEau_vrap2010) : documentation_machine_test
+- Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement : documentation_machine_test
+
+### Remarques
+
+- Adresse e-mail retirée (limites) : API de recherche des marchés publics ouverts en Europe
+
+### Listes
+
+- API publiques françaises : 1637
+- Hôtes : 294
+- Accès ouvert : 1463
+- Accès ouvert_avec_compte : 48
+- Accès restreint : 126
+- Test repond : 1109
+- Test acces_refuse : 215
+- Test introuvable : 234
+- Test erreur_client : 19
+- Test erreur_serveur : 4
+- Test injoignable : 19
+- Test non_teste : 37
+
 ## [0.1.4] - 2026-12-09 - Catalogue du 09/12/2026 : 350 entrées, 2 sorties, 5 tests changés, 10 autres modifications
 
 ### Entrées (350)
@@ -339,6 +406,7 @@ le [versionnage sémantique](https://semver.org/lang/fr/).
 - Aucune adresse e-mail ni point de contact publié ; API écartées automatiquement si une valeur contient une adresse IPv4, un motif de clé d'API ou un mot interdit.
 - Garde-fous : rien n'est écrit devant une liste vide, une entrée sans champ obligatoire, plus de 20 % d'API disparues, plus de 30 % d'adresses injoignables ou plus de 25 % de résultats de test changés.
 
+[0.1.5]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.5
 [0.1.4]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.4
 [0.1.3]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.3
 [0.1.2]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.2

@@ -1678,3 +1678,26 @@
 2026-12-09;entree;6b1842439c730cf3fa8b7811;Zones humides RAMSAR de Guyane (service WFS);GéoGuyane, accès ouvert, test acces_refuse
 2026-12-09;sortie;672cf9c3c3488a0c533f709f;API Diffusion Données Locales;absente du catalogue
 2026-12-09;sortie;6a686ddeebea469b008e1036;Réseaux - Point de couverture wifi - Grand Poitiers Données métiers;absente du catalogue
+2026-12-16;entree;6b202076ab5e69d2a30e7dc9;API API Diplômes et certifications - DGEFP | Bouquet API Particulier;Direction interministérielle du numérique, accès restreint, test repond
+2026-12-16;entree;6b21bacfcf1fa0ff66c7bb5d;API ChangedOn : les changements d'un registre public, jour par jour, en JSON;ChangedOn, accès ouvert, test introuvable
+2026-12-16;entree;6b1c17e35fa4ce5447d86c58;API checkers.fr : entreprises françaises (identité, dirigeants, comptes annuels, BODACC, actes en PDF);sans organisation, accès ouvert_avec_compte, test repond
+2026-12-16;changement_test;6b16d81778ea651ea6bcf809;API Cotavista;repond -> introuvable
+2026-12-16;changement_test;69bc0321d04783bbc30d14ee;API d'écriture de la base nationale de la règlementation de circulation;repond -> injoignable
+2026-12-16;changement_test;6b180677edae3f6ab087dd3c;API de recherche des marchés publics ouverts en Europe;introuvable -> repond
+2026-12-16;entree;6b19256f83fbbb9e3499ee8b;API du patrimoine naturel par commune : ZNIEFF, Natura 2000 et aires protégées;sans organisation, accès ouvert, test introuvable
+2026-12-16;changement_test;672cf99285fb62a8775549df;API Gels des avoirs;introuvable -> injoignable
+2026-12-16;entree;6b1bed5d4bbb15cba402c4b2;API Journal des démarches d'une association - Ministère de l’Intérieur | Bouquet API Entreprise;Direction interministérielle du numérique, accès restreint, test repond
+2026-12-16;entree;6b191ab9cb2e9058b4301eb8;API Observatoire des ABC;sans organisation, accès ouvert, test introuvable
+2026-12-16;changement_test;6afc9a76be15732c6ca8b2f6;API OpenBase : dirigeants, bilans, procédures collectives, score et site web des entreprises françaises;repond -> erreur_client
+2026-12-16;entree;6b1bd55c04dc60966ca5f8c6;API Synthèse des revenus et prestations mensuels issus du Dispositif de Ressources Mensuelles (DRM) - CCMSA | Bouquet API Particulier;Direction interministérielle du numérique, accès restreint, test repond
+2026-12-16;entree;6b1bd55d4c29fc2112146bfe;API Synthèse des revenus et prestations mensuels issus du Dispositif de Ressources Mensuelles (DRM) - CCMSA | Bouquet API Particulier;Direction interministérielle du numérique, accès restreint, test repond
+2026-12-16;entree;6b1acdccee9b844f7eadbbac;Délibérations votées par Saintes Grandes Rives, l'Agglo;Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+2026-12-16;changement_test;6a9eaf9c6bf89575bbe8c09f;Données Temps réel;repond -> injoignable
+2026-12-16;entree;6b1aba317b3c68fa2d687946;Prix des carburants en temps réel, par station, sur le territoire de Saintes Grandes Rives, l'Agglo;Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+2026-12-16;entree;6b1a81601a1d878cb4553f1b;Rejets radioactifs des centrales nucléaires d'EDF SA;Electricité de France, accès ouvert, test repond
+2026-12-16;entree;6b1ab6dd90b6e01d5e44763d;Répertoire National des Associations sur le territoire de Saintes Grandes Rives, l'Agglo;Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+2026-12-16;entree;6b1c186011e941866eb1a908;Serveur MCP checkers.fr : entreprises françaises pour les assistants IA (Claude, ChatGPT, Cursor);sans organisation, accès ouvert_avec_compte, test erreur_client
+2026-12-16;entree;6b210ee3e3a0764579b9e9fe;Serveur MCP Seal Open Data : données publiques françaises croisées par commune, EPCI et département;Ariacom, accès ouvert_avec_compte, test acces_refuse
+2026-12-16;changement_test;691e0e0f0379dac5d0a37700;Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement;repond -> injoignable
+2026-12-16;entree;6b1b253cdc374c4a40c0a6c2;TempoGéo — API Codes Postaux Italie (CAP);TempoGéo, accès ouvert, test repond
+2026-12-16;sortie;6aa5d3d9ba2a13af3c23deaf;Signalements sur la Plateforme SignalWeb;absente du catalogue

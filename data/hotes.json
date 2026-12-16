@@ -1,8 +1,8 @@
 {
     "source": "data.gouv.fr, catalogue des API",
     "page": "https://www.data.gouv.fr/dataservices/",
-    "date_source": "2026-12-09",
-    "nombre": 289,
+    "date_source": "2026-12-16",
+    "nombre": 294,
     "hotes": [
         {
             "hote": "datacarto.geoguyane.fr",
@@ -54,12 +54,12 @@
         },
         {
             "hote": "opendata.edf.fr",
-            "nombre_apis": 54,
+            "nombre_apis": 55,
             "organisations": [
                 "Electricité de France"
             ],
             "resultat": "repond",
-            "nombre_qui_repondent": 53
+            "nombre_qui_repondent": 54
         },
         {
             "hote": "data.bretagne-environnement.fr",
@@ -71,6 +71,15 @@
             "nombre_qui_repondent": 36
         },
         {
+            "hote": "entreprise.api.gouv.fr",
+            "nombre_apis": 35,
+            "organisations": [
+                "Direction interministérielle du numérique"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 35
+        },
+        {
             "hote": "opendata.sqy.fr",
             "nombre_apis": 35,
             "organisations": [
@@ -78,15 +87,6 @@
             ],
             "resultat": "repond",
             "nombre_qui_repondent": 35
-        },
-        {
-            "hote": "entreprise.api.gouv.fr",
-            "nombre_apis": 34,
-            "organisations": [
-                "Direction interministérielle du numérique"
-            ],
-            "resultat": "repond",
-            "nombre_qui_repondent": 34
         },
         {
             "hote": "datacarto.opendata-ligair.fr",
@@ -99,14 +99,14 @@
         },
         {
             "hote": "particulier.api.gouv.fr",
-            "nombre_apis": 24,
+            "nombre_apis": 27,
             "organisations": [
                 "Direction interministérielle du numérique",
                 "France Travail",
                 "Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace"
             ],
             "resultat": "repond",
-            "nombre_qui_repondent": 24
+            "nombre_qui_repondent": 27
         },
         {
             "hote": "opendata.agenceore.fr",
@@ -125,6 +125,15 @@
             ],
             "resultat": "repond",
             "nombre_qui_repondent": 20
+        },
+        {
+            "hote": "opendata.agglo-saintes.fr",
+            "nombre_apis": 15,
+            "organisations": [
+                "Saintes Grandes Rives, l'Agglo"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 15
         },
         {
             "hote": "hubeau.eaufrance.fr",
@@ -149,15 +158,6 @@
             "nombre_apis": 12,
             "organisations": [
                 "La Poste"
-            ],
-            "resultat": "repond",
-            "nombre_qui_repondent": 12
-        },
-        {
-            "hote": "opendata.agglo-saintes.fr",
-            "nombre_apis": 12,
-            "organisations": [
-                "Saintes Grandes Rives, l'Agglo"
             ],
             "resultat": "repond",
             "nombre_qui_repondent": 12
@@ -319,6 +319,13 @@
             "nombre_qui_repondent": 2
         },
         {
+            "hote": "checkers.fr",
+            "nombre_apis": 2,
+            "organisations": [],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
             "hote": "chouette.enroute.mobi",
             "nombre_apis": 2,
             "organisations": [
@@ -380,7 +387,7 @@
                 "DiaLog"
             ],
             "resultat": "repond",
-            "nombre_qui_repondent": 2
+            "nombre_qui_repondent": 1
         },
         {
             "hote": "h34.hanoverdisplays.com",
@@ -416,7 +423,7 @@
                 "OpenBase"
             ],
             "resultat": "repond",
-            "nombre_qui_repondent": 2
+            "nombre_qui_repondent": 1
         },
         {
             "hote": "partenaires.api.ameli.fr",
@@ -857,8 +864,8 @@
             "organisations": [
                 "Communauté Urbaine d'Arras"
             ],
-            "resultat": "repond",
-            "nombre_qui_repondent": 1
+            "resultat": "injoignable",
+            "nombre_qui_repondent": 0
         },
         {
             "hote": "artificial.careers",
@@ -974,15 +981,6 @@
             "nombre_qui_repondent": 1
         },
         {
-            "hote": "catalogue.data.anrdi.fr",
-            "nombre_apis": 1,
-            "organisations": [
-                "Institut Français de Défense des Droits Numériques"
-            ],
-            "resultat": "injoignable",
-            "nombre_qui_repondent": 0
-        },
-        {
             "hote": "catalogue.opendata-ligair.fr",
             "nombre_apis": 1,
             "organisations": [
@@ -1005,6 +1003,15 @@
             "nombre_apis": 1,
             "organisations": [
                 "Amacunia"
+            ],
+            "resultat": "introuvable",
+            "nombre_qui_repondent": 0
+        },
+        {
+            "hote": "changedon.com",
+            "nombre_apis": 1,
+            "organisations": [
+                "ChangedOn"
             ],
             "resultat": "introuvable",
             "nombre_qui_repondent": 0
@@ -1049,8 +1056,8 @@
             "hote": "cotavista.fr",
             "nombre_apis": 1,
             "organisations": [],
-            "resultat": "repond",
-            "nombre_qui_repondent": 1
+            "resultat": "introuvable",
+            "nombre_qui_repondent": 0
         },
         {
             "hote": "creances.amacunia.fr",
@@ -1720,8 +1727,8 @@
             "hote": "friedrich-clement.com",
             "nombre_apis": 1,
             "organisations": [],
-            "resultat": "introuvable",
-            "nombre_qui_repondent": 0
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
         },
         {
             "hote": "gels-avoirs.dgtresor.gouv.fr",
@@ -1729,7 +1736,7 @@
             "organisations": [
                 "Ministères économiques et financiers"
             ],
-            "resultat": "introuvable",
+            "resultat": "injoignable",
             "nombre_qui_repondent": 0
         },
         {
@@ -1747,8 +1754,8 @@
             "organisations": [
                 "Cerema"
             ],
-            "resultat": "repond",
-            "nombre_qui_repondent": 1
+            "resultat": "injoignable",
+            "nombre_qui_repondent": 0
         },
         {
             "hote": "giveradar.com",
@@ -1892,6 +1899,13 @@
             "organisations": [],
             "resultat": "repond",
             "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "observatoire-abc.fr",
+            "nombre_apis": 1,
+            "organisations": [],
+            "resultat": "introuvable",
+            "nombre_qui_repondent": 0
         },
         {
             "hote": "odre.opendatasoft.com",
@@ -2263,6 +2277,15 @@
             "nombre_qui_repondent": 1
         },
         {
+            "hote": "sealopendata.fr",
+            "nombre_apis": 1,
+            "organisations": [
+                "Ariacom"
+            ],
+            "resultat": "acces_refuse",
+            "nombre_qui_repondent": 0
+        },
+        {
             "hote": "sevres-seineouest.opendatasoft.com",
             "nombre_apis": 1,
             "organisations": [
@@ -2327,6 +2350,15 @@
         },
         {
             "hote": "tempogeo-bureaux-vote-797498865556.europe-west9.run.app",
+            "nombre_apis": 1,
+            "organisations": [
+                "TempoGéo"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "tempogeo-cap-italia-797498865556.europe-west9.run.app",
             "nombre_apis": 1,
             "organisations": [
                 "TempoGéo"
@@ -2576,6 +2608,13 @@
             "nombre_apis": 1,
             "organisations": [],
             "resultat": "acces_refuse",
+            "nombre_qui_repondent": 0
+        },
+        {
+            "hote": "znieff.fr",
+            "nombre_apis": 1,
+            "organisations": [],
+            "resultat": "introuvable",
             "nombre_qui_repondent": 0
         }
     ]

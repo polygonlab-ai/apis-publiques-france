@@ -4,18 +4,18 @@ datarmor.cotesdarmor.fr;251;Département des Côtes d'Armor | Lannion-Trégor Co
 data.grandpoitiers.fr;141;Grand Poitiers Open Data;repond;141
 data.ademe.fr;112;ADEME;repond;112
 opendata.enedis.fr;100;;repond;100
-opendata.edf.fr;54;Electricité de France;repond;53
+opendata.edf.fr;55;Electricité de France;repond;54
 data.bretagne-environnement.fr;36;Observatoire de l'environnement en Bretagne;repond;36
+entreprise.api.gouv.fr;35;Direction interministérielle du numérique;repond;35
 opendata.sqy.fr;35;SAINT-QUENTIN-EN-YVELINES;repond;35
-entreprise.api.gouv.fr;34;Direction interministérielle du numérique;repond;34
 datacarto.opendata-ligair.fr;31;Lig'Air;acces_refuse;0
-particulier.api.gouv.fr;24;Direction interministérielle du numérique | France Travail | Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace;repond;24
+particulier.api.gouv.fr;27;Direction interministérielle du numérique | France Travail | Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace;repond;27
 opendata.agenceore.fr;20;Agence ORE;repond;20
 portail-api.meteofrance.fr;20;Météo-France;repond;20
+opendata.agglo-saintes.fr;15;Saintes Grandes Rives, l'Agglo;repond;15
 hubeau.eaufrance.fr;13;Hub’eau;introuvable;0
 data.geopf.fr;12;Institut national de l'information géographique et forestière;repond;3
 data.laposte.fr;12;La Poste;repond;12
-opendata.agglo-saintes.fr;12;Saintes Grandes Rives, l'Agglo;repond;12
 francetravail.io;11;France Travail;repond;11
 api.insee.fr;8;Institut national de la statistique et des études économiques (Insee);acces_refuse;0
 apicarto.ign.fr;7;Institut national de l'information géographique et forestière;introuvable;0
@@ -33,17 +33,18 @@ api-lannuaire.service-public.gouv.fr;2;Premier ministre;repond;2
 api.aife.finances.rie.gouv.fr;2;Centre Interministériel de Services Informatiques relatifs aux Ressources Humaines (CISIRH);injoignable;0
 api.bdnb.io;2;Centre Scientifique et Technique du Batiment;acces_refuse;0
 api.gbfs.ecovelo.mobi;2;Transports Publics du Choletais | Zébullo;repond;2
+checkers.fr;2;;repond;1
 chouette.enroute.mobi;2;TADAO;repond;2
 data-spm.fr;2;Archipel Développement;repond;2
 data.centrevaldeloire.fr;2;CHARTRES METROPOLE | Région Centre-Val de Loire;repond;1
 data.corsica;2;Collectivité de Corse;repond;1
 data.economie.gouv.fr;2;Ministères économiques et financiers;repond;2
 data.loire-atlantique.fr;2;Département de Loire-Atlantique;repond;2
-dialog.beta.gouv.fr;2;DiaLog;repond;2
+dialog.beta.gouv.fr;2;DiaLog;repond;1
 h34.hanoverdisplays.com;2;Réseau beeMob - Transports en commun de l'Agglomération Béziers Méditerranée;repond;2
 journal-officiel-datadila.opendatasoft.com;2;Premier ministre;repond;2
 open.urssaf.fr;2;Unions de Recouvrement des cotisations de Sécurité Sociale et d'Allocations Familiales;repond;2
-openbase.fr;2;OpenBase;repond;2
+openbase.fr;2;OpenBase;repond;1
 partenaires.api.ameli.fr;2;Caisse nationale de l'Assurance Maladie;acces_refuse;0
 plateforme-bal.adresse.data.gouv.fr;2;adresse.data.gouv.fr;introuvable;0
 selectra.info;2;Selectra;repond;2
@@ -93,7 +94,7 @@ api.vigieau.beta.gouv.fr;1;Ministère de la Transition écologique;introuvable;0
 app.pysae.com;1;Communauté de Communes Chinon Vienne et Loire;repond;1
 app.sowprog.com;1;SOWPROG;introuvable;0
 app.urbs.fr;1;Urban Retrofit Business Services;repond;1
-arras-siri.navocap.com;1;Communauté Urbaine d'Arras;repond;1
+arras-siri.navocap.com;1;Communauté Urbaine d'Arras;injoignable;0
 artificial.careers;1;;repond;1
 associations.gouv.fr;1;Ministère chargé des Sports;repond;1
 aucadastre.fr;1;Aucadastre;repond;1
@@ -107,15 +108,15 @@ cadastre.data.gouv.fr;1;data.gouv.fr;introuvable;0
 calendrier.api.gouv.fr;1;Direction interministérielle du numérique;repond;1
 candhis.cerema.fr;1;Cerema;acces_refuse;0
 catalogue-apprentissage.intercariforef.org;1;Réseau des Carif-Oref;repond;1
-catalogue.data.anrdi.fr;1;Institut Français de Défense des Droits Numériques;injoignable;0
 catalogue.opendata-ligair.fr;1;Lig'Air;introuvable;0
 catalogue.sigloire.fr;1;DREAL Pays de la Loire;repond;1
 catnat.amacunia.fr;1;Amacunia;introuvable;0
+changedon.com;1;ChangedOn;introuvable;0
 chaville-seineouest.opendatasoft.com;1;Commune de Chaville;repond;1
 climascore.fr;1;ClimaScore;introuvable;0
 comparateurinternet.fr;1;Comparateur Internet;repond;1
 connect.visamundi.io;1;Visamundi;acces_refuse;0
-cotavista.fr;1;;repond;1
+cotavista.fr;1;;introuvable;0
 creances.amacunia.fr;1;Amacunia;introuvable;0
 cvec-ctrl.etudiant.gouv.fr;1;Centre National des Œuvres Universitaires et Scolaires;repond;1
 data-cines-indes.koumoul.com;1;Syndicat des Cinémas d'Art, de Répertoire et d'Essai;injoignable;0
@@ -190,10 +191,10 @@ enseignement-agricole.opendatasoft.com;1;Ministère de l'Agriculture, de l'agro-
 equipements.sports.gouv.fr;1;Ministère chargé des Sports;repond;1
 france-chaleur-urbaine.beta.gouv.fr;1;France Chaleur Urbaine;introuvable;0
 france-evasion-regions.com;1;;repond;1
-friedrich-clement.com;1;;introuvable;0
-gels-avoirs.dgtresor.gouv.fr;1;Ministères économiques et financiers;introuvable;0
+friedrich-clement.com;1;;repond;1
+gels-avoirs.dgtresor.gouv.fr;1;Ministères économiques et financiers;injoignable;0
 geo.api.gouv.fr;1;Direction interministérielle du numérique;repond;1
-geolittoral-data.cerema.fr;1;Cerema;repond;1
+geolittoral-data.cerema.fr;1;Cerema;injoignable;0
 giveradar.com;1;;repond;1
 goodismerch.com;1;Good is Merch;repond;1
 gpseo.opendatasoft.com;1;Epône;repond;1
@@ -211,6 +212,7 @@ mimeche.fr;1;;repond;1
 mitoyens.fr;1;Mitoyens;erreur_client;0
 myspots.io;1;;introuvable;0
 natinfo.app;1;;repond;1
+observatoire-abc.fr;1;;introuvable;0
 odre.opendatasoft.com;1;Open Data Réseaux Énergies;repond;1
 oidc.franceconnect.gouv.fr;1;Direction interministérielle du numérique;repond;1
 opendata-corse-outremer.edf.fr;1;EDF Systèmes Energétiques Insulaires;repond;1
@@ -252,6 +254,7 @@ reussir-mon-examen-civique.fr;1;reussir-mon-examen-civique.fr;introuvable;0
 rnb-api.beta.gouv.fr;1;Référentiel National des Bâtiments;repond;1
 rpp.cirad.fr;1;Centre de coopération internationale en recherche agronomique pour le développement;acces_refuse;0
 saint-louis-agglo.opendatasoft.com;1;Saint-Louis Agglomération;repond;1
+sealopendata.fr;1;Ariacom;acces_refuse;0
 sevres-seineouest.opendatasoft.com;1;Ville de Sèvres;repond;1
 si-amiante.sante.gouv.fr;1;Ministère des Solidarités et de la Santé;repond;1
 smt.esante.gouv.fr;1;Agence du Numérique en Santé;repond;1
@@ -260,6 +263,7 @@ tabular-api.data.gouv.fr;1;data.gouv.fr;introuvable;0
 temoinpublic.fr;1;Témoin public;repond;1
 tempogeo-bati-social-797498865556.europe-west9.run.app;1;TempoGéo;repond;1
 tempogeo-bureaux-vote-797498865556.europe-west9.run.app;1;TempoGéo;repond;1
+tempogeo-cap-italia-797498865556.europe-west9.run.app;1;TempoGéo;repond;1
 tempogeo-codes-postaux-797498865556.europe-west9.run.app;1;TempoGéo;repond;1
 tempogeo-madagascar-pop-797498865556.europe-west9.run.app;1;TempoGéo;repond;1
 tempogeo-societes-cotees-eu-us-uk-797498865556.europe-west9.run.app;1;TempoGéo;repond;1
@@ -288,3 +292,4 @@ www.scrapimmo.fr;1;Scrapimmo;repond;1
 www.sudoc.fr;1;Agence bibliographique de l'enseignement supérieur;repond;1
 zabal-agriculture.opendata-paysbasque.fr;1;Plateforme Open Data ZABAL;repond;1
 zelhliylrlktnasircwp.supabase.co;1;;acces_refuse;0
+znieff.fr;1;;introuvable;0

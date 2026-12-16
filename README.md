@@ -55,22 +55,22 @@ Chiffres générés à chaque version, à partir de `data/apis.json`. La liste d
 [`LISTE.md`](LISTE.md).
 
 <!-- catalogue:debut -->
-Catalogue du 09/12/2026 : 1623 API, 289 hôtes, 213 organisations. Fichiers complets : [`data/apis.json`](data/apis.json) et [`data/apis.csv`](data/apis.csv). Liste par organisation : [`LISTE.md`](LISTE.md).
+Catalogue du 16/12/2026 : 1637 API, 294 hôtes, 214 organisations. Fichiers complets : [`data/apis.json`](data/apis.json) et [`data/apis.csv`](data/apis.csv). Liste par organisation : [`LISTE.md`](LISTE.md).
 
 | Type d'accès | Valeur | API |
 |---|---|---:|
-| Ouvert | `ouvert` | 1456 |
-| Ouvert avec compte | `ouvert_avec_compte` | 45 |
-| Restreint | `restreint` | 122 |
+| Ouvert | `ouvert` | 1463 |
+| Ouvert avec compte | `ouvert_avec_compte` | 48 |
+| Restreint | `restreint` | 126 |
 
 | Résultat du test | Valeur | API |
 |---|---|---:|
-| Répond | `repond` | 1103 |
-| Accès refusé | `acces_refuse` | 214 |
-| Introuvable | `introuvable` | 232 |
-| Erreur du client | `erreur_client` | 17 |
+| Répond | `repond` | 1109 |
+| Accès refusé | `acces_refuse` | 215 |
+| Introuvable | `introuvable` | 234 |
+| Erreur du client | `erreur_client` | 19 |
 | Erreur du serveur | `erreur_serveur` | 4 |
-| Injoignable | `injoignable` | 16 |
+| Injoignable | `injoignable` | 19 |
 | Non testé | `non_teste` | 37 |
 
 Les 20 organisations qui publient le plus d'API :
@@ -81,8 +81,8 @@ Les 20 organisations qui publient le plus d'API :
 | Département des Côtes d'Armor | 201 |
 | Grand Poitiers Open Data | 141 |
 | ADEME | 113 |
-| Direction interministérielle du numérique | 68 |
-| Electricité de France | 54 |
+| Direction interministérielle du numérique | 72 |
+| Electricité de France | 55 |
 | Observatoire de l'environnement en Bretagne | 36 |
 | SAINT-QUENTIN-EN-YVELINES | 35 |
 | Lig'Air | 32 |
@@ -90,11 +90,11 @@ Les 20 organisations qui publient le plus d'API :
 | Météo-France | 21 |
 | Agence ORE | 20 |
 | Lannion-Trégor Communauté | 20 |
+| Saintes Grandes Rives, l'Agglo | 15 |
 | France Travail | 13 |
 | Hub’eau | 13 |
 | Bureau de Recherches Géologiques et Minières | 12 |
 | La Poste | 12 |
-| Saintes Grandes Rives, l'Agglo | 12 |
 | Ministère de la Transition écologique | 11 |
 | Saint-Brieuc Armor Agglomération | 11 |
 

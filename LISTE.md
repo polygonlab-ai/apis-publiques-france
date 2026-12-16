@@ -3,7 +3,7 @@
 > Page générée par `tools/actualiser.php` à chaque version du catalogue : ne pas la modifier à la main.
 > Ce que mesure le test, et ses limites : voir le [README](README.md).
 
-Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 30 API sont repliés en une ligne ; leur détail est dans [`data/apis.csv`](data/apis.csv).
+Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 30 API sont repliés en une ligne ; leur détail est dans [`data/apis.csv`](data/apis.csv).
 
 ## ADEME (113)
 
@@ -138,6 +138,12 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 | [Base Sirene des entreprises de SPM](https://www.data.gouv.fr/dataservices/base-sirene-des-entreprises-de-spm) | Ouvert | `repond` |
 | [Conventions de contrat adoptées en séance officielle](https://www.data.gouv.fr/dataservices/conventions-de-contrat-adoptees-en-seance-officielle) | Ouvert | `repond` |
 
+## Ariacom (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [Serveur MCP Seal Open Data : données publiques françaises croisées par commune, EPCI et département](https://www.data.gouv.fr/dataservices/serveur-mcp-seal-open-data-donnees-publiques-francaises-croisees-par-commune-epci-et-departement) | Ouvert avec compte | `acces_refuse` |
+
 ## Association Sankofa (1)
 
 | API | Accès | Test |
@@ -261,7 +267,13 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 | [API de Candhis - observatoire côtier national de mesure in situ des états de mer - France métropole et outre-mer](https://www.data.gouv.fr/dataservices/api-de-candhis-observatoire-cotier-national-de-mesure-in-situ-des-etats-de-mer-france-metropole-et-outre-mer) | Ouvert avec compte | `acces_refuse` |
 | [API données foncières](https://www.data.gouv.fr/dataservices/api-donnees-foncieres) | Restreint | `non_teste` |
 | [Service de découverte des métadonnées inspire (CSW) du Ministère en charge de l'environnement, via le site Géolittoral](https://www.data.gouv.fr/dataservices/service-de-decouverte-des-metadonnees-inspire-csw-du-ministere-en-charge-de-lenvironnement-via-le-site-geolittoral) | Ouvert | `repond` |
-| [Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement](https://www.data.gouv.fr/dataservices/service-wms-de-geolittoral-portail-de-la-mer-et-du-littoral-du-ministere-en-charge-de-lenvironnement) | Ouvert | `repond` |
+| [Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement](https://www.data.gouv.fr/dataservices/service-wms-de-geolittoral-portail-de-la-mer-et-du-littoral-du-ministere-en-charge-de-lenvironnement) | Ouvert | `injoignable` |
+
+## ChangedOn (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [API ChangedOn : les changements d'un registre public, jour par jour, en JSON](https://www.data.gouv.fr/dataservices/api-changedon-les-changements-dun-registre-public-jour-par-jour-en-json) | Ouvert | `introuvable` |
 
 ## CHARTRES METROPOLE (1)
 
@@ -340,7 +352,7 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [Données Temps réel](https://www.data.gouv.fr/dataservices/donnees-temps-reel) | Ouvert | `repond` |
+| [Données Temps réel](https://www.data.gouv.fr/dataservices/donnees-temps-reel) | Ouvert | `injoignable` |
 
 ## Commune d'Anglet (1)
 
@@ -468,7 +480,7 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [API d'écriture de la base nationale de la règlementation de circulation](https://www.data.gouv.fr/dataservices/api-decriture-de-la-base-nationale-de-la-reglementation-de-circulation) | Restreint | `repond` |
+| [API d'écriture de la base nationale de la règlementation de circulation](https://www.data.gouv.fr/dataservices/api-decriture-de-la-base-nationale-de-la-reglementation-de-circulation) | Restreint | `injoignable` |
 | [Flux DATEX II des restrictions de circulation](https://www.data.gouv.fr/dataservices/flux-datex-ii-des-restrictions-de-circulation) | Ouvert | `repond` |
 
 ## Dijon métropole (1)
@@ -492,10 +504,11 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 | [API Services Publics Plus - Structures](https://www.data.gouv.fr/dataservices/api-services-publics-plus-structures) | Ouvert | `injoignable` |
 | [Explore API v2 https://opendata.plus.transformation.gouv.fr](https://www.data.gouv.fr/dataservices/explore-api-v2-14) | Ouvert | `injoignable` |
 
-## Direction interministérielle du numérique (68)
+## Direction interministérielle du numérique (72)
 
 | API | Accès | Test |
 |---|---|---|
+| [API API Diplômes et certifications - DGEFP \| Bouquet API Particulier](https://www.data.gouv.fr/dataservices/api-api-diplomes-et-certifications-dgefp-bouquet-api-particulier) | Restreint | `repond` |
 | [API API Service national - DSNJ \| Bouquet API Particulier](https://www.data.gouv.fr/dataservices/api-api-service-national-dsnj-bouquet-api-particulier) | Restreint | `repond` |
 | [API API Statut sportif de haut niveau et sur liste ministérielle - Sport Data Hub \| Bouquet API Particulier](https://www.data.gouv.fr/dataservices/api-api-statut-sportif-de-haut-niveau-et-sur-liste-ministerielle-sport-data-hub-bouquet-api-particulier) | Restreint | `repond` |
 | [API catalogue des données ouvertes - data.gouv.fr](https://www.data.gouv.fr/dataservices/api-catalogue-des-donnees-ouvertes-data-gouv-fr) | Ouvert | `repond` |
@@ -528,9 +541,11 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 | [API Statut étudiant - MESRI \| Bouquet API Particulier](https://www.data.gouv.fr/dataservices/api-statut-etudiant-mesri-bouquet-api-particulier) | Restreint | `repond` |
 | [API Statut prime d'activité - CNAF &amp; MSA \| Bouquet API Particulier](https://www.data.gouv.fr/dataservices/api-statut-prime-dactivite-cnaf-msa-bouquet-api-particulier) | Restreint | `repond` |
 | [API Statut revenu de solidarité active (RSA) - CNAF &amp; MSA \| Bouquet API Particulier](https://www.data.gouv.fr/dataservices/api-statut-revenu-de-solidarite-active-rsa-cnaf-msa-bouquet-api-particulier) | Restreint | `repond` |
+| [API Synthèse des revenus et prestations mensuels issus du Dispositif de Ressources Mensuelles (DRM) - CCMSA \| Bouquet API Particulier](https://www.data.gouv.fr/dataservices/api-synthese-des-revenus-et-prestations-mensuels-issus-du-dispositif-de-ressources-mensuelles-drm-ccmsa-bouquet-api-particulier) | Restreint | `repond` |
+| [API Synthèse des revenus et prestations mensuels issus du Dispositif de Ressources Mensuelles (DRM) - CCMSA \| Bouquet API Particulier](https://www.data.gouv.fr/dataservices/api-synthese-des-revenus-et-prestations-mensuels-issus-du-dispositif-de-ressources-mensuelles-drm-ccmsa-bouquet-api-particulier-1) | Restreint | `repond` |
 | [Jours fériés](https://www.data.gouv.fr/dataservices/jours-feries) | Ouvert | `repond` |
 | [ProConnect](https://www.data.gouv.fr/dataservices/proconnect) | Restreint | `repond` |
-| 34 API sur `entreprise.api.gouv.fr` : voir [`data/apis.csv`](data/apis.csv) | | 34 sur 34 répondent |
+| 35 API sur `entreprise.api.gouv.fr` : voir [`data/apis.csv`](data/apis.csv) | | 35 sur 35 répondent |
 
 ## DossierFacile (1)
 
@@ -568,11 +583,11 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 |---|---|---|
 | [API Edifiable : le règlement d'urbanisme d'une commune, en JSON](https://www.data.gouv.fr/dataservices/api-edifiable-le-reglement-durbanisme-dune-commune-en-json) | Ouvert | `repond` |
 
-## Electricité de France (54)
+## Electricité de France (55)
 
 | API | Accès | Test |
 |---|---|---|
-| 54 API sur `opendata.edf.fr` : voir [`data/apis.csv`](data/apis.csv) | | 53 sur 54 répondent |
+| 55 API sur `opendata.edf.fr` : voir [`data/apis.csv`](data/apis.csv) | | 54 sur 55 répondent |
 
 ## Epône (1)
 
@@ -712,12 +727,6 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 | API | Accès | Test |
 |---|---|---|
 | [API Insourcia : données sur les entreprises françaises](https://www.data.gouv.fr/dataservices/api-insourcia-donnees-sur-les-entreprises-francaises) | Ouvert avec compte | `acces_refuse` |
-
-## Institut Français de Défense des Droits Numériques (1)
-
-| API | Accès | Test |
-|---|---|---|
-| [Signalements sur la Plateforme SignalWeb](https://www.data.gouv.fr/dataservices/signalements-sur-la-plateforme-signalweb) | Ouvert | `injoignable` |
 
 ## Institut français de recherche pour l'exploitation de la mer (IFREMER) (1)
 
@@ -985,7 +994,7 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 | API | Accès | Test |
 |---|---|---|
 | [API Fichier des Comptes Bancaires et Assimilés (FICOBA)](https://www.data.gouv.fr/dataservices/api-fichier-des-comptes-bancaires-et-assimiles-ficoba) | Restreint | `non_teste` |
-| [API Gels des avoirs](https://www.data.gouv.fr/dataservices/api-gels-des-avoirs) | Ouvert | `introuvable` |
+| [API Gels des avoirs](https://www.data.gouv.fr/dataservices/api-gels-des-avoirs) | Ouvert | `injoignable` |
 | [API Impôt particulier](https://www.data.gouv.fr/dataservices/api-impot-particulier) | Restreint | `non_teste` |
 | [API IMPRIM'FIP](https://www.data.gouv.fr/dataservices/api-imprimfip) | Restreint | `non_teste` |
 | [API Prix des contrôles techniques](https://www.data.gouv.fr/dataservices/api-prix-des-controles-techniques) | Ouvert | `repond` |
@@ -1059,7 +1068,7 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [API OpenBase : dirigeants, bilans, procédures collectives, score et site web des entreprises françaises](https://www.data.gouv.fr/dataservices/api-openbase-dirigeants-bilans-procedures-collectives-score-et-site-web-des-entreprises-francaises) | Ouvert | `repond` |
+| [API OpenBase : dirigeants, bilans, procédures collectives, score et site web des entreprises françaises](https://www.data.gouv.fr/dataservices/api-openbase-dirigeants-bilans-procedures-collectives-score-et-site-web-des-entreprises-francaises) | Ouvert | `erreur_client` |
 | [Serveur MCP OpenBase : entreprises françaises pour les assistants IA](https://www.data.gouv.fr/dataservices/serveur-mcp-openbase-entreprises-francaises-pour-les-assistants-ia) | Ouvert | `repond` |
 
 ## Orléans Métropole (1)
@@ -1283,21 +1292,24 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 |---|---|---|
 | 35 API sur `opendata.sqy.fr` : voir [`data/apis.csv`](data/apis.csv) | | 35 sur 35 répondent |
 
-## Saintes Grandes Rives, l'Agglo (12)
+## Saintes Grandes Rives, l'Agglo (15)
 
 | API | Accès | Test |
 |---|---|---|
 | [Annuaire des déchèteries DMA sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/annuaire-des-decheteries-dma-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
 | [Base Adresse Locale (BAL) sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/base-adresse-locale-bal-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
-| [Budget depuis 2020 de Saintes Grande Rives, l'Agglo](https://www.data.gouv.fr/dataservices/budget-depuis-2020-de-saintes-grande-rives-lagglo) | Ouvert | `repond` |
+| [Budget de Saintes Grande Rives, l'Agglo.](https://www.data.gouv.fr/dataservices/budget-de-saintes-grande-rives-lagglo) | Ouvert | `repond` |
 | [DAE Défibrillateurs Automatiques Externes sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/dae-defibrillateurs-automatiques-externes-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
+| [Délibérations votées par Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/deliberations-votees-par-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
 | [Indice de Position Sociale des écoles à partir de 2022 sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/indice-de-position-sociale-des-ecoles-a-partir-de-2022-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
 | [Lieux de covoiturages sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/lieux-de-covoiturages-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
 | [Marchés locaux sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/marches-locaux-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
 | [Marchés Publics Saintes Grandes Rives, l'Agglo (PES)](https://www.data.gouv.fr/dataservices/marches-publics-saintes-grandes-rives-lagglo-pes) | Ouvert | `repond` |
 | [Nombre de places de stationnement vélo](https://www.data.gouv.fr/dataservices/nombre-de-places-de-stationnement-velo) | Ouvert | `repond` |
+| [Prix des carburants en temps réel, par station, sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/prix-des-carburants-en-temps-reel-par-station-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
 | [Registre des conseillers communautaires de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/registre-des-conseillers-communautaires-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
 | [Registre des élus communaux de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/registre-des-elus-communaux-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
+| [Répertoire National des Associations sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/repertoire-national-des-associations-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
 | [Subventions attribuées par Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/subventions-attribuees-par-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
 
 ## Sciences Po (1)
@@ -1383,13 +1395,14 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 |---|---|---|
 | [API Temoin public](https://www.data.gouv.fr/dataservices/api-temoin-public) | Ouvert | `repond` |
 
-## TempoGéo (6)
+## TempoGéo (7)
 
 | API | Accès | Test |
 |---|---|---|
 | [TempoGéo — API Bâti Social France (RPLS)](https://www.data.gouv.fr/dataservices/tempogeo-api-bati-social-france-rpls) | Ouvert | `repond` |
 | [TempoGéo — API Bureaux de Vote &amp; Résultats par Bloc Politique](https://www.data.gouv.fr/dataservices/tempogeo-api-bureaux-de-vote-resultats-par-bloc-politique) | Ouvert | `repond` |
 | [TempoGéo — API Codes Postaux France](https://www.data.gouv.fr/dataservices/tempogeo-api-codes-postaux-france) | Ouvert | `repond` |
+| [TempoGéo — API Codes Postaux Italie (CAP)](https://www.data.gouv.fr/dataservices/tempogeo-api-codes-postaux-italie-cap) | Ouvert | `repond` |
 | [TempoGéo — API Population@ Madagascar 2026](https://www.data.gouv.fr/dataservices/tempogeo-api-population-madagascar-2026) | Ouvert | `repond` |
 | [TempoGéo — API Sociétés Cotées à Paris](https://www.data.gouv.fr/dataservices/tempogeo-api-societes-cotees-a-paris) | Ouvert | `repond` |
 | [TempoGéo — API Sociétés Cotées EU / US / UK](https://www.data.gouv.fr/dataservices/tempogeo-api-societes-cotees-eu-us-uk) | Ouvert | `repond` |
@@ -1561,18 +1574,21 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 |---|---|---|
 | [Zébullo – API temps réel des vélos en libre-service](https://www.data.gouv.fr/dataservices/zebullo-api-temps-reel-des-velos-en-libre-service) | Ouvert | `repond` |
 
-## Sans organisation (121)
+## Sans organisation (125)
 
 | API | Accès | Test |
 |---|---|---|
 | [API Baromètre du SaaS français (JSON)](https://www.data.gouv.fr/dataservices/api-barometre-du-saas-francais-json) | Ouvert | `repond` |
-| [API Cotavista](https://www.data.gouv.fr/dataservices/api-cotavista) | Ouvert | `repond` |
+| [API checkers.fr : entreprises françaises (identité, dirigeants, comptes annuels, BODACC, actes en PDF)](https://www.data.gouv.fr/dataservices/api-checkers-fr-entreprises-francaises-identite-dirigeants-comptes-annuels-bodacc-actes-en-pdf) | Ouvert avec compte | `repond` |
+| [API Cotavista](https://www.data.gouv.fr/dataservices/api-cotavista) | Ouvert | `introuvable` |
 | [API CROUStillant](https://www.data.gouv.fr/dataservices/api-croustillant) | Ouvert | `repond` |
-| [API de recherche des marchés publics ouverts en Europe](https://www.data.gouv.fr/dataservices/api-de-recherche-des-marches-publics-ouverts-en-europe) | Ouvert | `introuvable` |
+| [API de recherche des marchés publics ouverts en Europe](https://www.data.gouv.fr/dataservices/api-de-recherche-des-marches-publics-ouverts-en-europe) | Ouvert | `repond` |
+| [API du patrimoine naturel par commune : ZNIEFF, Natura 2000 et aires protégées](https://www.data.gouv.fr/dataservices/api-du-patrimoine-naturel-par-commune-znieff-natura-2000-et-aires-protegees) | Ouvert | `introuvable` |
 | [API GiveRadar : associations du RNA et organisations à but non lucratif de plus de 100 pays](https://www.data.gouv.fr/dataservices/api-giveradar-associations-du-rna-et-organisations-a-but-non-lucratif-de-plus-de-100-pays) | Ouvert avec compte | `repond` |
 | [api-maree.fr](https://www.data.gouv.fr/dataservices/api-maree-fr) | Ouvert avec compte | `repond` |
 | [API Médicaments FR](https://www.data.gouv.fr/dataservices/api-medicaments-fr) | Ouvert | `repond` |
 | [API NATINFo](https://www.data.gouv.fr/dataservices/api-natinfo) | Ouvert | `repond` |
+| [API Observatoire des ABC](https://www.data.gouv.fr/dataservices/api-observatoire-des-abc) | Ouvert | `introuvable` |
 | [API publique CIVIX](https://www.data.gouv.fr/dataservices/api-publique-civix) | Ouvert | `repond` |
 | [API publique de l’Observatoire Artificial Careers](https://www.data.gouv.fr/dataservices/api-publique-de-lobservatoire-artificial-careers) | Ouvert | `repond` |
 | [API publique OpenPVMapper](https://www.data.gouv.fr/dataservices/api-publique-openpvmapper) | Ouvert | `acces_refuse` |
@@ -1585,5 +1601,6 @@ Catalogue du 09/12/2026 : 1623 API, 213 organisations. Les portails de plus de 3
 | [Plateforme de Recherche Scientifique Globale](https://www.data.gouv.fr/dataservices/plateforme-de-recherche-scientifique-globale) | Ouvert | `repond` |
 | [Prévisions de sessions kitesurf &amp; wing (MySpots.io)](https://www.data.gouv.fr/dataservices/previsions-de-sessions-kitesurf-wing-myspots-io) | Ouvert avec compte | `introuvable` |
 | [Qualité des Eaux de Baignade - Golfe de Saint-Tropez](https://www.data.gouv.fr/dataservices/qualite-des-eaux-de-baignade-golfe-de-saint-tropez) | Ouvert | `repond` |
+| [Serveur MCP checkers.fr : entreprises françaises pour les assistants IA (Claude, ChatGPT, Cursor)](https://www.data.gouv.fr/dataservices/serveur-mcp-checkers-fr-entreprises-francaises-pour-les-assistants-ia-claude-chatgpt-cursor) | Ouvert avec compte | `erreur_client` |
 | [Solidarité](https://www.data.gouv.fr/dataservices/solidarite) | Restreint | `repond` |
 | 100 API sur `opendata.enedis.fr` : voir [`data/apis.csv`](data/apis.csv) | | 100 sur 100 répondent |
