@@ -10,9 +10,9 @@ entreprise.api.gouv.fr;35;Direction interministérielle du numérique;repond;35
 opendata.sqy.fr;35;SAINT-QUENTIN-EN-YVELINES;repond;35
 datacarto.opendata-ligair.fr;31;Lig'Air;acces_refuse;0
 particulier.api.gouv.fr;27;Direction interministérielle du numérique | France Travail | Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace;repond;27
+opendata.agglo-saintes.fr;22;Saintes Grandes Rives, l'Agglo;repond;22
 opendata.agenceore.fr;20;Agence ORE;repond;20
 portail-api.meteofrance.fr;20;Météo-France;repond;20
-opendata.agglo-saintes.fr;15;Saintes Grandes Rives, l'Agglo;repond;15
 hubeau.eaufrance.fr;13;Hub’eau;introuvable;0
 data.geopf.fr;12;Institut national de l'information géographique et forestière;repond;3
 data.laposte.fr;12;La Poste;repond;12
@@ -40,17 +40,18 @@ data.centrevaldeloire.fr;2;CHARTRES METROPOLE | Région Centre-Val de Loire;repo
 data.corsica;2;Collectivité de Corse;repond;1
 data.economie.gouv.fr;2;Ministères économiques et financiers;repond;2
 data.loire-atlantique.fr;2;Département de Loire-Atlantique;repond;2
-dialog.beta.gouv.fr;2;DiaLog;repond;1
+dialog.beta.gouv.fr;2;DiaLog;repond;2
 h34.hanoverdisplays.com;2;Réseau beeMob - Transports en commun de l'Agglomération Béziers Méditerranée;repond;2
 journal-officiel-datadila.opendatasoft.com;2;Premier ministre;repond;2
 open.urssaf.fr;2;Unions de Recouvrement des cotisations de Sécurité Sociale et d'Allocations Familiales;repond;2
-openbase.fr;2;OpenBase;repond;1
+openbase.fr;2;OpenBase;repond;2
 partenaires.api.ameli.fr;2;Caisse nationale de l'Assurance Maladie;acces_refuse;0
 plateforme-bal.adresse.data.gouv.fr;2;adresse.data.gouv.fr;introuvable;0
 selectra.info;2;Selectra;repond;2
 services.data.shom.fr;2;Shom;acces_refuse;0
 services.sandre.eaufrance.fr;2;Système d'Information sur l'Eau;repond;2
 twisto-caen.opendatasoft.com;2;Twisto;repond;2
+www.data.gouv.fr;2;Direction interministérielle du numérique;repond;2
 www.verisav.fr;2;Verisav;repond;1
 aide.rdv-service-public.fr;1;Direction interministérielle du numérique;repond;1
 aides-territoires.beta.gouv.fr;1;Ministère de la Transition écologique;repond;1
@@ -67,8 +68,9 @@ api-sudocuh.datahub.din.developpement-durable.gouv.fr;1;Ministère de la Transit
 api.aife.economie.gouv.fr;1;Agence pour l'Informatique Financière de l'Etat;injoignable;0
 api.api-engagement.beta.gouv.fr;1;Ministères de l'Éducation nationale;repond;1
 api.apprentissage.beta.gouv.fr;1;Direction interministérielle du numérique;repond;1
-api.camino.beta.gouv.fr;1;Ministère de la Transition écologique;introuvable;0
+api.camino.beta.gouv.fr;1;Ministère de la Transition écologique;erreur_serveur;0
 api.clair.vote;1;Citoyen Libre, Analyse, Information, République;introuvable;0
+api.collectivite.fr;1;Agence nationale de la cohésion des territoires;repond;1
 api.croustillant.menu;1;;repond;1
 api.data.inclusion.gouv.fr;1;Plateforme de l'inclusion;introuvable;0
 api.dataparl.fr;1;DataParl';repond;1
@@ -102,6 +104,7 @@ auregistre.fr;1;Auregistre;repond;1
 bathing-water-gst.alwaysdata.net;1;;repond;1
 boamp-datadila.opendatasoft.com;1;Premier ministre;repond;1
 bodacc-datadila.opendatasoft.com;1;Premier ministre;repond;1
+boternity.com;1;BOTERNITY;repond;1
 boulognebillancourt-seineouest.opendatasoft.com;1;Ville de Boulogne-Billancourt;repond;1
 bpce.opendatasoft.com;1;Groupe BPCE;repond;1
 cadastre.data.gouv.fr;1;data.gouv.fr;introuvable;0
@@ -117,6 +120,8 @@ climascore.fr;1;ClimaScore;introuvable;0
 comparateurinternet.fr;1;Comparateur Internet;repond;1
 connect.visamundi.io;1;Visamundi;acces_refuse;0
 cotavista.fr;1;;introuvable;0
+coursargent.fr;1;TDMZ Solutions;introuvable;0
+coursdelor.app;1;TDMZ Solutions;introuvable;0
 creances.amacunia.fr;1;Amacunia;introuvable;0
 cvec-ctrl.etudiant.gouv.fr;1;Centre National des Œuvres Universitaires et Scolaires;repond;1
 data-cines-indes.koumoul.com;1;Syndicat des Cinémas d'Art, de Répertoire et d'Essai;injoignable;0
@@ -189,17 +194,19 @@ emplois.inclusion.beta.gouv.fr;1;Plateforme de l'inclusion;repond;1
 ensagri-pprd.api.agriculture.gouv.fr;1;Ministère de l'Agriculture, de l'agro-alimentaire et de la souveraineté alimentaire;erreur_serveur;0
 enseignement-agricole.opendatasoft.com;1;Ministère de l'Agriculture, de l'agro-alimentaire et de la souveraineté alimentaire;repond;1
 equipements.sports.gouv.fr;1;Ministère chargé des Sports;repond;1
+ext.saecannes.fr;1;Palmbus;erreur_serveur;0
 france-chaleur-urbaine.beta.gouv.fr;1;France Chaleur Urbaine;introuvable;0
 france-evasion-regions.com;1;;repond;1
 friedrich-clement.com;1;;repond;1
 gels-avoirs.dgtresor.gouv.fr;1;Ministères économiques et financiers;injoignable;0
 geo.api.gouv.fr;1;Direction interministérielle du numérique;repond;1
-geolittoral-data.cerema.fr;1;Cerema;injoignable;0
+geolittoral-data.cerema.fr;1;Cerema;repond;1
 giveradar.com;1;;repond;1
 goodismerch.com;1;Good is Merch;repond;1
 gpseo.opendatasoft.com;1;Epône;repond;1
 impactco2.fr;1;ADEME;introuvable;0
 jourtempo.fr;1;Jour Tempo;repond;1
+jules0803presidentielles2027.base44.app;1;;repond;1
 karoto.fr;1;Karoto;repond;1
 lemarche.inclusion.beta.gouv.fr;1;Plateforme de l'inclusion;repond;1
 lesbancs.fr;1;Les bancs;repond;1
@@ -212,6 +219,7 @@ mimeche.fr;1;;repond;1
 mitoyens.fr;1;Mitoyens;erreur_client;0
 myspots.io;1;;introuvable;0
 natinfo.app;1;;repond;1
+oase.ayazpoor.fr;1;Ayazpoor.fr;repond;1
 observatoire-abc.fr;1;;introuvable;0
 odre.opendatasoft.com;1;Open Data Réseaux Énergies;repond;1
 oidc.franceconnect.gouv.fr;1;Direction interministérielle du numérique;repond;1
@@ -235,6 +243,7 @@ opendata.siri.transports-lia.fr;1;Réseau de transport en commun Le Havre Seine 
 oppositions.amacunia.fr;1;Amacunia;introuvable;0
 phyto.amacunia.fr;1;Amacunia;introuvable;0
 pillr.fr;1;Pillr;repond;1
+pitchou.beta.gouv.fr;1;Ministère de la Transition écologique;acces_refuse;0
 plateforme.adresse.data.gouv.fr;1;Institut national de l'information géographique et forestière;introuvable;0
 poligraph.fr;1;Association Sankofa;erreur_client;0
 portail-api.montpellier.fr;1;Montpellier Méditerranée Métropole;repond;1
@@ -275,7 +284,6 @@ webservice-transparence.sante.gouv.fr;1;Ministère des Solidarités et de la San
 webstat.banque-france.fr;1;Banque de France : Webstat;repond;1
 www.calendrier-tempo.fr;1;;introuvable;0
 www.civix.fr;1;;repond;1
-www.data.gouv.fr;1;Direction interministérielle du numérique;repond;1
 www.data.grandchambord.fr;1;Communauté de communes du Grand Chambord;introuvable;0
 www.diplome.app;1;Diplome;erreur_client;0
 www.geocatalogue.fr;1;Cerema;repond;1
@@ -284,7 +292,7 @@ www.herault-data.fr;1;Département de l'Hérault;repond;1
 www.horizonapp.link;1;Horizon;repond;1
 www.idref.fr;1;Agence bibliographique de l'enseignement supérieur;repond;1
 www.info-financiere.gouv.fr;1;Premier ministre;repond;1
-www.insee.fr;1;Sailly-Lez-Lannoy;injoignable;0
+www.insee.fr;1;Sailly-Lez-Lannoy;erreur_serveur;0
 www.myfrenchtool.com;1;;repond;1
 www.opendata56.fr;1;Ville de Lorient;repond;1
 www.quivad.fr;1;QuiVad;repond;1

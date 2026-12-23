@@ -55,23 +55,23 @@ Chiffres générés à chaque version, à partir de `data/apis.json`. La liste d
 [`LISTE.md`](LISTE.md).
 
 <!-- catalogue:debut -->
-Catalogue du 16/12/2026 : 1637 API, 294 hôtes, 214 organisations. Fichiers complets : [`data/apis.json`](data/apis.json) et [`data/apis.csv`](data/apis.csv). Liste par organisation : [`LISTE.md`](LISTE.md).
+Catalogue du 23/12/2026 : 1654 API, 302 hôtes, 219 organisations. Fichiers complets : [`data/apis.json`](data/apis.json) et [`data/apis.csv`](data/apis.csv). Liste par organisation : [`LISTE.md`](LISTE.md).
 
 | Type d'accès | Valeur | API |
 |---|---|---:|
-| Ouvert | `ouvert` | 1463 |
+| Ouvert | `ouvert` | 1478 |
 | Ouvert avec compte | `ouvert_avec_compte` | 48 |
-| Restreint | `restreint` | 126 |
+| Restreint | `restreint` | 128 |
 
 | Résultat du test | Valeur | API |
 |---|---|---:|
-| Répond | `repond` | 1109 |
-| Accès refusé | `acces_refuse` | 215 |
-| Introuvable | `introuvable` | 234 |
-| Erreur du client | `erreur_client` | 19 |
-| Erreur du serveur | `erreur_serveur` | 4 |
-| Injoignable | `injoignable` | 19 |
-| Non testé | `non_teste` | 37 |
+| Répond | `repond` | 1124 |
+| Accès refusé | `acces_refuse` | 216 |
+| Introuvable | `introuvable` | 235 |
+| Erreur du client | `erreur_client` | 18 |
+| Erreur du serveur | `erreur_serveur` | 7 |
+| Injoignable | `injoignable` | 16 |
+| Non testé | `non_teste` | 38 |
 
 Les 20 organisations qui publient le plus d'API :
 
@@ -87,15 +87,15 @@ Les 20 organisations qui publient le plus d'API :
 | SAINT-QUENTIN-EN-YVELINES | 35 |
 | Lig'Air | 32 |
 | Institut national de l'information géographique et forestière | 23 |
+| Saintes Grandes Rives, l'Agglo | 22 |
 | Météo-France | 21 |
 | Agence ORE | 20 |
 | Lannion-Trégor Communauté | 20 |
-| Saintes Grandes Rives, l'Agglo | 15 |
 | France Travail | 13 |
 | Hub’eau | 13 |
 | Bureau de Recherches Géologiques et Minières | 12 |
 | La Poste | 12 |
-| Ministère de la Transition écologique | 11 |
+| Ministère de la Transition écologique | 12 |
 | Saint-Brieuc Armor Agglomération | 11 |
 
 <!-- catalogue:fin -->

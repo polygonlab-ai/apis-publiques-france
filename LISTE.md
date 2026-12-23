@@ -3,7 +3,7 @@
 > Page générée par `tools/actualiser.php` à chaque version du catalogue : ne pas la modifier à la main.
 > Ce que mesure le test, et ses limites : voir le [README](README.md).
 
-Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 30 API sont repliés en une ligne ; leur détail est dans [`data/apis.csv`](data/apis.csv).
+Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 30 API sont repliés en une ligne ; leur détail est dans [`data/apis.csv`](data/apis.csv).
 
 ## ADEME (113)
 
@@ -58,10 +58,11 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 |---|---|---|
 | [API Mes Aides Reno](https://www.data.gouv.fr/dataservices/api-mes-aides-reno) | Ouvert | `non_teste` |
 
-## Agence nationale de la cohésion des territoires (1)
+## Agence nationale de la cohésion des territoires (2)
 
 | API | Accès | Test |
 |---|---|---|
+| [Logos et blasons des communes](https://www.data.gouv.fr/dataservices/logos-et-blasons-des-communes) | Ouvert | `repond` |
 | [OpenFisca](https://www.data.gouv.fr/dataservices/openfisca) | Ouvert | `repond` |
 
 ## Agence ORE (20)
@@ -70,18 +71,18 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 |---|---|---|
 | [Consommation agrégée demi-horaire des points de soutirage inférieurs à 36kVA par région](https://www.data.gouv.fr/dataservices/consommation-agregee-demi-horaire-des-points-de-soutirage-inferieurs-a-36kva-par-region) | Ouvert | `repond` |
 | [Consommation agrégée demi-horaire des points de soutirage supérieurs à 36kVA par région](https://www.data.gouv.fr/dataservices/consommation-agregee-demi-horaire-des-points-de-soutirage-superieurs-a-36kva-par-region) | Ouvert | `repond` |
-| [Consommation annuelle d’électricité et gaz par commune](https://www.data.gouv.fr/dataservices/consommation-annuelle-delectricite-et-gaz-par-commune) | Ouvert | `repond` |
 | [Consommation annuelle d’électricité et gaz par département](https://www.data.gouv.fr/dataservices/consommation-annuelle-delectricite-et-gaz-par-departement) | Ouvert | `repond` |
 | [Consommation annuelle d’électricité et gaz par EPCI](https://www.data.gouv.fr/dataservices/consommation-annuelle-delectricite-et-gaz-par-epci) | Ouvert | `repond` |
 | [Consommation annuelle d’électricité et gaz par IRIS](https://www.data.gouv.fr/dataservices/consommation-annuelle-delectricite-et-gaz-par-iris) | Ouvert | `repond` |
 | [Consommation annuelle d’électricité et gaz par région](https://www.data.gouv.fr/dataservices/consommation-annuelle-delectricite-et-gaz-par-region) | Ouvert | `repond` |
 | [Distributeurs de Gaz et d'Electricité par commune](https://www.data.gouv.fr/dataservices/distributeurs-de-gaz-et-delectricite-par-commune) | Ouvert | `repond` |
 | [Historique des mises à jour des JDD de l'Agence ORE](https://www.data.gouv.fr/dataservices/historique-des-mises-a-jour-des-jdd-de-lagence-ore) | Ouvert | `repond` |
-| [Infrastructures de réseau de gaz](https://www.data.gouv.fr/dataservices/infrastructures-de-reseau-de-gaz) | Ouvert | `repond` |
-| [Lignes électriques aériennes Basse Tension (BT)](https://www.data.gouv.fr/dataservices/lignes-electriques-aeriennes-basse-tension-bt) | Ouvert | `repond` |
-| [Lignes électriques aériennes moyenne tension (HTA)](https://www.data.gouv.fr/dataservices/lignes-electriques-aeriennes-moyenne-tension-hta) | Ouvert | `repond` |
-| [Lignes électriques souterraines Basse Tension (BT)](https://www.data.gouv.fr/dataservices/lignes-electriques-souterraines-basse-tension-bt) | Ouvert | `repond` |
-| [Lignes électriques souterraines moyenne tension (HTA)](https://www.data.gouv.fr/dataservices/lignes-electriques-souterraines-moyenne-tension-hta) | Ouvert | `repond` |
+| [ORE - Consommation annuelle d’électricité et gaz par commune](https://www.data.gouv.fr/dataservices/ore-consommation-annuelle-delectricite-et-gaz-par-commune) | Ouvert | `repond` |
+| [ORE - Infrastructures de réseau de gaz](https://www.data.gouv.fr/dataservices/ore-infrastructures-de-reseau-de-gaz) | Ouvert | `repond` |
+| [ORE - Lignes électriques aériennes Basse Tension (BT)](https://www.data.gouv.fr/dataservices/ore-lignes-electriques-aeriennes-basse-tension-bt) | Ouvert | `repond` |
+| [ORE - Lignes électriques aériennes moyenne tension (HTA)](https://www.data.gouv.fr/dataservices/ore-lignes-electriques-aeriennes-moyenne-tension-hta) | Ouvert | `repond` |
+| [ORE - Lignes électriques souterraines Basse Tension (BT)](https://www.data.gouv.fr/dataservices/ore-lignes-electriques-souterraines-basse-tension-bt) | Ouvert | `repond` |
+| [ORE - Lignes électriques souterraines moyenne tension (HTA)](https://www.data.gouv.fr/dataservices/ore-lignes-electriques-souterraines-moyenne-tension-hta) | Ouvert | `repond` |
 | [Plage de PRM par GRD](https://www.data.gouv.fr/dataservices/plage-de-prm-par-grd) | Ouvert | `repond` |
 | [Postes de distribution publique (postes HTA/BT)](https://www.data.gouv.fr/dataservices/postes-de-distribution-publique-postes-hta-bt) | Ouvert | `repond` |
 | [Production demi-horaire agrégée par région](https://www.data.gouv.fr/dataservices/production-demi-horaire-agregee-par-region) | Ouvert | `repond` |
@@ -162,6 +163,12 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 |---|---|---|
 | [API Auregistre : chronologie des entreprises au registre du commerce](https://www.data.gouv.fr/dataservices/api-auregistre-chronologie-des-entreprises-au-registre-du-commerce) | Ouvert | `repond` |
 
+## Ayazpoor.fr (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [API Données ouvertes OASE — indices territoriaux, PIB, revenus et population](https://www.data.gouv.fr/dataservices/api-donnees-ouvertes-oase-indices-territoriaux-pib-revenus-et-population) | Ouvert | `repond` |
+
 ## Banque de France : Webstat (1)
 
 | API | Accès | Test |
@@ -182,6 +189,12 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 | API | Accès | Test |
 |---|---|---|
 | [Explore API v2 https://datahub.bordeaux-metropole.fr](https://www.data.gouv.fr/dataservices/explore-api-v2-https-datahub-bordeaux-metropole-fr) | Ouvert | `repond` |
+
+## BOTERNITY (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [API de données publiques françaises pour agents IA (BODACC, entreprises, adresses)](https://www.data.gouv.fr/dataservices/api-de-donnees-publiques-francaises-pour-agents-ia-bodacc-entreprises-adresses) | Ouvert | `repond` |
 
 ## Bureau de Recherches Géologiques et Minières (12)
 
@@ -267,7 +280,7 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 | [API de Candhis - observatoire côtier national de mesure in situ des états de mer - France métropole et outre-mer](https://www.data.gouv.fr/dataservices/api-de-candhis-observatoire-cotier-national-de-mesure-in-situ-des-etats-de-mer-france-metropole-et-outre-mer) | Ouvert avec compte | `acces_refuse` |
 | [API données foncières](https://www.data.gouv.fr/dataservices/api-donnees-foncieres) | Restreint | `non_teste` |
 | [Service de découverte des métadonnées inspire (CSW) du Ministère en charge de l'environnement, via le site Géolittoral](https://www.data.gouv.fr/dataservices/service-de-decouverte-des-metadonnees-inspire-csw-du-ministere-en-charge-de-lenvironnement-via-le-site-geolittoral) | Ouvert | `repond` |
-| [Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement](https://www.data.gouv.fr/dataservices/service-wms-de-geolittoral-portail-de-la-mer-et-du-littoral-du-ministere-en-charge-de-lenvironnement) | Ouvert | `injoignable` |
+| [Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement](https://www.data.gouv.fr/dataservices/service-wms-de-geolittoral-portail-de-la-mer-et-du-littoral-du-ministere-en-charge-de-lenvironnement) | Ouvert | `repond` |
 
 ## ChangedOn (1)
 
@@ -480,7 +493,7 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [API d'écriture de la base nationale de la règlementation de circulation](https://www.data.gouv.fr/dataservices/api-decriture-de-la-base-nationale-de-la-reglementation-de-circulation) | Restreint | `injoignable` |
+| [API d'écriture de la base nationale de la règlementation de circulation](https://www.data.gouv.fr/dataservices/api-decriture-de-la-base-nationale-de-la-reglementation-de-circulation) | Restreint | `repond` |
 | [Flux DATEX II des restrictions de circulation](https://www.data.gouv.fr/dataservices/flux-datex-ii-des-restrictions-de-circulation) | Ouvert | `repond` |
 
 ## Dijon métropole (1)
@@ -630,7 +643,7 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 | [API Liste des paiements](https://www.data.gouv.fr/dataservices/api-liste-des-paiements) | Restreint | `repond` |
 | [API Marché du travail](https://www.data.gouv.fr/dataservices/api-marche-du-travail) | Ouvert | `repond` |
 | [API Mes Evènements Emploi](https://www.data.gouv.fr/dataservices/api-mes-evenements-emploi) | Ouvert | `repond` |
-| [API Offres d'emploi](https://www.data.gouv.fr/dataservices/api-offres-demploi) | Restreint | `repond` |
+| [API Recherche d'offres d'emploi](https://www.data.gouv.fr/dataservices/api-recherche-doffres-demploi) | Restreint | `repond` |
 | [API Référentiel des agences France Travail](https://www.data.gouv.fr/dataservices/api-referentiel-des-agences-france-travail) | Ouvert | `repond` |
 | [API Répertoire opérationnel des métiers et des emplois (ROME 4.0)](https://www.data.gouv.fr/dataservices/api-repertoire-operationnel-des-metiers-et-des-emplois-rome-4-0) | Ouvert | `repond` |
 | [API Sortants de formation et accès à l'emploi](https://www.data.gouv.fr/dataservices/api-sortants-de-formation-et-acces-a-lemploi) | Ouvert | `repond` |
@@ -679,6 +692,12 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 | API | Accès | Test |
 |---|---|---|
 | [Explore API v2 https://bpce.opendatasoft.com](https://www.data.gouv.fr/dataservices/explore-api-v2-49) | Ouvert | `repond` |
+
+## Groupement d'Intérêt Public pour la Modernisation des Déclarations Sociales (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [API Indicateurs Sociaux Entreprises](https://www.data.gouv.fr/dataservices/api-indicateurs-sociaux-entreprises) | Restreint | `non_teste` |
 
 ## Hestia Data (1)
 
@@ -947,17 +966,18 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 |---|---|---|
 | [API Démarches du Ministère de la culture](https://www.data.gouv.fr/dataservices/api-demarches-du-ministere-de-la-culture) | Ouvert | `non_teste` |
 
-## Ministère de la Transition écologique (11)
+## Ministère de la Transition écologique (12)
 
 | API | Accès | Test |
 |---|---|---|
 | [API Accès libre](https://www.data.gouv.fr/dataservices/api-acces-libre) | Ouvert | `non_teste` |
 | [API Aides Territoires](https://www.data.gouv.fr/dataservices/api-aides-territoires) | Ouvert | `repond` |
 | [API ALN - Aménagement Logement Nature](https://www.data.gouv.fr/dataservices/api-aln-amenagement-logement-nature) | Ouvert | `erreur_serveur` |
-| [API Camino](https://www.data.gouv.fr/dataservices/api-camino) | Ouvert | `introuvable` |
+| [API Camino](https://www.data.gouv.fr/dataservices/api-camino) | Ouvert | `erreur_serveur` |
 | [API Données locales de consommation d'énergie](https://www.data.gouv.fr/dataservices/api-donnees-locales-de-consommation-denergie) | Ouvert | `non_teste` |
 | [API Fonds Vert](https://www.data.gouv.fr/dataservices/api-fonds-vert) | Restreint | `introuvable` |
 | [API Mobilic](https://www.data.gouv.fr/dataservices/api-mobilic) | Restreint | `erreur_client` |
+| [API Pitchou - Dérogations espèces protégées](https://www.data.gouv.fr/dataservices/api-pitchou-derogations-especes-protegees) | Restreint | `acces_refuse` |
 | [API Tracabilité des déchets dangereux - Trackdéchets](https://www.data.gouv.fr/dataservices/api-tracabilite-des-dechets-dangereux-trackdechets) | Restreint | `erreur_client` |
 | [API Urbanisme - Résultats des enquêtes d'urbanisme](https://www.data.gouv.fr/dataservices/api-urbanisme-resultats-des-enquetes-durbanisme) | Ouvert | `non_teste` |
 | [API VigiEau](https://www.data.gouv.fr/dataservices/api-vigieau) | Ouvert | `introuvable` |
@@ -1068,7 +1088,7 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [API OpenBase : dirigeants, bilans, procédures collectives, score et site web des entreprises françaises](https://www.data.gouv.fr/dataservices/api-openbase-dirigeants-bilans-procedures-collectives-score-et-site-web-des-entreprises-francaises) | Ouvert | `erreur_client` |
+| [API OpenBase : dirigeants, bilans, procédures collectives, score et site web des entreprises françaises](https://www.data.gouv.fr/dataservices/api-openbase-dirigeants-bilans-procedures-collectives-score-et-site-web-des-entreprises-francaises) | Ouvert | `repond` |
 | [Serveur MCP OpenBase : entreprises françaises pour les assistants IA](https://www.data.gouv.fr/dataservices/serveur-mcp-openbase-entreprises-francaises-pour-les-assistants-ia) | Ouvert | `repond` |
 
 ## Orléans Métropole (1)
@@ -1076,6 +1096,12 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 | API | Accès | Test |
 |---|---|---|
 | [Explore API v2 https://data.orleans-metropole.fr](https://www.data.gouv.fr/dataservices/explore-api-v2-41) | Ouvert | `repond` |
+
+## Palmbus (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [SIRI – PALMBUS Cannes Pays de Lérins](https://www.data.gouv.fr/dataservices/siri-palmbus-cannes-pays-de-lerins) | Ouvert | `erreur_serveur` |
 
 ## Paris 2024 (1)
 
@@ -1265,7 +1291,7 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [Insee](https://www.data.gouv.fr/dataservices/insee) | Ouvert | `injoignable` |
+| [Insee](https://www.data.gouv.fr/dataservices/insee) | Ouvert | `erreur_serveur` |
 
 ## Saint-Brieuc Armor Agglomération (11)
 
@@ -1292,24 +1318,31 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 |---|---|---|
 | 35 API sur `opendata.sqy.fr` : voir [`data/apis.csv`](data/apis.csv) | | 35 sur 35 répondent |
 
-## Saintes Grandes Rives, l'Agglo (15)
+## Saintes Grandes Rives, l'Agglo (22)
 
 | API | Accès | Test |
 |---|---|---|
+| [Accessibilité des ERP - Dept 16,17](https://www.data.gouv.fr/dataservices/accessibilite-des-erp-dept-16-17) | Ouvert | `repond` |
 | [Annuaire des déchèteries DMA sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/annuaire-des-decheteries-dma-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
-| [Base Adresse Locale (BAL) sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/base-adresse-locale-bal-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
+| [Annuaire santé de la CNAM - Communes EPCI](https://www.data.gouv.fr/dataservices/annuaire-sante-de-la-cnam-communes-epci) | Ouvert | `repond` |
+| [Base Adresse Locale (BAL) - Communes EPCI](https://www.data.gouv.fr/dataservices/base-adresse-locale-bal-communes-epci) | Ouvert | `repond` |
+| [Bornes de Recharge pour Véhicules Électriques (IRVE) – schéma 2.2.0 - Communes EPCI](https://www.data.gouv.fr/dataservices/bornes-de-recharge-pour-vehicules-electriques-irve-schema-2-2-0-communes-epci) | Ouvert | `repond` |
 | [Budget de Saintes Grande Rives, l'Agglo.](https://www.data.gouv.fr/dataservices/budget-de-saintes-grande-rives-lagglo) | Ouvert | `repond` |
 | [DAE Défibrillateurs Automatiques Externes sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/dae-defibrillateurs-automatiques-externes-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
 | [Délibérations votées par Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/deliberations-votees-par-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
+| [Demandes de valeurs foncières géolocalisées - Communes EPCI](https://www.data.gouv.fr/dataservices/demandes-de-valeurs-foncieres-geolocalisees-communes-epci) | Ouvert | `repond` |
 | [Indice de Position Sociale des écoles à partir de 2022 sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/indice-de-position-sociale-des-ecoles-a-partir-de-2022-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
-| [Lieux de covoiturages sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/lieux-de-covoiturages-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
+| [Lieux de covoiturages - Communes EPCI](https://www.data.gouv.fr/dataservices/lieux-de-covoiturages-communes-epci) | Ouvert | `repond` |
+| [Liste des établissements du domaine sanitaire et social - Communes EPCI](https://www.data.gouv.fr/dataservices/liste-des-etablissements-du-domaine-sanitaire-et-social-communes-epci) | Ouvert | `repond` |
 | [Marchés locaux sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/marches-locaux-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
-| [Marchés Publics Saintes Grandes Rives, l'Agglo (PES)](https://www.data.gouv.fr/dataservices/marches-publics-saintes-grandes-rives-lagglo-pes) | Ouvert | `repond` |
+| [Naissances entre 2014 et 2022 - Communes EPCI](https://www.data.gouv.fr/dataservices/naissances-entre-2014-et-2022-communes-epci) | Ouvert | `repond` |
 | [Nombre de places de stationnement vélo](https://www.data.gouv.fr/dataservices/nombre-de-places-de-stationnement-velo) | Ouvert | `repond` |
-| [Prix des carburants en temps réel, par station, sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/prix-des-carburants-en-temps-reel-par-station-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
+| [PES](https://www.data.gouv.fr/dataservices/pes) | Ouvert | `repond` |
+| [Prix des carburants en temps réel, par station - Communes EPCI](https://www.data.gouv.fr/dataservices/prix-des-carburants-en-temps-reel-par-station-communes-epci) | Ouvert | `repond` |
 | [Registre des conseillers communautaires de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/registre-des-conseillers-communautaires-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
 | [Registre des élus communaux de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/registre-des-elus-communaux-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
-| [Répertoire National des Associations sur le territoire de Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/repertoire-national-des-associations-sur-le-territoire-de-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
+| [Répertoire National des Associations - Communes EPCI](https://www.data.gouv.fr/dataservices/repertoire-national-des-associations-communes-epci) | Ouvert | `repond` |
+| [Résultats des contrôles officiels sanitaires Alim'confiance - Communes EPCI](https://www.data.gouv.fr/dataservices/resultats-des-controles-officiels-sanitaires-alimconfiance-communes-epci) | Ouvert | `repond` |
 | [Subventions attribuées par Saintes Grandes Rives, l'Agglo](https://www.data.gouv.fr/dataservices/subventions-attribuees-par-saintes-grandes-rives-lagglo) | Ouvert | `repond` |
 
 ## Sciences Po (1)
@@ -1388,6 +1421,13 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 | API | Accès | Test |
 |---|---|---|
 | [API TADAO - Données de transport public NETEX](https://www.data.gouv.fr/dataservices/api-tadao-donnees-de-transport-public-netex) | Ouvert | `repond` |
+
+## TDMZ Solutions (2)
+
+| API | Accès | Test |
+|---|---|---|
+| [API Cours de l'argent métal](https://www.data.gouv.fr/dataservices/api-cours-de-largent-metal) | Ouvert | `introuvable` |
+| [API Cours de l'or en euros](https://www.data.gouv.fr/dataservices/api-cours-de-lor-en-euros) | Ouvert | `introuvable` |
 
 ## Témoin public (1)
 
@@ -1574,7 +1614,7 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 |---|---|---|
 | [Zébullo – API temps réel des vélos en libre-service](https://www.data.gouv.fr/dataservices/zebullo-api-temps-reel-des-velos-en-libre-service) | Ouvert | `repond` |
 
-## Sans organisation (125)
+## Sans organisation (127)
 
 | API | Accès | Test |
 |---|---|---|
@@ -1595,6 +1635,7 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 | [API TADAO - Données de transport public (GTFS)](https://www.data.gouv.fr/dataservices/api-tadao-donnees-de-transport-public-gtfs-2) | Ouvert | `repond` |
 | [API Tempo EDF : couleur du jour et de demain, jours Tempo restants et prévisions Tempo à 15 jours (sans clé)](https://www.data.gouv.fr/dataservices/api-tempo-edf-couleur-du-jour-et-de-demain-jours-tempo-restants-et-previsions-tempo-a-15-jours-sans-cle) | Ouvert | `introuvable` |
 | [API Tourisme France Évasion Régions](https://www.data.gouv.fr/dataservices/api-tourisme-france-evasion-regions) | Ouvert | `repond` |
+| [Candidats Présidentielles 2027](https://www.data.gouv.fr/dataservices/candidats-presidentielles-2027) | Ouvert | `repond` |
 | [Clairfact](https://www.data.gouv.fr/dataservices/clairfact) | Ouvert | `non_teste` |
 | [L'Entre-deux Cours](https://www.data.gouv.fr/dataservices/lentre-deux-cours) | Ouvert | `non_teste` |
 | [Mobilit API](https://www.data.gouv.fr/dataservices/mobilit-api) | Ouvert | `repond` |
@@ -1603,4 +1644,5 @@ Catalogue du 16/12/2026 : 1637 API, 214 organisations. Les portails de plus de 3
 | [Qualité des Eaux de Baignade - Golfe de Saint-Tropez](https://www.data.gouv.fr/dataservices/qualite-des-eaux-de-baignade-golfe-de-saint-tropez) | Ouvert | `repond` |
 | [Serveur MCP checkers.fr : entreprises françaises pour les assistants IA (Claude, ChatGPT, Cursor)](https://www.data.gouv.fr/dataservices/serveur-mcp-checkers-fr-entreprises-francaises-pour-les-assistants-ia-claude-chatgpt-cursor) | Ouvert avec compte | `erreur_client` |
 | [Solidarité](https://www.data.gouv.fr/dataservices/solidarite) | Restreint | `repond` |
+| [Template](https://www.data.gouv.fr/dataservices/template) | Ouvert | `repond` |
 | 100 API sur `opendata.enedis.fr` : voir [`data/apis.csv`](data/apis.csv) | | 100 sur 100 répondent |

@@ -1701,3 +1701,25 @@
 2026-12-16;changement_test;691e0e0f0379dac5d0a37700;Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement;repond -> injoignable
 2026-12-16;entree;6b1b253cdc374c4a40c0a6c2;TempoGéo — API Codes Postaux Italie (CAP);TempoGéo, accès ouvert, test repond
 2026-12-16;sortie;6aa5d3d9ba2a13af3c23deaf;Signalements sur la Plateforme SignalWeb;absente du catalogue
+2026-12-23;entree;6b2551cb89027fc842422727;Accessibilité des ERP - Dept 16,17;Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+2026-12-23;entree;6b254ca77ffbe010d32e642e;Annuaire santé de la CNAM - Communes EPCI;Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+2026-12-23;changement_test;672cf6431092eab5f92dfaa3;API Camino;introuvable -> erreur_serveur
+2026-12-23;entree;6b2a6be651e1ec0c3a8c6467;API Cours de l'argent métal;TDMZ Solutions, accès ouvert, test introuvable
+2026-12-23;entree;6b2a6b2c90aa0a05e29c13e5;API Cours de l'or en euros;TDMZ Solutions, accès ouvert, test introuvable
+2026-12-23;changement_test;69bc0321d04783bbc30d14ee;API d'écriture de la base nationale de la règlementation de circulation;injoignable -> repond
+2026-12-23;entree;6b243b77d078d485f243228d;API de données publiques françaises pour agents IA (BODACC, entreprises, adresses);BOTERNITY, accès ouvert, test repond
+2026-12-23;entree;6b25af77ee0d89fafc6226a8;API Données ouvertes OASE — indices territoriaux, PIB, revenus et population;Ayazpoor.fr, accès ouvert, test repond
+2026-12-23;entree;6b226545327bacb3814ee680;API Indicateurs Sociaux Entreprises;Groupement d'Intérêt Public pour la Modernisation des Déclarations Sociales, accès restreint, test non_teste
+2026-12-23;changement_test;6afc9a76be15732c6ca8b2f6;API OpenBase : dirigeants, bilans, procédures collectives, score et site web des entreprises françaises;erreur_client -> repond
+2026-12-23;entree;6b256fb1cee8569a4008d517;API Pitchou - Dérogations espèces protégées;Ministère de la Transition écologique, accès restreint, test acces_refuse
+2026-12-23;entree;6b25591c17901355a79b41b0;Bornes de Recharge pour Véhicules Électriques (IRVE) – schéma 2.2.0 - Communes EPCI;Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+2026-12-23;entree;6b22d8168a0b2f7baa74d013;Candidats Présidentielles 2027;sans organisation, accès ouvert, test repond
+2026-12-23;entree;6b2551395c69fabdfcba10d3;Demandes de valeurs foncières géolocalisées - Communes EPCI;Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+2026-12-23;changement_test;6936e774bce9fbf412b699d6;Insee;injoignable -> erreur_serveur
+2026-12-23;entree;6b25575d84c7487db0f0cca7;Liste des établissements du domaine sanitaire et social - Communes EPCI;Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+2026-12-23;entree;6b23b7d84c4a5adcb866eafb;Logos et blasons des communes;Agence nationale de la cohésion des territoires, accès ouvert, test repond
+2026-12-23;entree;6b2558d68be16d43606fa345;Naissances entre 2014 et 2022 - Communes EPCI;Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+2026-12-23;entree;6b25524921cd93466ca851bd;Résultats des contrôles officiels sanitaires Alim'confiance - Communes EPCI;Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+2026-12-23;changement_test;691e0e0f0379dac5d0a37700;Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement;injoignable -> repond
+2026-12-23;entree;6b0fc650b0bf0c7f46bafe69;SIRI – PALMBUS Cannes Pays de Lérins;Palmbus, accès ouvert, test erreur_serveur
+2026-12-23;entree;6b22adb205fa7da137368bc5;Template;sans organisation, accès ouvert, test repond

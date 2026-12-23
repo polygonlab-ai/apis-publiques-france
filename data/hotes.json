@@ -1,8 +1,8 @@
 {
     "source": "data.gouv.fr, catalogue des API",
     "page": "https://www.data.gouv.fr/dataservices/",
-    "date_source": "2026-12-16",
-    "nombre": 294,
+    "date_source": "2026-12-23",
+    "nombre": 302,
     "hotes": [
         {
             "hote": "datacarto.geoguyane.fr",
@@ -109,6 +109,15 @@
             "nombre_qui_repondent": 27
         },
         {
+            "hote": "opendata.agglo-saintes.fr",
+            "nombre_apis": 22,
+            "organisations": [
+                "Saintes Grandes Rives, l'Agglo"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 22
+        },
+        {
             "hote": "opendata.agenceore.fr",
             "nombre_apis": 20,
             "organisations": [
@@ -125,15 +134,6 @@
             ],
             "resultat": "repond",
             "nombre_qui_repondent": 20
-        },
-        {
-            "hote": "opendata.agglo-saintes.fr",
-            "nombre_apis": 15,
-            "organisations": [
-                "Saintes Grandes Rives, l'Agglo"
-            ],
-            "resultat": "repond",
-            "nombre_qui_repondent": 15
         },
         {
             "hote": "hubeau.eaufrance.fr",
@@ -387,7 +387,7 @@
                 "DiaLog"
             ],
             "resultat": "repond",
-            "nombre_qui_repondent": 1
+            "nombre_qui_repondent": 2
         },
         {
             "hote": "h34.hanoverdisplays.com",
@@ -423,7 +423,7 @@
                 "OpenBase"
             ],
             "resultat": "repond",
-            "nombre_qui_repondent": 1
+            "nombre_qui_repondent": 2
         },
         {
             "hote": "partenaires.api.ameli.fr",
@@ -475,6 +475,15 @@
             "nombre_apis": 2,
             "organisations": [
                 "Twisto"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 2
+        },
+        {
+            "hote": "www.data.gouv.fr",
+            "nombre_apis": 2,
+            "organisations": [
+                "Direction interministérielle du numérique"
             ],
             "resultat": "repond",
             "nombre_qui_repondent": 2
@@ -625,7 +634,7 @@
             "organisations": [
                 "Ministère de la Transition écologique"
             ],
-            "resultat": "introuvable",
+            "resultat": "erreur_serveur",
             "nombre_qui_repondent": 0
         },
         {
@@ -636,6 +645,15 @@
             ],
             "resultat": "introuvable",
             "nombre_qui_repondent": 0
+        },
+        {
+            "hote": "api.collectivite.fr",
+            "nombre_apis": 1,
+            "organisations": [
+                "Agence nationale de la cohésion des territoires"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
         },
         {
             "hote": "api.croustillant.menu",
@@ -927,6 +945,15 @@
             "nombre_qui_repondent": 1
         },
         {
+            "hote": "boternity.com",
+            "nombre_apis": 1,
+            "organisations": [
+                "BOTERNITY"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
             "hote": "boulognebillancourt-seineouest.opendatasoft.com",
             "nombre_apis": 1,
             "organisations": [
@@ -1056,6 +1083,24 @@
             "hote": "cotavista.fr",
             "nombre_apis": 1,
             "organisations": [],
+            "resultat": "introuvable",
+            "nombre_qui_repondent": 0
+        },
+        {
+            "hote": "coursargent.fr",
+            "nombre_apis": 1,
+            "organisations": [
+                "TDMZ Solutions"
+            ],
+            "resultat": "introuvable",
+            "nombre_qui_repondent": 0
+        },
+        {
+            "hote": "coursdelor.app",
+            "nombre_apis": 1,
+            "organisations": [
+                "TDMZ Solutions"
+            ],
             "resultat": "introuvable",
             "nombre_qui_repondent": 0
         },
@@ -1708,6 +1753,15 @@
             "nombre_qui_repondent": 1
         },
         {
+            "hote": "ext.saecannes.fr",
+            "nombre_apis": 1,
+            "organisations": [
+                "Palmbus"
+            ],
+            "resultat": "erreur_serveur",
+            "nombre_qui_repondent": 0
+        },
+        {
             "hote": "france-chaleur-urbaine.beta.gouv.fr",
             "nombre_apis": 1,
             "organisations": [
@@ -1754,8 +1808,8 @@
             "organisations": [
                 "Cerema"
             ],
-            "resultat": "injoignable",
-            "nombre_qui_repondent": 0
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
         },
         {
             "hote": "giveradar.com",
@@ -1797,6 +1851,13 @@
             "organisations": [
                 "Jour Tempo"
             ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "jules0803presidentielles2027.base44.app",
+            "nombre_apis": 1,
+            "organisations": [],
             "resultat": "repond",
             "nombre_qui_repondent": 1
         },
@@ -1897,6 +1958,15 @@
             "hote": "natinfo.app",
             "nombre_apis": 1,
             "organisations": [],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "oase.ayazpoor.fr",
+            "nombre_apis": 1,
+            "organisations": [
+                "Ayazpoor.fr"
+            ],
             "resultat": "repond",
             "nombre_qui_repondent": 1
         },
@@ -2104,6 +2174,15 @@
             ],
             "resultat": "repond",
             "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "pitchou.beta.gouv.fr",
+            "nombre_apis": 1,
+            "organisations": [
+                "Ministère de la Transition écologique"
+            ],
+            "resultat": "acces_refuse",
+            "nombre_qui_repondent": 0
         },
         {
             "hote": "plateforme.adresse.data.gouv.fr",
@@ -2462,15 +2541,6 @@
             "nombre_qui_repondent": 1
         },
         {
-            "hote": "www.data.gouv.fr",
-            "nombre_apis": 1,
-            "organisations": [
-                "Direction interministérielle du numérique"
-            ],
-            "resultat": "repond",
-            "nombre_qui_repondent": 1
-        },
-        {
             "hote": "www.data.grandchambord.fr",
             "nombre_apis": 1,
             "organisations": [
@@ -2548,7 +2618,7 @@
             "organisations": [
                 "Sailly-Lez-Lannoy"
             ],
-            "resultat": "injoignable",
+            "resultat": "erreur_serveur",
             "nombre_qui_repondent": 0
         },
         {

@@ -7,6 +7,85 @@ correctif, publiée automatiquement.
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le projet respecte
 le [versionnage sémantique](https://semver.org/lang/fr/).
 
+## [0.1.6] - 2026-12-23 - Catalogue du 23/12/2026 : 17 entrées, 5 tests changés, 31 autres modifications
+
+### Entrées
+
+- Accessibilité des ERP - Dept 16,17 : Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+- Annuaire santé de la CNAM - Communes EPCI : Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+- API Cours de l'argent métal : TDMZ Solutions, accès ouvert, test introuvable
+- API Cours de l'or en euros : TDMZ Solutions, accès ouvert, test introuvable
+- API de données publiques françaises pour agents IA (BODACC, entreprises, adresses) : BOTERNITY, accès ouvert, test repond
+- API Données ouvertes OASE — indices territoriaux, PIB, revenus et population : Ayazpoor.fr, accès ouvert, test repond
+- API Indicateurs Sociaux Entreprises : Groupement d'Intérêt Public pour la Modernisation des Déclarations Sociales, accès restreint, test non_teste
+- API Pitchou - Dérogations espèces protégées : Ministère de la Transition écologique, accès restreint, test acces_refuse
+- Bornes de Recharge pour Véhicules Électriques (IRVE) – schéma 2.2.0 - Communes EPCI : Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+- Candidats Présidentielles 2027 : sans organisation, accès ouvert, test repond
+- Demandes de valeurs foncières géolocalisées - Communes EPCI : Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+- Liste des établissements du domaine sanitaire et social - Communes EPCI : Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+- Logos et blasons des communes : Agence nationale de la cohésion des territoires, accès ouvert, test repond
+- Naissances entre 2014 et 2022 - Communes EPCI : Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+- Résultats des contrôles officiels sanitaires Alim'confiance - Communes EPCI : Saintes Grandes Rives, l'Agglo, accès ouvert, test repond
+- SIRI – PALMBUS Cannes Pays de Lérins : Palmbus, accès ouvert, test erreur_serveur
+- Template : sans organisation, accès ouvert, test repond
+
+### Changements de résultat de test
+
+- API Camino : introuvable -> erreur_serveur
+- API d'écriture de la base nationale de la règlementation de circulation : injoignable -> repond
+- API OpenBase : dirigeants, bilans, procédures collectives, score et site web des entreprises françaises : erreur_client -> repond
+- Insee : injoignable -> erreur_serveur
+- Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement : injoignable -> repond
+
+### Autres modifications
+
+- API Données associations - Ministère de l’Intérieur | Bouquet API Entreprise : description, mots_cles
+- API Données fondations - Ministère de l’Intérieur | Bouquet API Entreprise : description
+- API Effectifs annuels d'une unité légale - GIP-MDS | Bouquet API Entreprise : description
+- API Effectifs mensuels d'un établissement - GIP-MDS | Bouquet API Entreprise : description
+- API Eutyn - transparence parlementaire : documentation, documentation_machine, documentation_machine_test
+- API Gallica Document : documentation_machine_test
+- API Gallica IIIF : documentation_machine_test
+- API Gallica Recherche : documentation_machine_test
+- API publique OpenPVMapper : description, licence, mots_cles
+- API Quotient familial CAF & MSA - CNAF & MSA | Bouquet API Particulier : documentation
+- API Recherche d’Entreprises : description
+- API Recherche d'offres d'emploi : titre, description, adresse, documentation_machine, documentation_machine_test, page
+- API Statut étudiant - MESRI | Bouquet API Particulier : documentation
+- Base Adresse Locale (BAL) - Communes EPCI : titre, description, page
+- DPE Logements existants (depuis juillet 2021) : description
+- DPE Logements neufs (depuis juillet 2021) : description
+- DPE Tertiaire (depuis juillet 2021) : description
+- Hub'Eau - Piézométrie : documentation_machine_test
+- Lieux de covoiturages - Communes EPCI : titre, page
+- Liste des entreprises RGE - V1 : titre, adresse, documentation, documentation_machine, page
+- ORE - Consommation annuelle d’électricité et gaz par commune : titre, page
+- ORE - Infrastructures de réseau de gaz : titre, page
+- ORE - Lignes électriques aériennes Basse Tension (BT) : titre, page
+- ORE - Lignes électriques aériennes moyenne tension (HTA) : titre, page
+- ORE - Lignes électriques souterraines Basse Tension (BT) : titre, page
+- ORE - Lignes électriques souterraines moyenne tension (HTA) : titre, page
+- PES : titre, page
+- Prix des carburants en temps réel, par station - Communes EPCI : titre, description, page
+- Répertoire National des Associations - Communes EPCI : titre, page
+- Service web (WFS) d'accés aux données du thème des masses d'eau rapportage 2010 (MasseDEau_vrap2010) : documentation_machine_test
+- Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement : documentation_machine_test
+
+### Listes
+
+- API publiques françaises : 1654
+- Hôtes : 302
+- Accès ouvert : 1478
+- Accès ouvert_avec_compte : 48
+- Accès restreint : 128
+- Test repond : 1124
+- Test acces_refuse : 216
+- Test introuvable : 235
+- Test erreur_client : 18
+- Test erreur_serveur : 7
+- Test injoignable : 16
+- Test non_teste : 38
+
 ## [0.1.5] - 2026-12-16 - Catalogue du 16/12/2026 : 15 entrées, 1 sortie, 7 tests changés, 11 autres modifications
 
 ### Entrées
@@ -406,6 +485,7 @@ le [versionnage sémantique](https://semver.org/lang/fr/).
 - Aucune adresse e-mail ni point de contact publié ; API écartées automatiquement si une valeur contient une adresse IPv4, un motif de clé d'API ou un mot interdit.
 - Garde-fous : rien n'est écrit devant une liste vide, une entrée sans champ obligatoire, plus de 20 % d'API disparues, plus de 30 % d'adresses injoignables ou plus de 25 % de résultats de test changés.
 
+[0.1.6]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.6
 [0.1.5]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.5
 [0.1.4]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.4
 [0.1.3]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.3
