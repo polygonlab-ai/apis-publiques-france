@@ -1,17 +1,17 @@
 {
     "source": "data.gouv.fr, catalogue des API",
     "page": "https://www.data.gouv.fr/dataservices/",
-    "date_source": "2026-12-23",
-    "nombre": 302,
+    "date_source": "2026-12-30",
+    "nombre": 305,
     "hotes": [
         {
             "hote": "datacarto.geoguyane.fr",
-            "nombre_apis": 331,
+            "nombre_apis": 330,
             "organisations": [
                 "GéoGuyane"
             ],
             "resultat": "repond",
-            "nombre_qui_repondent": 9
+            "nombre_qui_repondent": 8
         },
         {
             "hote": "datarmor.cotesdarmor.fr",
@@ -387,7 +387,7 @@
                 "DiaLog"
             ],
             "resultat": "repond",
-            "nombre_qui_repondent": 2
+            "nombre_qui_repondent": 1
         },
         {
             "hote": "h34.hanoverdisplays.com",
@@ -486,7 +486,7 @@
                 "Direction interministérielle du numérique"
             ],
             "resultat": "repond",
-            "nombre_qui_repondent": 2
+            "nombre_qui_repondent": 1
         },
         {
             "hote": "www.verisav.fr",
@@ -634,7 +634,7 @@
             "organisations": [
                 "Ministère de la Transition écologique"
             ],
-            "resultat": "erreur_serveur",
+            "resultat": "introuvable",
             "nombre_qui_repondent": 0
         },
         {
@@ -882,8 +882,8 @@
             "organisations": [
                 "Communauté Urbaine d'Arras"
             ],
-            "resultat": "injoignable",
-            "nombre_qui_repondent": 0
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
         },
         {
             "hote": "artificial.careers",
@@ -925,6 +925,15 @@
             "organisations": [],
             "resultat": "repond",
             "nombre_qui_repondent": 1
+        },
+        {
+            "hote": "benchgecko.ai",
+            "nombre_apis": 1,
+            "organisations": [
+                "BenchGecko"
+            ],
+            "resultat": "introuvable",
+            "nombre_qui_repondent": 0
         },
         {
             "hote": "boamp-datadila.opendatasoft.com",
@@ -995,7 +1004,7 @@
             "organisations": [
                 "Cerema"
             ],
-            "resultat": "acces_refuse",
+            "resultat": "injoignable",
             "nombre_qui_repondent": 0
         },
         {
@@ -1059,6 +1068,15 @@
                 "ClimaScore"
             ],
             "resultat": "introuvable",
+            "nombre_qui_repondent": 0
+        },
+        {
+            "hote": "combienvautmonlogement.fr",
+            "nombre_apis": 1,
+            "organisations": [
+                "CombienVautMonLogement.fr"
+            ],
+            "resultat": "erreur_client",
             "nombre_qui_repondent": 0
         },
         {
@@ -2482,6 +2500,15 @@
             "nombre_qui_repondent": 1
         },
         {
+            "hote": "tempogeo-tourisme-europe-797498865556.europe-west9.run.app",
+            "nombre_apis": 1,
+            "organisations": [
+                "TempoGéo"
+            ],
+            "resultat": "repond",
+            "nombre_qui_repondent": 1
+        },
+        {
             "hote": "transport.data.gouv.fr",
             "nombre_apis": 1,
             "organisations": [
@@ -2618,7 +2645,7 @@
             "organisations": [
                 "Sailly-Lez-Lannoy"
             ],
-            "resultat": "erreur_serveur",
+            "resultat": "injoignable",
             "nombre_qui_repondent": 0
         },
         {

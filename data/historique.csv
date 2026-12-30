@@ -1723,3 +1723,13 @@
 2026-12-23;changement_test;691e0e0f0379dac5d0a37700;Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement;injoignable -> repond
 2026-12-23;entree;6b0fc650b0bf0c7f46bafe69;SIRI – PALMBUS Cannes Pays de Lérins;Palmbus, accès ouvert, test erreur_serveur
 2026-12-23;entree;6b22adb205fa7da137368bc5;Template;sans organisation, accès ouvert, test repond
+2026-12-30;changement_test;672cf6431092eab5f92dfaa3;API Camino;erreur_serveur -> introuvable
+2026-12-30;changement_test;69bc0321d04783bbc30d14ee;API d'écriture de la base nationale de la règlementation de circulation;repond -> injoignable
+2026-12-30;changement_test;675086133be4e30b1f61dbaf;API de Candhis - observatoire côtier national de mesure in situ des états de mer - France métropole et outre-mer;acces_refuse -> injoignable
+2026-12-30;entree;6b32f03b5fd8d51614ce2914;API ouverte de BenchGecko · prix, modèles et entreprises de l'IA;BenchGecko, accès ouvert, test introuvable
+2026-12-30;changement_test;6a9eaf9c6bf89575bbe8c09f;Données Temps réel;injoignable -> repond
+2026-12-30;changement_test;6936e774bce9fbf412b699d6;Insee;erreur_serveur -> injoignable
+2026-12-30;entree;6b2f14ff2b7aac0c488858f0;Prix immobiliers par commune - serveur MCP CombienVautMonLogement.fr;CombienVautMonLogement.fr, accès ouvert, test erreur_client
+2026-12-30;changement_test;6b22adb205fa7da137368bc5;Template;repond -> introuvable
+2026-12-30;entree;6b2bdd00b41b1fec158317bd;TempoGéo — API Les pôles d'attraction touristique en Europe;TempoGéo, accès ouvert, test repond
+2026-12-30;sortie;6b1842ba9c730cf3fa8b7852;Outil du Foncier Agricole (service WMS);absente du catalogue

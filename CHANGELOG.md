@@ -7,6 +7,63 @@ correctif, publiée automatiquement.
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le projet respecte
 le [versionnage sémantique](https://semver.org/lang/fr/).
 
+## [0.1.7] - 2026-12-30 - Catalogue du 30/12/2026 : 3 entrées, 1 sortie, 6 tests changés, 13 autres modifications
+
+### Entrées
+
+- API ouverte de BenchGecko · prix, modèles et entreprises de l'IA : BenchGecko, accès ouvert, test introuvable
+- Prix immobiliers par commune - serveur MCP CombienVautMonLogement.fr : CombienVautMonLogement.fr, accès ouvert, test erreur_client
+- TempoGéo — API Les pôles d'attraction touristique en Europe : TempoGéo, accès ouvert, test repond
+
+### Sorties
+
+- Outil du Foncier Agricole (service WMS) : absente du catalogue
+
+### Changements de résultat de test
+
+- API Camino : erreur_serveur -> introuvable
+- API d'écriture de la base nationale de la règlementation de circulation : repond -> injoignable
+- API de Candhis - observatoire côtier national de mesure in situ des états de mer - France métropole et outre-mer : acces_refuse -> injoignable
+- Données Temps réel : injoignable -> repond
+- Insee : erreur_serveur -> injoignable
+- Template : repond -> introuvable
+
+### Autres modifications
+
+- API Gallica Document : documentation_machine_test
+- API Gallica IIIF : documentation_machine_test
+- API Gallica Recherche : documentation_machine_test
+- API Recherche d’Entreprises : description
+- Serveur MCP Mitoyens : pesticides par commune : documentation_machine, documentation_machine_test, limites, mots_cles
+- Template : documentation_machine_test
+- TempoGéo — API Bâti Social France (RPLS) : licence, mots_cles
+- TempoGéo — API Bureaux de Vote & Résultats par Bloc Politique : licence, mots_cles
+- TempoGéo — API Codes Postaux France : licence, mots_cles
+- TempoGéo — API Codes Postaux Italie (CAP) : documentation
+- TempoGéo — API Population@ Madagascar 2026 : mots_cles
+- TempoGéo — API Sociétés Cotées à Paris : licence, mots_cles
+- TempoGéo — API Sociétés Cotées EU / US / UK : licence, mots_cles
+
+### Remarques
+
+- Adresse e-mail retirée (limites) : Serveur MCP Mitoyens : pesticides par commune
+- Adresse e-mail retirée (description) : API ouverte de BenchGecko · prix, modèles et entreprises de l'IA
+
+### Listes
+
+- API publiques françaises : 1656
+- Hôtes : 305
+- Accès ouvert : 1480
+- Accès ouvert_avec_compte : 48
+- Accès restreint : 128
+- Test repond : 1123
+- Test acces_refuse : 215
+- Test introuvable : 238
+- Test erreur_client : 19
+- Test erreur_serveur : 5
+- Test injoignable : 18
+- Test non_teste : 38
+
 ## [0.1.6] - 2026-12-23 - Catalogue du 23/12/2026 : 17 entrées, 5 tests changés, 31 autres modifications
 
 ### Entrées
@@ -485,6 +542,7 @@ le [versionnage sémantique](https://semver.org/lang/fr/).
 - Aucune adresse e-mail ni point de contact publié ; API écartées automatiquement si une valeur contient une adresse IPv4, un motif de clé d'API ou un mot interdit.
 - Garde-fous : rien n'est écrit devant une liste vide, une entrée sans champ obligatoire, plus de 20 % d'API disparues, plus de 30 % d'adresses injoignables ou plus de 25 % de résultats de test changés.
 
+[0.1.7]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.7
 [0.1.6]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.6
 [0.1.5]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.5
 [0.1.4]: https://github.com/polygonlab-ai/apis-publiques-france/releases/tag/v0.1.4

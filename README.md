@@ -55,29 +55,29 @@ Chiffres générés à chaque version, à partir de `data/apis.json`. La liste d
 [`LISTE.md`](LISTE.md).
 
 <!-- catalogue:debut -->
-Catalogue du 23/12/2026 : 1654 API, 302 hôtes, 219 organisations. Fichiers complets : [`data/apis.json`](data/apis.json) et [`data/apis.csv`](data/apis.csv). Liste par organisation : [`LISTE.md`](LISTE.md).
+Catalogue du 30/12/2026 : 1656 API, 305 hôtes, 221 organisations. Fichiers complets : [`data/apis.json`](data/apis.json) et [`data/apis.csv`](data/apis.csv). Liste par organisation : [`LISTE.md`](LISTE.md).
 
 | Type d'accès | Valeur | API |
 |---|---|---:|
-| Ouvert | `ouvert` | 1478 |
+| Ouvert | `ouvert` | 1480 |
 | Ouvert avec compte | `ouvert_avec_compte` | 48 |
 | Restreint | `restreint` | 128 |
 
 | Résultat du test | Valeur | API |
 |---|---|---:|
-| Répond | `repond` | 1124 |
-| Accès refusé | `acces_refuse` | 216 |
-| Introuvable | `introuvable` | 235 |
-| Erreur du client | `erreur_client` | 18 |
-| Erreur du serveur | `erreur_serveur` | 7 |
-| Injoignable | `injoignable` | 16 |
+| Répond | `repond` | 1123 |
+| Accès refusé | `acces_refuse` | 215 |
+| Introuvable | `introuvable` | 238 |
+| Erreur du client | `erreur_client` | 19 |
+| Erreur du serveur | `erreur_serveur` | 5 |
+| Injoignable | `injoignable` | 18 |
 | Non testé | `non_teste` | 38 |
 
 Les 20 organisations qui publient le plus d'API :
 
 | Organisation | API |
 |---|---:|
-| GéoGuyane | 337 |
+| GéoGuyane | 336 |
 | Département des Côtes d'Armor | 201 |
 | Grand Poitiers Open Data | 141 |
 | ADEME | 113 |

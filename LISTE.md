@@ -3,7 +3,7 @@
 > Page générée par `tools/actualiser.php` à chaque version du catalogue : ne pas la modifier à la main.
 > Ce que mesure le test, et ses limites : voir le [README](README.md).
 
-Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 30 API sont repliés en une ligne ; leur détail est dans [`data/apis.csv`](data/apis.csv).
+Catalogue du 30/12/2026 : 1656 API, 221 organisations. Les portails de plus de 30 API sont repliés en une ligne ; leur détail est dans [`data/apis.csv`](data/apis.csv).
 
 ## ADEME (113)
 
@@ -175,6 +175,12 @@ Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 3
 |---|---|---|
 | [Webstat](https://www.data.gouv.fr/dataservices/webstat) | Ouvert avec compte | `repond` |
 
+## BenchGecko (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [API ouverte de BenchGecko · prix, modèles et entreprises de l'IA](https://www.data.gouv.fr/dataservices/api-ouverte-de-benchgecko-prix-modeles-et-entreprises-de-lia) | Ouvert | `introuvable` |
+
 ## Bibliothèque nationale de France (4)
 
 | API | Accès | Test |
@@ -277,7 +283,7 @@ Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [API de Candhis - observatoire côtier national de mesure in situ des états de mer - France métropole et outre-mer](https://www.data.gouv.fr/dataservices/api-de-candhis-observatoire-cotier-national-de-mesure-in-situ-des-etats-de-mer-france-metropole-et-outre-mer) | Ouvert avec compte | `acces_refuse` |
+| [API de Candhis - observatoire côtier national de mesure in situ des états de mer - France métropole et outre-mer](https://www.data.gouv.fr/dataservices/api-de-candhis-observatoire-cotier-national-de-mesure-in-situ-des-etats-de-mer-france-metropole-et-outre-mer) | Ouvert avec compte | `injoignable` |
 | [API données foncières](https://www.data.gouv.fr/dataservices/api-donnees-foncieres) | Restreint | `non_teste` |
 | [Service de découverte des métadonnées inspire (CSW) du Ministère en charge de l'environnement, via le site Géolittoral](https://www.data.gouv.fr/dataservices/service-de-decouverte-des-metadonnees-inspire-csw-du-ministere-en-charge-de-lenvironnement-via-le-site-geolittoral) | Ouvert | `repond` |
 | [Service WMS de Géolittoral, portail de la mer et du littoral du Ministère en charge de l'environnement](https://www.data.gouv.fr/dataservices/service-wms-de-geolittoral-portail-de-la-mer-et-du-littoral-du-ministere-en-charge-de-lenvironnement) | Ouvert | `repond` |
@@ -337,6 +343,12 @@ Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 3
 | [API Data Corsica](https://www.data.gouv.fr/dataservices/api-data-corsica) | Ouvert | `introuvable` |
 | [Points de rencontre de covoiturage en Corse](https://www.data.gouv.fr/dataservices/points-de-rencontre-de-covoiturage-en-corse) | Ouvert | `repond` |
 
+## CombienVautMonLogement.fr (1)
+
+| API | Accès | Test |
+|---|---|---|
+| [Prix immobiliers par commune - serveur MCP CombienVautMonLogement.fr](https://www.data.gouv.fr/dataservices/prix-immobiliers-par-commune-serveur-mcp-combienvautmonlogement-fr) | Ouvert | `erreur_client` |
+
 ## Communauté d'Agglomération de Bourges (1)
 
 | API | Accès | Test |
@@ -365,7 +377,7 @@ Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [Données Temps réel](https://www.data.gouv.fr/dataservices/donnees-temps-reel) | Ouvert | `injoignable` |
+| [Données Temps réel](https://www.data.gouv.fr/dataservices/donnees-temps-reel) | Ouvert | `repond` |
 
 ## Commune d'Anglet (1)
 
@@ -493,7 +505,7 @@ Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [API d'écriture de la base nationale de la règlementation de circulation](https://www.data.gouv.fr/dataservices/api-decriture-de-la-base-nationale-de-la-reglementation-de-circulation) | Restreint | `repond` |
+| [API d'écriture de la base nationale de la règlementation de circulation](https://www.data.gouv.fr/dataservices/api-decriture-de-la-base-nationale-de-la-reglementation-de-circulation) | Restreint | `injoignable` |
 | [Flux DATEX II des restrictions de circulation](https://www.data.gouv.fr/dataservices/flux-datex-ii-des-restrictions-de-circulation) | Ouvert | `repond` |
 
 ## Dijon métropole (1)
@@ -650,7 +662,7 @@ Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 3
 | [API Statut demandeur d'emploi](https://www.data.gouv.fr/dataservices/api-statut-demandeur-demploi) | Restreint | `repond` |
 | [Dispositif API 'France Travail Connect'](https://www.data.gouv.fr/dataservices/dispositif-api-france-travail-connect) | Restreint | `repond` |
 
-## GéoGuyane (337)
+## GéoGuyane (336)
 
 | API | Accès | Test |
 |---|---|---|
@@ -660,7 +672,7 @@ Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 3
 | [Service de téléchargement simple (ATOM) de GéoGuyane](https://www.data.gouv.fr/dataservices/service-de-telechargement-simple-atom-de-geoguyane) | Ouvert | `repond` |
 | [Service de transformation de coordonnées de GéoGuyane](https://www.data.gouv.fr/dataservices/service-de-transformation-de-coordonnees-de-geoguyane) | Ouvert | `repond` |
 | [Tissus urbains de Guyane (2019) (service WFS)](https://www.data.gouv.fr/dataservices/tissus-urbains-de-guyane-2019-service-wfs) | Ouvert | `non_teste` |
-| 331 API sur `datacarto.geoguyane.fr` : voir [`data/apis.csv`](data/apis.csv) | | 9 sur 331 répondent |
+| 330 API sur `datacarto.geoguyane.fr` : voir [`data/apis.csv`](data/apis.csv) | | 8 sur 330 répondent |
 
 ## Good is Merch (1)
 
@@ -973,7 +985,7 @@ Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 3
 | [API Accès libre](https://www.data.gouv.fr/dataservices/api-acces-libre) | Ouvert | `non_teste` |
 | [API Aides Territoires](https://www.data.gouv.fr/dataservices/api-aides-territoires) | Ouvert | `repond` |
 | [API ALN - Aménagement Logement Nature](https://www.data.gouv.fr/dataservices/api-aln-amenagement-logement-nature) | Ouvert | `erreur_serveur` |
-| [API Camino](https://www.data.gouv.fr/dataservices/api-camino) | Ouvert | `erreur_serveur` |
+| [API Camino](https://www.data.gouv.fr/dataservices/api-camino) | Ouvert | `introuvable` |
 | [API Données locales de consommation d'énergie](https://www.data.gouv.fr/dataservices/api-donnees-locales-de-consommation-denergie) | Ouvert | `non_teste` |
 | [API Fonds Vert](https://www.data.gouv.fr/dataservices/api-fonds-vert) | Restreint | `introuvable` |
 | [API Mobilic](https://www.data.gouv.fr/dataservices/api-mobilic) | Restreint | `erreur_client` |
@@ -1291,7 +1303,7 @@ Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 3
 
 | API | Accès | Test |
 |---|---|---|
-| [Insee](https://www.data.gouv.fr/dataservices/insee) | Ouvert | `erreur_serveur` |
+| [Insee](https://www.data.gouv.fr/dataservices/insee) | Ouvert | `injoignable` |
 
 ## Saint-Brieuc Armor Agglomération (11)
 
@@ -1435,7 +1447,7 @@ Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 3
 |---|---|---|
 | [API Temoin public](https://www.data.gouv.fr/dataservices/api-temoin-public) | Ouvert | `repond` |
 
-## TempoGéo (7)
+## TempoGéo (8)
 
 | API | Accès | Test |
 |---|---|---|
@@ -1443,6 +1455,7 @@ Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 3
 | [TempoGéo — API Bureaux de Vote &amp; Résultats par Bloc Politique](https://www.data.gouv.fr/dataservices/tempogeo-api-bureaux-de-vote-resultats-par-bloc-politique) | Ouvert | `repond` |
 | [TempoGéo — API Codes Postaux France](https://www.data.gouv.fr/dataservices/tempogeo-api-codes-postaux-france) | Ouvert | `repond` |
 | [TempoGéo — API Codes Postaux Italie (CAP)](https://www.data.gouv.fr/dataservices/tempogeo-api-codes-postaux-italie-cap) | Ouvert | `repond` |
+| [TempoGéo — API Les pôles d'attraction touristique en Europe](https://www.data.gouv.fr/dataservices/tempogeo-api-les-poles-dattraction-touristique-en-europe) | Ouvert | `repond` |
 | [TempoGéo — API Population@ Madagascar 2026](https://www.data.gouv.fr/dataservices/tempogeo-api-population-madagascar-2026) | Ouvert | `repond` |
 | [TempoGéo — API Sociétés Cotées à Paris](https://www.data.gouv.fr/dataservices/tempogeo-api-societes-cotees-a-paris) | Ouvert | `repond` |
 | [TempoGéo — API Sociétés Cotées EU / US / UK](https://www.data.gouv.fr/dataservices/tempogeo-api-societes-cotees-eu-us-uk) | Ouvert | `repond` |
@@ -1644,5 +1657,5 @@ Catalogue du 23/12/2026 : 1654 API, 219 organisations. Les portails de plus de 3
 | [Qualité des Eaux de Baignade - Golfe de Saint-Tropez](https://www.data.gouv.fr/dataservices/qualite-des-eaux-de-baignade-golfe-de-saint-tropez) | Ouvert | `repond` |
 | [Serveur MCP checkers.fr : entreprises françaises pour les assistants IA (Claude, ChatGPT, Cursor)](https://www.data.gouv.fr/dataservices/serveur-mcp-checkers-fr-entreprises-francaises-pour-les-assistants-ia-claude-chatgpt-cursor) | Ouvert avec compte | `erreur_client` |
 | [Solidarité](https://www.data.gouv.fr/dataservices/solidarite) | Restreint | `repond` |
-| [Template](https://www.data.gouv.fr/dataservices/template) | Ouvert | `repond` |
+| [Template](https://www.data.gouv.fr/dataservices/template) | Ouvert | `introuvable` |
 | 100 API sur `opendata.enedis.fr` : voir [`data/apis.csv`](data/apis.csv) | | 100 sur 100 répondent |
